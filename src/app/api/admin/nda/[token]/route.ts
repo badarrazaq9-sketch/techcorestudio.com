@@ -110,3 +110,109 @@ export async function GET(
     );
   }
 }
+
+// Sign an NDA: the client types their full name as an electronic
+// signature and accepts the terms. Only a pending NDA can be signed, and
+// only once — the update is conditional on status still being "pending".
+// The typed name is logged server-side; the stored record is status +
+// signed_at (the website_ndas table has no signer-name column).
+export async function POST(
+  request: NextRequest,
+  context: {
+    params: Promise<{ token: string }>;
+  }
+) {
+  try {
+    const { token } = await context.params;
+
+    if (!token) {
+      return NextResponse.json(
+        { error: "NDA token is required" },
+        { status: 400 }
+      );
+    }
+
+    let body: { signature?: unknown };
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json(
+        { error: "Invalid request" },
+        { status: 400 }
+      );
+    }
+
+    const signature =
+      typeof body?.signature === "string" ? body.signature.trim() : "";
+
+    if (!signature) {
+      return NextResponse.json(
+        { error: "Please type your full name to sign." },
+        { status: 400 }
+      );
+    }
+
+    const { data: nda, error: ndaError } = await supabase
+      .from("website_ndas")
+      .select("id, status, client_name")
+      .eq("token", token)
+      .maybeSingle();
+
+    if (ndaError) {
+      console.error("NDA lookup error:", ndaError);
+
+      return NextResponse.json(
+        { error: "Unable to load NDA" },
+        { status: 500 }
+      );
+    }
+
+    if (!nda) {
+      return NextResponse.json(
+        { error: "NDA not found or link is invalid" },
+        { status: 404 }
+      );
+    }
+
+    if (nda.status !== "pending") {
+      return NextResponse.json(
+        { error: "This NDA has already been signed." },
+        { status: 409 }
+      );
+    }
+
+    const signedAt = new Date().toISOString();
+
+    const { error: updateError } = await supabase
+      .from("website_ndas")
+      .update({ status: "signed", signed_at: signedAt })
+      .eq("id", nda.id)
+      .eq("status", "pending");
+
+    if (updateError) {
+      console.error("NDA sign error:", updateError);
+
+      return NextResponse.json(
+        { error: "Unable to record signature" },
+        { status: 500 }
+      );
+    }
+
+    console.log(
+      `✅ NDA signed: id=${nda.id} client="${nda.client_name}" signature="${signature}"`
+    );
+
+    return NextResponse.json({
+      success: true,
+      status: "signed",
+      signedAt,
+    });
+  } catch (error) {
+    console.error("Public NDA sign error:", error);
+
+    return NextResponse.json(
+      { error: "Something went wrong" },
+      { status: 500 }
+    );
+  }
+}

@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
+import { ADMIN_COOKIE, verifySessionToken } from "@/lib/admin-auth";
 
 export async function GET(request: NextRequest) {
   try {
@@ -8,12 +9,10 @@ export async function GET(request: NextRequest) {
     console.log("📊 ADMIN LEADS API");
     console.log("========================================");
 
-    // Check admin login session
-    const session = request.cookies.get(
-      "techcore_admin_session"
-    );
+    // Check admin login session (HMAC-signed token)
+    const session = request.cookies.get(ADMIN_COOKIE);
 
-    if (!session || session.value !== "authenticated") {
+    if (!(await verifySessionToken(session?.value))) {
       console.log("❌ Unauthorized admin request");
 
       return NextResponse.json(
