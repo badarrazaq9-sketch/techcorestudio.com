@@ -1,10 +1,11 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Eye, Heart, ArrowUpRight } from "lucide-react";
 
-type Category = "all" | "web" | "app" | "logo" | "branding" | "ai" | "uiux";
+type Category = "all" | "web" | "ecom" | "app" | "logo" | "branding" | "custom";
 
 interface Project {
   id: number;
@@ -51,22 +52,13 @@ export default function PortfolioCard({ project, index, onSelect }: PortfolioCar
     >
       {/* Image Container */}
       <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-[#5d67f2]/10 to-[#8b5cf6]/5">
-        <div className="absolute inset-0 flex items-center justify-center">
-          <div className="text-center">
-            <motion.div
-              className="w-16 h-16 mx-auto mb-3 rounded-2xl bg-gradient-to-br from-[#5d67f2]/20 to-[#8b5cf6]/20 flex items-center justify-center"
-              whileHover={{ scale: 1.1, rotate: 5 }}
-              transition={{ duration: 0.3 }}
-            >
-              <span className="text-2xl font-bold text-[#5d67f2]/60">
-                {project.title.charAt(0)}
-              </span>
-            </motion.div>
-            <span className="text-xs text-gray-600 uppercase tracking-wider">
-              {project.categoryLabel}
-            </span>
-          </div>
-        </div>
+        <Image
+          src={project.image}
+          alt={project.title}
+          fill
+          className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+        />
 
         {/* Overlay on hover */}
         <motion.div

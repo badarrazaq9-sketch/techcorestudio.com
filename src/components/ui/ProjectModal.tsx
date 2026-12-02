@@ -20,7 +20,7 @@ import {
   Minimize2,
 } from "lucide-react";
 
-type Category = "all" | "web" | "app" | "logo" | "branding" | "ai" | "uiux";
+type Category = "all" | "web" | "ecom" | "app" | "logo" | "branding" | "custom";
 
 interface Project {
   id: number;
@@ -340,16 +340,15 @@ export default function ProjectModal({
                     transition={{ duration: 4, repeat: Infinity, repeatType: "reverse" }}
                     className="absolute inset-0"
                   />
-                  <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="w-32 h-32 mx-auto mb-6 rounded-3xl bg-gradient-to-br from-[#5d67f2]/20 to-[#8b5cf6]/20 flex items-center justify-center border border-[#5d67f2]/20">
-                        <span className="text-5xl font-bold text-[#5d67f2]/40">
-                          {project.title.charAt(0)}
-                        </span>
-                      </div>
-                      <p className="text-gray-400 text-lg font-medium">{project.title}</p>
-                      <p className="text-gray-600 text-sm mt-2">Scroll to zoom • Drag to pan</p>
-                    </div>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    className="absolute inset-0 w-full h-full object-contain"
+                    draggable={false}
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                    <p className="text-gray-600 text-sm mt-2 sr-only">Scroll to zoom • Drag to pan</p>
                   </div>
                 </div>
               </motion.div>
@@ -432,12 +431,14 @@ export default function ProjectModal({
                   </div>
 
                   <div className="flex flex-col gap-3 mb-8">
-                    <a
-                      href={project.link}
-                      className="flex items-center justify-center gap-2 px-4 py-3.5 bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6] text-white rounded-xl text-sm font-semibold transition-all shadow-lg shadow-[#5d67f2]/20 hover:shadow-[#5d67f2]/40"
-                    >
-                      <ExternalLink size={16} /> View Live Project
-                    </a>
+                    {project.link !== "#" && (
+                      <a
+                        href={project.link}
+                        className="flex items-center justify-center gap-2 px-4 py-3.5 bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6] text-white rounded-xl text-sm font-semibold transition-all shadow-lg shadow-[#5d67f2]/20 hover:shadow-[#5d67f2]/40"
+                      >
+                        <ExternalLink size={16} /> View Live Project
+                      </a>
+                    )}
                     <div className="flex gap-3">
                       <button className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-white/[0.03] border border-white/[0.08] text-gray-300 rounded-xl text-sm hover:border-white/[0.15] transition-all">
                         <Share2 size={16} /> Share
