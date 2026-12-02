@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import PDFDocument from "pdfkit";
+import { ADMIN_COOKIE, verifySessionToken } from "@/lib/admin-auth";
 
 export const runtime = "nodejs";
 
@@ -707,11 +708,9 @@ export async function POST(request: Request) {
 
     const cookieStore = await cookies();
 
-    const session = cookieStore.get(
-      "techcore_admin_session"
-    );
+    const session = cookieStore.get(ADMIN_COOKIE);
 
-    if (session?.value !== "authenticated") {
+    if (!(await verifySessionToken(session?.value))) {
       return NextResponse.json(
         {
           success: false,

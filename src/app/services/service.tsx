@@ -190,7 +190,7 @@ const ServicesHero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.3 }}
         >
-          <Link href="/ContactInfo">
+          <Link href="/contact">
           <motion.button
             whileHover={{ scale: 1.03, boxShadow: "0 0 40px rgba(93, 103, 242, 0.4)" }}
             whileTap={{ scale: 0.97 }}

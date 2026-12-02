@@ -251,7 +251,7 @@ export default function FAQSection() {
               <div className="text-gray-500 text-sm">
                 Our team is happy to help.{" "}
                 <a
-                  href="#contact"
+                  href="/contact"
                   className="text-[#5d67f2] hover:text-[#8b5cf6] transition-colors font-medium"
                 >
                   Contact us directly

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { supabase } from "@/lib/supabase";
 import { generateQuestionnairePDF } from "@/lib/pdf/questionnaire";
+import { ADMIN_COOKIE, verifySessionToken } from "@/lib/admin-auth";
 
 export async function GET(
   request: Request,
@@ -10,13 +11,11 @@ export async function GET(
   }
 ) {
   try {
-    // Check admin login
+    // Check admin login (HMAC-signed token)
     const cookieStore = await cookies();
-    const session = cookieStore.get(
-      "techcore_admin_session"
-    );
+    const session = cookieStore.get(ADMIN_COOKIE);
 
-    if (session?.value !== "authenticated") {
+    if (!(await verifySessionToken(session?.value))) {
       return NextResponse.json(
         {
           success: false,
