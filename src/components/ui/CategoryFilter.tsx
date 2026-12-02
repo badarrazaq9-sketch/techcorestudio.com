@@ -3,7 +3,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 
-type Category = "all" | "web" | "app" | "logo" | "branding" | "ai" | "uiux";
+type Category = "all" | "web" | "ecom" | "app" | "logo" | "branding" | "custom";
 
 interface CategoryItem {
   key: Category;
