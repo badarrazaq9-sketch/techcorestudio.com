@@ -1,7 +1,35 @@
 import { NextRequest, NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
+import {
+  missingTableFromError,
+  permissionDeniedFromError,
+} from "@/lib/supabase-errors";
 
 export const runtime = "nodejs";
+
+/**
+ * The NDA table has not been created yet (or the role has no access):
+ * the signing service is down for setup, not "link invalid".
+ * Public-facing, so no schema details leak — the admin dashboard
+ * names the table instead.
+ */
+function serviceUnavailable() {
+  return NextResponse.json(
+    {
+      error:
+        "The signing service is temporarily unavailable. Please try again later or contact info@techcorestudio.com.",
+    },
+    { status: 503 }
+  );
+}
+
+/** True when a Supabase error means the NDA table cannot be used at all. */
+function isNdaTableUnavailable(error: unknown): boolean {
+  return (
+    missingTableFromError(error) === "website_ndas" ||
+    permissionDeniedFromError(error)
+  );
+}
 
 export async function GET(
   request: NextRequest,
@@ -40,6 +68,10 @@ export async function GET(
 
     if (ndaError) {
       console.error("NDA lookup error:", ndaError);
+
+      if (isNdaTableUnavailable(ndaError)) {
+        return serviceUnavailable();
+      }
 
       return NextResponse.json(
         { error: "Unable to load NDA" },
@@ -104,6 +136,10 @@ export async function GET(
   } catch (error) {
     console.error("Public NDA API error:", error);
 
+    if (isNdaTableUnavailable(error)) {
+      return serviceUnavailable();
+    }
+
     return NextResponse.json(
       { error: "Something went wrong" },
       { status: 500 }
@@ -161,6 +197,10 @@ export async function POST(
     if (ndaError) {
       console.error("NDA lookup error:", ndaError);
 
+      if (isNdaTableUnavailable(ndaError)) {
+        return serviceUnavailable();
+      }
+
       return NextResponse.json(
         { error: "Unable to load NDA" },
         { status: 500 }
@@ -192,6 +232,10 @@ export async function POST(
     if (updateError) {
       console.error("NDA sign error:", updateError);
 
+      if (isNdaTableUnavailable(updateError)) {
+        return serviceUnavailable();
+      }
+
       return NextResponse.json(
         { error: "Unable to record signature" },
         { status: 500 }
@@ -209,6 +253,10 @@ export async function POST(
     });
   } catch (error) {
     console.error("Public NDA sign error:", error);
+
+    if (isNdaTableUnavailable(error)) {
+      return serviceUnavailable();
+    }
 
     return NextResponse.json(
       { error: "Something went wrong" },

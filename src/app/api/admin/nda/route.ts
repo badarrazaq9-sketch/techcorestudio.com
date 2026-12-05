@@ -4,6 +4,39 @@ import crypto from "crypto";
 
 import { supabase } from "@/lib/supabase";
 import { ADMIN_COOKIE, verifySessionToken } from "@/lib/admin-auth";
+import {
+  missingTableFromError,
+  permissionDeniedFromError,
+} from "@/lib/supabase-errors";
+
+/** Admin-only guidance: the schema SQL creates this table. */
+function tableSetupError(table: string): string {
+  return `The ${table} table is not set up yet in the TechCore Supabase project — create it in the Supabase SQL Editor.`;
+}
+
+/** Admin-only guidance: the table exists but the role has no access. */
+function tablePermissionError(table: string): string {
+  return `The database role has no permission on the ${table} table — run the GRANT statements in supabase/migrations/002_add_admin_login_attempts_and_logs.sql in the Supabase SQL Editor.`;
+}
+
+/**
+ * Exact setup cause for a Supabase error, or null when it is an ordinary
+ * failure. Each database step reports its own table, so a failure in the
+ * lead lookup is never blamed on the NDA table (or vice versa).
+ */
+function setupErrorFor(error: unknown): string | null {
+  const missing = missingTableFromError(error);
+  if (missing) return tableSetupError(missing);
+  if (permissionDeniedFromError(error)) {
+    const message =
+      error && typeof error === "object" && "message" in error
+        ? String((error as { message: unknown }).message)
+        : "";
+    const match = /for table ([A-Za-z0-9_]+)/.exec(message);
+    return tablePermissionError(match ? match[1] : "website_ndas");
+  }
+  return null;
+}
 
 export async function POST(request: Request) {
   try {
@@ -69,7 +102,8 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           success: false,
-          error: "Failed to find questionnaire lead.",
+          error:
+            setupErrorFor(leadError) ?? "Failed to find questionnaire lead.",
         },
         { status: 500 }
       );
@@ -112,7 +146,8 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           success: false,
-          error: "Failed to check existing NDA.",
+          error:
+            setupErrorFor(existingError) ?? "Failed to check existing NDA.",
         },
         { status: 500 }
       );
@@ -181,7 +216,7 @@ export async function POST(request: Request) {
       return NextResponse.json(
         {
           success: false,
-          error: "Failed to create NDA.",
+          error: setupErrorFor(ndaError) ?? "Failed to create NDA.",
         },
         { status: 500 }
       );
@@ -218,6 +253,7 @@ export async function POST(request: Request) {
       },
     });
   } catch (error) {
+    // Log the detail server-side; the client gets a safe generic message.
     console.error(
       "❌ NDA API error:",
       error
@@ -226,10 +262,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         success: false,
-        error:
-          error instanceof Error
-            ? error.message
-            : "Failed to create NDA.",
+        error: "Failed to create the NDA signing link. Please try again.",
       },
       { status: 500 }
     );
