@@ -1,10 +1,18 @@
 import PDFDocument from "pdfkit";
 import fs from "fs";
 import path from "path";
+import {
+  parseServiceDetails,
+  serviceLabel,
+} from "@/lib/questionnaire-services";
 
 type QuestionnaireData = {
   id?: number;
   created_at?: string;
+
+  // Added by migration 001 (service questionnaires).
+  service?: string;
+  service_details?: string;
 
   client_name?: string;
   email?: string;
@@ -53,11 +61,11 @@ export async function generateQuestionnairePDF(
         size: "A4",
         margin: 50,
         info: {
-          Title: `Website Project Requirements - ${
+          Title: `${serviceLabel(data.service)} Project Requirements - ${
             data.client_name || "Client"
           }`,
           Author: "TechCore Studio",
-          Subject: "Website Project Requirements",
+          Subject: `${serviceLabel(data.service)} Project Requirements`,
         },
       });
 
@@ -132,7 +140,7 @@ export async function generateQuestionnairePDF(
         .font("Helvetica")
         .fontSize(8)
         .text(
-          "WEBSITE PROJECT REQUIREMENTS",
+          `${serviceLabel(data.service).toUpperCase()} PROJECT REQUIREMENTS`,
           350,
           55,
           {
@@ -146,7 +154,7 @@ export async function generateQuestionnairePDF(
         .font("Helvetica-Bold")
         .fontSize(18)
         .text(
-          "Website Project Requirements",
+          `${serviceLabel(data.service)} Project Requirements`,
           50,
           125
         );
@@ -290,6 +298,36 @@ export async function generateQuestionnairePDF(
         "Industry",
         data.industry
       );
+
+      addField(
+        doc,
+        "Service Requested",
+        serviceLabel(data.service)
+      );
+
+      /*
+       * ========================================
+       * SERVICE DETAILS
+       * ========================================
+       */
+
+      const serviceDetails = parseServiceDetails(
+        data.service,
+        data.service_details
+      );
+
+      if (serviceDetails.length > 0) {
+        addSection(
+          doc,
+          `${serviceLabel(data.service)} Details`,
+          blue,
+          borderGray
+        );
+
+        for (const detail of serviceDetails) {
+          addField(doc, detail.label, detail.value, true);
+        }
+      }
 
       /*
        * ========================================
@@ -638,7 +676,7 @@ export async function generateQuestionnairePDF(
        * ========================================
        */
 
-      addFooter(doc);
+      addFooter(doc, serviceLabel(data.service));
 
       /*
        * ========================================
@@ -771,7 +809,8 @@ function addField(
  */
 
 function addFooter(
-  doc: PDFKit.PDFDocument
+  doc: PDFKit.PDFDocument,
+  serviceName: string
 ) {
   const footerY =
     doc.page.height - 38;
@@ -791,7 +830,7 @@ function addFooter(
     .font("Helvetica")
     .fontSize(7.5)
     .text(
-      "TechCore Studio • Website Project Requirements",
+      `TechCore Studio • ${serviceName} Project Requirements`,
       50,
       footerY,
       {

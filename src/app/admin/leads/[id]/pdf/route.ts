@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { cookies } from "next/headers";
 import { supabase } from "@/lib/supabase";
 import { generateQuestionnairePDF } from "@/lib/pdf/questionnaire";
+import { serviceLabel } from "@/lib/questionnaire-services";
 import { ADMIN_COOKIE, verifySessionToken } from "@/lib/admin-auth";
 
 export async function GET(
@@ -111,8 +112,13 @@ export async function GET(
         )
         .slice(0, 60) || "Client";
 
+    const serviceName = serviceLabel(lead.service).replace(
+      /\s+/g,
+      "-"
+    );
+
     const filename =
-      `Website-Requirements-${safeName}-${lead.id}.pdf`;
+      `${serviceName}-Requirements-${safeName}-${lead.id}.pdf`;
 
     console.log(
       "📥 Download filename:",
