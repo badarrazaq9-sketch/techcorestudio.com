@@ -18,6 +18,12 @@ import {
 
 import NdaModal from "@/components/admin/NdaModal";
 
+import {
+  SERVICES,
+  parseServiceDetails,
+  serviceLabel,
+} from "@/lib/questionnaire-services";
+
 
 
 type WebsiteLead = {
@@ -25,6 +31,12 @@ type WebsiteLead = {
   id: number;
 
   created_at: string;
+
+  // Added by migration 001 (service questionnaires).
+  // Old rows have neither — they are the original Website Workbook.
+  service?: string;
+
+  service_details?: string;
 
 
 
@@ -202,6 +214,15 @@ export default function AdminLeadsPage() {
 
 
 
+  // Filter questionnaire leads by the service they asked for.
+  // "all" = every service; rows without a service are the
+  // original Website Workbook and count as "website".
+  const [serviceFilter, setServiceFilter] =
+
+    useState<string>("all");
+
+
+
   const [sortOrder, setSortOrder] =
 
     useState<SortOrder>("newest");
@@ -340,6 +361,26 @@ export default function AdminLeadsPage() {
 
 
 
+  // Services present in the data, with counts, for the filter.
+  const serviceOptions = useMemo(() => {
+    const counts = new Map<string, number>();
+
+    for (const lead of websiteLeads) {
+      const value = lead.service || "website";
+      counts.set(value, (counts.get(value) || 0) + 1);
+    }
+
+    return SERVICES.filter((s) => counts.has(s.value)).map(
+      (s) => ({
+        value: s.value,
+        label: s.label,
+        count: counts.get(s.value) || 0,
+      })
+    );
+  }, [websiteLeads]);
+
+
+
   const filteredWebsiteLeads =
 
     useMemo(() => {
@@ -351,6 +392,17 @@ export default function AdminLeadsPage() {
 
 
       let results = [...websiteLeads];
+
+
+
+      // Service filter — rows without a service are the original
+      // Website Workbook and count as "website".
+      if (serviceFilter !== "all") {
+        results = results.filter(
+          (lead) =>
+            (lead.service || "website") === serviceFilter
+        );
+      }
 
 
 
@@ -371,6 +423,8 @@ export default function AdminLeadsPage() {
               lead.business_name,
 
               lead.industry,
+
+              serviceLabel(lead.service),
 
               lead.purpose,
 
@@ -435,6 +489,8 @@ export default function AdminLeadsPage() {
       search,
 
       sortOrder,
+
+      serviceFilter,
 
     ]);
 
@@ -580,9 +636,7 @@ export default function AdminLeadsPage() {
 
             category:
 
-              lead.industry ||
-
-              "Website Project",
+              serviceLabel(lead.service),
 
 
 
@@ -853,6 +907,20 @@ export default function AdminLeadsPage() {
     const phone =
 
       website?.phone || "";
+
+
+
+    const serviceDetails = website
+
+      ? parseServiceDetails(
+
+          website.service,
+
+          website.service_details
+
+        )
+
+      : [];
 
 
 
@@ -1192,6 +1260,24 @@ export default function AdminLeadsPage() {
 
                   <InfoItem
 
+                    label="Service Requested"
+
+                    value={
+
+                      serviceLabel(
+
+                        website.service
+
+                      )
+
+                    }
+
+                  />
+
+
+
+                  <InfoItem
+
                     label="Website Purpose"
 
                     value={
@@ -1501,6 +1587,48 @@ export default function AdminLeadsPage() {
                   />
 
                 </InfoSection>
+
+
+
+                {serviceDetails.length > 0 && (
+
+                  <InfoSection
+
+                    number="08"
+
+                    title="Service Details"
+
+                    subtitle={`Answers to the ${serviceLabel(
+
+                      website.service
+
+                    )} questions`}
+
+                  >
+
+                    {serviceDetails.map(
+
+                      (detail) => (
+
+                        <InfoItem
+
+                          key={detail.label}
+
+                          label={detail.label}
+
+                          value={detail.value}
+
+                          wide
+
+                        />
+
+                      )
+
+                    )}
+
+                  </InfoSection>
+
+                )}
 
 
 
@@ -2152,6 +2280,58 @@ export default function AdminLeadsPage() {
 
                 <select
 
+                  value={serviceFilter}
+
+                  onChange={(event) =>
+
+                    setServiceFilter(
+
+                      event.target.value
+
+                    )
+
+                  }
+
+                  className="h-12 px-4 rounded-xl bg-gray-50 border border-gray-200 text-sm font-medium text-gray-700 outline-none focus:border-gray-400"
+
+                >
+
+                  <option value="all">
+
+                    All services
+
+                  </option>
+
+
+
+                  {serviceOptions.map(
+
+                    (option) => (
+
+                      <option
+
+                        key={option.value}
+
+                        value={option.value}
+
+                      >
+
+                        {option.label} (
+
+                        {option.count})
+
+                      </option>
+
+                    )
+
+                  )}
+
+                </select>
+
+
+
+                <select
+
                   value={sortOrder}
 
                   onChange={(event) =>
@@ -2777,7 +2957,7 @@ function WebsiteLeadTable({
 
                   <th className="th">
 
-                    Industry
+                    Service
 
                   </th>
 
@@ -2893,9 +3073,7 @@ function WebsiteLeadTable({
 
                       <span className="inline-flex px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-medium">
 
-                        {lead.industry ||
-
-                          "Not specified"}
+                        {serviceLabel(lead.service)}
 
                       </span>
 
