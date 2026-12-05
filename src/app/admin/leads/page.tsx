@@ -164,6 +164,26 @@ type UnifiedLead = {
 
 
 
+type LoginLog = {
+
+  id: number;
+
+  created_at: string;
+
+  email: string;
+
+  ip_address: string;
+
+  location: string | null;
+
+  device: string;
+
+  success: boolean;
+
+};
+
+
+
 export default function AdminLeadsPage() {
 
   const [websiteLeads, setWebsiteLeads] =
@@ -175,6 +195,12 @@ export default function AdminLeadsPage() {
   const [contactLeads, setContactLeads] =
 
     useState<ContactLead[]>([]);
+
+
+
+  const [loginLogs, setLoginLogs] =
+
+    useState<LoginLog[]>([]);
 
 
 
@@ -324,9 +350,49 @@ export default function AdminLeadsPage() {
 
 
 
+  async function loadLoginLogs() {
+
+    // Login history is optional: a failure (table not created yet)
+    // simply leaves the section hidden.
+    try {
+
+      const response = await fetch(
+
+        "/api/admin/login-logs",
+
+        {
+
+          method: "GET",
+
+          cache: "no-store",
+
+        }
+
+      );
+
+      const data = await response.json();
+
+      if (response.ok && Array.isArray(data.logs)) {
+
+        setLoginLogs(data.logs);
+
+      }
+
+    } catch {
+
+      // Ignore — the leads list still loads.
+
+    }
+
+  }
+
+
+
   useEffect(() => {
 
     loadLeads();
+
+    loadLoginLogs();
 
   }, []);
 
@@ -1993,6 +2059,107 @@ export default function AdminLeadsPage() {
             />
 
           </div>
+
+
+
+          {/* Recent admin logins — every sign-in attempt with IP address,
+              location and device. Empty until migration 002 is run. */}
+          {loginLogs.length > 0 && (
+
+            <div className="bg-white border border-gray-200 rounded-2xl shadow-sm mb-6">
+
+              <div className="px-5 py-4 border-b border-gray-100">
+
+                <h2 className="text-base font-bold text-gray-900">
+                  Recent logins
+                </h2>
+
+                <p className="text-xs text-gray-500 mt-0.5">
+                  Every admin sign-in attempt, with IP address, location and device.
+                </p>
+
+              </div>
+
+              <div className="overflow-x-auto">
+
+                <table className="w-full text-sm">
+
+                  <thead>
+
+                    <tr className="border-b border-gray-100">
+
+                      <th className={th}>Time</th>
+
+                      <th className={th}>Email</th>
+
+                      <th className={th}>IP address</th>
+
+                      <th className={th}>Location</th>
+
+                      <th className={th}>Device</th>
+
+                      <th className={th}>Status</th>
+
+                    </tr>
+
+                  </thead>
+
+                  <tbody>
+
+                    {loginLogs.map((log) => (
+
+                      <tr
+                        key={log.id}
+                        className="border-b border-gray-50 last:border-0"
+                      >
+
+                        <td className="px-5 py-3 text-gray-500 whitespace-nowrap">
+                          {formatRelative(log.created_at)}
+                        </td>
+
+                        <td className="px-5 py-3 text-gray-900">
+                          {log.email}
+                        </td>
+
+                        <td className="px-5 py-3 text-gray-500 whitespace-nowrap">
+                          {log.ip_address}
+                        </td>
+
+                        <td className="px-5 py-3 text-gray-500">
+                          {log.location || "—"}
+                        </td>
+
+                        <td className="px-5 py-3 text-gray-500">
+                          {log.device}
+                        </td>
+
+                        <td className="px-5 py-3">
+
+                          <span
+                            className={
+                              log.success
+                                ? "inline-flex rounded-full border border-green-200 bg-green-50 px-2 py-0.5 text-xs font-medium text-green-700"
+                                : "inline-flex rounded-full border border-red-200 bg-red-50 px-2 py-0.5 text-xs font-medium text-red-700"
+                            }
+                          >
+                            {log.success ? "Success" : "Failed"}
+                          </span>
+
+                        </td>
+
+                      </tr>
+
+                    ))}
+
+                  </tbody>
+
+                </table>
+
+              </div>
+
+            </div>
+
+          )}
 
 
 
