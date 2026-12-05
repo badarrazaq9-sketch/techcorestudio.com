@@ -33,6 +33,17 @@ export default function AdminLoginPage() {
       const data = await response.json();
 
       if (!response.ok) {
+        if (response.status === 429) {
+          // Locked out by the brute-force protection — show the server's
+          // "try again later" message. Every other failure stays generic.
+          setError(
+            typeof data?.error === "string" && data.error
+              ? data.error
+              : "Too many failed login attempts. Please wait a few minutes and try again."
+          );
+          setLoading(false);
+          return;
+        }
         setError(data.error || "Invalid email or password.");
         setLoading(false);
         return;
