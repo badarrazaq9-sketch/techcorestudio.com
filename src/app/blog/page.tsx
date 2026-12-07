@@ -1,0 +1,180 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import AnimatedBackground from "@/components/background/AnimatedBackground";
+import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
+import ContactSection from "@/components/sections/ContactSection";
+import { ArrowRight } from "lucide-react";
+
+export const metadata: Metadata = {
+  title: "Blog | Software, SaaS and AI Guides for UK and US Businesses",
+  description:
+    "Practical guides on custom software, SaaS, AI agents and app development from TechCore Studio, a UK and USA software house in London and South Carolina.",
+  alternates: { canonical: "https://techcorestudio.com/blog" },
+  openGraph: {
+    title: "Blog | TechCore Studio",
+    description:
+      "Practical guides on custom software, SaaS, AI agents and app development from TechCore Studio, a UK and USA software house.",
+    url: "https://techcorestudio.com/blog",
+    siteName: "TechCore Studio",
+    type: "website",
+    locale: "en_GB",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blog | TechCore Studio",
+    description:
+      "Practical guides on custom software, SaaS, AI agents and app development from TechCore Studio.",
+  },
+};
+
+const blogSchema = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": "https://techcorestudio.com/blog#blog",
+  name: "TechCore Studio Blog",
+  url: "https://techcorestudio.com/blog",
+  description:
+    "Practical guides on custom software, SaaS, AI agents and app development from TechCore Studio.",
+  publisher: {
+    "@type": "Organization",
+    name: "TechCore Studio",
+    url: "https://techcorestudio.com",
+  },
+  blogPost: [
+    {
+      "@type": "BlogPosting",
+      headline: "AI Agent Development: What Your Business Should Build in 2026",
+      url: "https://techcorestudio.com/blog/ai-agent-development",
+      datePublished: "2026-12-07",
+    },
+    {
+      "@type": "BlogPosting",
+      headline: "Custom SaaS Development Cost Timeline and How to Choose a Partner",
+      url: "https://techcorestudio.com/blog/custom-saas-development",
+      datePublished: "2026-12-07",
+    },
+    {
+      "@type": "BlogPosting",
+      headline: "Bespoke Software Development in the UK: Costs Process and How to Choose a Partner",
+      url: "https://techcorestudio.com/blog/bespoke-software-development-uk",
+      datePublished: "2026-12-07",
+    },
+    {
+      "@type": "BlogPosting",
+      headline: "App Developers UK: How to Choose the Right Team for Your Mobile App",
+      url: "https://techcorestudio.com/blog/app-developers-uk",
+      datePublished: "2026-12-07",
+    },
+  ],
+};
+
+const POSTS = [
+  {
+    slug: "ai-agent-development",
+    tag: "AI Development",
+    market: "USA",
+    title: "AI Agent Development: What Your Business Should Build in 2026",
+    excerpt:
+      "Chatbots answer questions. Agents do the work. Here is how to tell which one your business actually needs, what each one costs, and what to skip for now.",
+    date: "7 December 2026",
+    readTime: "8 min read",
+  },
+  {
+    slug: "custom-saas-development",
+    tag: "SaaS Development",
+    market: "USA",
+    title: "Custom SaaS Development Cost Timeline and How to Choose a Partner",
+    excerpt:
+      "What a custom SaaS product really costs, how long it takes, and how to choose a development partner who will still be there after launch.",
+    date: "7 December 2026",
+    readTime: "9 min read",
+  },
+  {
+    slug: "bespoke-software-development-uk",
+    tag: "Custom Software",
+    market: "UK",
+    title: "Bespoke Software Development in the UK: Costs Process and How to Choose a Partner",
+    excerpt:
+      "When off the shelf software starts costing you hours every week, bespoke is the answer. UK costs, the process from discovery to launch, and how to pick the right partner.",
+    date: "7 December 2026",
+    readTime: "8 min read",
+  },
+  {
+    slug: "app-developers-uk",
+    tag: "App Development",
+    market: "UK",
+    title: "App Developers UK: How to Choose the Right Team for Your Mobile App",
+    excerpt:
+      "A practical vetting guide for founders: what to check in a UK app team, what an app should cost, how long it takes, and the red flags that mean walk away.",
+    date: "7 December 2026",
+    readTime: "8 min read",
+  },
+];
+
+export default function BlogIndexPage() {
+  return (
+    <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-[#08080e]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
+      />
+      <AnimatedBackground />
+      <Navbar />
+
+      <section className="relative pt-40 pb-16 px-6">
+        <div className="max-w-7xl mx-auto text-center">
+          <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-300 text-xs font-semibold uppercase tracking-widest mb-8">
+            Blog
+          </span>
+          <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
+            Guides for Businesses{" "}
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6]">
+              Building Software
+            </span>
+          </h1>
+          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+            Honest, practical guides on custom software, SaaS, AI and apps, written by the team that builds them for clients in the UK and the USA.
+          </p>
+        </div>
+      </section>
+
+      <section className="relative pb-24 px-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {POSTS.map((post) => (
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}`}
+                className="group p-8 rounded-3xl border border-white/10 bg-white/[0.03] hover:border-[#5d67f2]/50 hover:bg-white/[0.05] transition-colors flex flex-col"
+              >
+                <div className="flex items-center gap-3 mb-5">
+                  <span className="text-[#7b85ff] font-semibold uppercase tracking-[0.2em] text-xs">
+                    {post.tag}
+                  </span>
+                  <span className="text-gray-500 text-xs">|</span>
+                  <span className="text-gray-500 text-xs">{post.market}</span>
+                </div>
+                <h2 className="text-2xl font-bold mb-4 group-hover:text-[#7b85ff] transition-colors">
+                  {post.title}
+                </h2>
+                <p className="text-gray-400 leading-relaxed mb-6 flex-grow">{post.excerpt}</p>
+                <div className="flex items-center justify-between">
+                  <span className="text-gray-500 text-sm">
+                    {post.date} · {post.readTime}
+                  </span>
+                  <span className="inline-flex items-center gap-2 text-[#7b85ff] font-semibold text-sm">
+                    Read guide <ArrowRight size={16} />
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ContactSection />
+      <Footer />
+    </div>
+  );
+}

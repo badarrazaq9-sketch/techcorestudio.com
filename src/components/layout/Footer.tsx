@@ -1,8 +1,15 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, MapPin } from "lucide-react";
+import {
+  ArrowRight,
+  MessageCircle,
+  Share2,
+  Link2,
+  Mail,
+  MapPin,
+} from "lucide-react";
 import Link from "next/link"; // ← ADD THIS IMPORT
 
 const footerLinks = {
@@ -16,8 +23,18 @@ const footerLinks = {
   ],
   Company: [
     { name: "About Us", href: "/about" },
-    { name: "Questionnaire", href: "/questionnaire" },
+    { name: "Careers", href: "#" }, // Add /careers page if needed
+    { name: "Blog", href: "/blog" }, // Blog live 7 Dec 2026
+    { name: "Press Kit", href: "#" },
+    { name: "Partners", href: "#" },
   ],
+  // Resources: [
+  //   { name: "Documentation", href: "#" },
+  //   { name: "Help Center", href: "#" },
+  //   { name: "Community", href: "#" },
+  //   { name: "Status", href: "#" },
+  //   { name: "Changelog", href: "#" },
+  // ],
   Legal: [
     { name: "Privacy Policy", href: "/privacy-policy" },
     { name: "Terms of Service", href: "/terms-of-service" },
@@ -29,6 +46,24 @@ const footerLinks = {
 
 const socialLinks = [
   {
+    icon: <MessageCircle size={18} />,
+    href: "#",
+    label: "Chat",
+    color: "hover:bg-[#5d67f2]/20 hover:text-[#5d67f2]",
+  },
+  {
+    icon: <Share2 size={18} />,
+    href: "#",
+    label: "Share",
+    color: "hover:bg-[#8b5cf6]/20 hover:text-[#8b5cf6]",
+  },
+  {
+    icon: <Link2 size={18} />,
+    href: "#",
+    label: "Link",
+    color: "hover:bg-[#ec4899]/20 hover:text-[#ec4899]",
+  },
+  {
     icon: <Mail size={18} />,
     href: "mailto:info@techcorestudio.com",
     label: "Email",
@@ -37,6 +72,9 @@ const socialLinks = [
 ];
 
 export default function Footer() {
+  const [email, setEmail] = useState("");
+  const [isSubscribed, setIsSubscribed] = useState(false);
+
   return (
     <footer
       id="footer"
@@ -79,6 +117,37 @@ export default function Footer() {
                 London, UK • South Carolina, USA
               </span>
             </div>
+
+            {/* Newsletter */}
+            <div className="flex gap-2">
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="Enter your email"
+                className="flex-1 px-4 py-3 bg-white/[0.03] border border-white/[0.08] rounded-lg text-white placeholder-gray-600 focus:outline-none focus:border-[#5d67f2]/50 transition-all duration-300 text-sm hover:border-white/[0.15]"
+              />
+              <motion.button
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                onClick={() => {
+                  setIsSubscribed(true);
+                  setEmail("");
+                }}
+                className="px-4 py-3 bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6] text-white rounded-lg hover:from-[#4f57d9] hover:to-[#7c4ce6] transition-all duration-300 shadow-lg shadow-[#5d67f2]/20"
+              >
+                <ArrowRight size={18} />
+              </motion.button>
+            </div>
+            {isSubscribed && (
+              <motion.p
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                className="text-sm text-[#5d67f2] mt-2"
+              >
+                Thanks for subscribing!
+              </motion.p>
+            )}
           </motion.div>
 
           {/* Links Columns */}
