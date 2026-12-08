@@ -66,6 +66,12 @@ const blogSchema = {
       url: "https://techcorestudio.com/blog/app-developers-uk",
       datePublished: "2026-12-07",
     },
+    {
+      "@type": "BlogPosting",
+      headline: "Mobile App Development Trends 2026: The AI Features Worth Building",
+      url: "https://techcorestudio.com/blog/mobile-app-development-trends-2026",
+      datePublished: "2026-12-08",
+    },
   ],
 };
 
@@ -108,6 +114,16 @@ const POSTS = [
     excerpt:
       "A practical vetting guide for founders: what to check in a UK app team, what an app should cost, how long it takes, and the red flags that mean walk away.",
     date: "7 December 2026",
+    readTime: "8 min read",
+  },
+  {
+    slug: "mobile-app-development-trends-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "Mobile App Development Trends 2026: The AI Features Worth Building",
+    excerpt:
+      "On-device AI, AI-assisted engineering, cross-platform by default and privacy by design, with what to build now and what to skip.",
+    date: "8 December 2026",
     readTime: "8 min read",
   },
 ];
