@@ -25,6 +25,10 @@ import {
 
 import Footer from '@/components/layout/Footer';
 import Navbar from '@/components/layout/Navbar';
+import {
+  SERVICES,
+  getService,
+} from '@/lib/questionnaire-services';
 
 export default function WorkbookPage() {
   const [loading, setLoading] = useState(false);
@@ -34,6 +38,25 @@ export default function WorkbookPage() {
   const [hasWebsite, setHasWebsite] = useState('');
   const [hasDomain, setHasDomain] = useState('');
   const [hasHosting, setHasHosting] = useState('');
+
+  // Which service the client is asking for (default: the original
+  // Website Workbook). Each service shows its own questions below.
+  const [service, setService] = useState('website');
+  const [serviceDetails, setServiceDetails] = useState<
+    Record<string, string>
+  >({});
+
+  const chooseService = (value: string) => {
+    setService(value);
+    setServiceDetails({});
+  };
+
+  const updateServiceDetail = (key: string, value: string) => {
+    setServiceDetails((p) => ({
+      ...p,
+      [key]: value,
+    }));
+  };
 
   const fileInputRef = useRef<HTMLInputElement>(null);
 
@@ -91,7 +114,9 @@ export default function WorkbookPage() {
           logoChoice,
           hasWebsite,
           hasDomain,
-          hasHosting
+          hasHosting,
+          service,
+          serviceDetails
         })
       });
 
@@ -190,7 +215,9 @@ export default function WorkbookPage() {
           <div className="text-center mb-10">
 
             <h1 className="text-3xl font-black gradient-text mb-2">
-              Website Workbook
+              {service === 'website'
+                ? 'Website Workbook'
+                : `${getService(service).label} Workbook`}
             </h1>
 
             <p className="text-white/60 font-medium">
@@ -203,6 +230,62 @@ export default function WorkbookPage() {
             onSubmit={submit}
             className="space-y-6"
           >
+
+            {/* SERVICE */}
+
+            <div className="glass rounded-2xl p-6">
+
+              <div className="flex items-center gap-3 mb-6 pb-4 border-b border-white/10">
+
+                <div className="w-10 h-10 bg-[#5d67f2]/20 rounded-xl flex items-center justify-center">
+
+                  <Briefcase className="w-5 h-5 text-[#5d67f2]" />
+
+                </div>
+
+                <h2 className="text-xl font-black text-white">
+                  What do you need?
+                </h2>
+
+              </div>
+
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+
+                {SERVICES.map((s) => (
+
+                  <button
+                    key={s.value}
+                    type="button"
+                    onClick={() => chooseService(s.value)}
+                    className={`py-3 px-3 rounded-xl border-2 font-bold text-left transition-all ${
+                      service === s.value
+                        ? 'border-[#5d67f2] bg-[#5d67f2] text-white shadow-lg shadow-[#5d67f2]/25'
+                        : 'border-white/10 bg-white/5 text-white/70 hover:border-[#5d67f2]/50'
+                    }`}
+                  >
+
+                    <span className="block text-sm">
+                      {s.label}
+                    </span>
+
+                    <span className="block text-[11px] font-medium opacity-70 mt-1 leading-snug">
+                      {s.shortLabel === 'Website'
+                        ? 'New site or redesign'
+                        : s.description}
+                    </span>
+
+                  </button>
+
+                ))}
+
+              </div>
+
+              <p className="text-white/50 text-xs font-medium mt-4">
+                {getService(service).description}
+              </p>
+
+            </div>
+
 
             {/* CLIENT INFORMATION */}
 
@@ -527,7 +610,102 @@ export default function WorkbookPage() {
             </div>
 
 
-            {/* WEBSITE QUESTIONS */}
+            {/* SERVICE QUESTIONS — shown for every service except
+                Website, which uses the Website Questions section below */}
+
+            {service !== 'website' && (
+
+              <div className="glass rounded-2xl p-6">
+
+                <div className="flex items-center gap-3 mb-6 pb-4 border-b border-white/10">
+
+                  <div className="w-10 h-10 bg-[#5d67f2]/20 rounded-xl flex items-center justify-center">
+
+                    <Lightbulb className="w-5 h-5 text-[#5d67f2]" />
+
+                  </div>
+
+                  <h2 className="text-xl font-black text-white">
+                    {getService(service).label} Questions
+                  </h2>
+
+                </div>
+
+                <div className="space-y-5">
+
+                  {getService(service).questions.map((q) => (
+
+                    <div key={q.key}>
+
+                      <label className="text-sm font-bold text-white/90 flex items-center gap-2 mb-2">
+
+                        {q.label}
+
+                      </label>
+
+                      {q.type === 'select' ? (
+
+                        <select
+                          value={serviceDetails[q.key] || ''}
+                          onChange={(e) =>
+                            updateServiceDetail(q.key, e.target.value)
+                          }
+                          className="w-full px-4 py-3 rounded-xl border border-white/10 bg-[#0a0a14] text-white focus:border-[#5d67f2] focus:ring-2 focus:ring-[#5d67f2]/20 outline-none font-medium"
+                        >
+
+                          <option value="">
+                            Select...
+                          </option>
+
+                          {q.options?.map((o) => (
+
+                            <option key={o.value} value={o.value}>
+                              {o.label}
+                            </option>
+
+                          ))}
+
+                        </select>
+
+                      ) : q.type === 'textarea' ? (
+
+                        <textarea
+                          rows={3}
+                          placeholder={q.placeholder}
+                          value={serviceDetails[q.key] || ''}
+                          onChange={(e) =>
+                            updateServiceDetail(q.key, e.target.value)
+                          }
+                          className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 text-white focus:border-[#5d67f2] focus:ring-2 focus:ring-[#5d67f2]/20 outline-none font-medium placeholder:text-white/30 resize-none"
+                        />
+
+                      ) : (
+
+                        <input
+                          placeholder={q.placeholder}
+                          value={serviceDetails[q.key] || ''}
+                          onChange={(e) =>
+                            updateServiceDetail(q.key, e.target.value)
+                          }
+                          className="w-full px-4 py-3 rounded-xl border border-white/10 bg-white/5 text-white focus:border-[#5d67f2] focus:ring-2 focus:ring-[#5d67f2]/20 outline-none font-medium placeholder:text-white/30"
+                        />
+
+                      )}
+
+                    </div>
+
+                  ))}
+
+                </div>
+
+              </div>
+
+            )}
+
+
+            {/* WEBSITE QUESTIONS — Website service only */}
+
+            {service === 'website' && (
 
             <div className="glass rounded-2xl p-6">
 
@@ -797,8 +975,12 @@ export default function WorkbookPage() {
 
             </div>
 
+            )}
 
-            {/* INFRASTRUCTURE */}
+
+            {/* INFRASTRUCTURE — Website service only */}
+
+            {service === 'website' && (
 
             <div className="glass rounded-2xl p-6">
 
@@ -971,6 +1153,8 @@ export default function WorkbookPage() {
 
             </div>
 
+            )}
+
 
             {/* EXTRA NOTES */}
 
@@ -1024,7 +1208,11 @@ export default function WorkbookPage() {
                 <>
                   <Send className="w-6 h-6" />
 
-                  Submit Website Requirements
+                  Submit{' '}
+                  {service === 'website'
+                    ? 'Website'
+                    : getService(service).label}{' '}
+                  Requirements
                 </>
 
               )}
