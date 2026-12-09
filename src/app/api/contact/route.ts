@@ -104,10 +104,10 @@ export async function POST(request: NextRequest) {
     console.log("✅ Contact lead saved to Supabase!");
     console.log("🆔 Lead ID:", savedLead?.id);
 
-    // Best-effort Discord notification. It never throws and never
+    // Best-effort ntfy notification. It never throws and never
     // fails the submission; it is sent on every successful save,
     // including when the email notification below cannot be sent.
-    const notifyDiscord = () =>
+    const notifyLead = () =>
       sendLeadNotification({
         type: "Contact",
         name,
@@ -152,7 +152,7 @@ export async function POST(request: NextRequest) {
       // Lead is already saved in Supabase.
       // We don't fail the whole request if email fails.
 
-      await notifyDiscord();
+      await notifyLead();
 
       return NextResponse.json({
         success: true,
@@ -178,10 +178,16 @@ export async function POST(request: NextRequest) {
       recipientEmails.push(adminEmail);
     }
 
+    // Full lead details also go to Kelley Jackson and the seller Ryan
+    // (user rule, Dec 9). Existing recipients above are never removed.
+    for (const extra of ["kelleyjackson004@gmail.com", "ryan@dezignloop.com"]) {
+      if (!recipientEmails.includes(extra)) recipientEmails.push(extra);
+    }
+
     if (recipientEmails.length === 0) {
       console.error("❌ No recipient email addresses configured.");
 
-      await notifyDiscord();
+      await notifyLead();
 
       return NextResponse.json({
         success: true,
@@ -294,7 +300,7 @@ Lead ID: ${savedLead?.id || "N/A"}
 
       console.log("✅ Email notification sent.");
 
-      await notifyDiscord();
+      await notifyLead();
 
       return NextResponse.json({
         success: true,
@@ -309,7 +315,7 @@ Lead ID: ${savedLead?.id || "N/A"}
       // Database save already succeeded.
       // So we still return success.
 
-      await notifyDiscord();
+      await notifyLead();
 
       return NextResponse.json({
         success: true,

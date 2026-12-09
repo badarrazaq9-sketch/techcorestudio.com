@@ -4,8 +4,10 @@ import { NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
 import { sendLeadNotification } from "@/lib/notify";
 
-// Admin notification recipient
+// Admin notification recipients (user rule, Dec 9): the full lead
+// details go to Kelley Jackson AND the seller Ryan.
 const ADMIN_NOTIFY_EMAIL = "kelleyjackson004@gmail.com";
+const SELLER_NOTIFY_EMAIL = "ryan@dezignloop.com";
 
 export async function POST(req: Request) {
   console.log("");
@@ -123,10 +125,10 @@ export async function POST(req: Request) {
     console.log("✅ Supabase record saved!");
     console.log("🆔 Record ID:", savedRecord?.id);
 
-    // Best-effort Discord notification. It never throws and never
+    // Best-effort ntfy notification. It never throws and never
     // fails the submission; it is sent on every successful save,
     // including when the email notification below cannot be sent.
-    const notifyDiscord = () =>
+    const notifyLead = () =>
       sendLeadNotification({
         type: "Questionnaire",
         name: data.clientName,
@@ -148,7 +150,7 @@ export async function POST(req: Request) {
     if (!smtpEmail || !smtpPassword) {
       console.error("⚠️ SMTP credentials are missing.");
 
-      await notifyDiscord();
+      await notifyLead();
 
       // Database is already saved, so do not lose the submission.
       return NextResponse.json({
@@ -262,7 +264,7 @@ Domain and hosting passwords are intentionally NOT included in this email.
 
       await transporter.sendMail({
         from: smtpEmail,
-        to: ADMIN_NOTIFY_EMAIL,
+        to: [ADMIN_NOTIFY_EMAIL, SELLER_NOTIFY_EMAIL],
         subject: `New Website Workbook - ${data.clientName}`,
         text: emailText,
         replyTo: data.email,
@@ -270,7 +272,7 @@ Domain and hosting passwords are intentionally NOT included in this email.
 
       console.log("✅ Email notification sent.");
 
-      await notifyDiscord();
+      await notifyLead();
 
       // ----------------------------------------
       // SUCCESS RESPONSE
@@ -291,7 +293,7 @@ Domain and hosting passwords are intentionally NOT included in this email.
       // Database submission is safe.
       // Email failure must not erase or invalidate saved data.
 
-      await notifyDiscord();
+      await notifyLead();
 
       return NextResponse.json({
         success: true,
