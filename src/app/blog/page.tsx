@@ -66,6 +66,18 @@ const blogSchema = {
       url: "https://techcorestudio.com/blog/app-developers-uk",
       datePublished: "2026-12-07",
     },
+    {
+      "@type": "BlogPosting",
+      headline: "How Much Does It Cost to Build an App in 2026?",
+      url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-app-2026",
+      datePublished: "2026-12-09",
+    },
+    {
+      "@type": "BlogPosting",
+      headline: "Custom Software Development Cost in 2026: What US and UK Buyers Pay",
+      url: "https://techcorestudio.com/blog/custom-software-development-cost-2026",
+      datePublished: "2026-12-09",
+    },
   ],
 };
 
@@ -109,6 +121,26 @@ const POSTS = [
       "A practical vetting guide for founders: what to check in a UK app team, what an app should cost, how long it takes, and the red flags that mean walk away.",
     date: "7 December 2026",
     readTime: "8 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-an-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build an App in 2026?",
+    excerpt:
+      "Real 2026 price ranges by app type, what moves the cost, the build paths compared, and the running costs most quotes leave out.",
+    date: "9 December 2026",
+    readTime: "7 min read",
+  },
+  {
+    slug: "custom-software-development-cost-2026",
+    tag: "Custom Software",
+    market: "UK",
+    title: "Custom Software Development Cost in 2026: What US and UK Buyers Pay",
+    excerpt:
+      "Real price ranges by project type, US and UK hourly rates, the six things that move the number, and how to budget without getting burned.",
+    date: "9 December 2026",
+    readTime: "7 min read",
   },
 ];
 
