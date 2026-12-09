@@ -16,6 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/ai-agent-development", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/custom-saas-development", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/bespoke-software-development-uk", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog/how-much-does-it-cost-to-build-an-app-2026", lastModified: "2026-12-09", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog/custom-software-development-cost-2026", lastModified: "2026-12-09", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/app-developers-uk", lastModified: "2026-12-07", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/mobile-app-development-trends-2026", lastModified: "2026-12-08", changeFrequency: "monthly", priority: 0.7 },
     { path: "/services/ebook-services", lastModified: "2026-11-13", changeFrequency: "monthly", priority: 0.8 },
