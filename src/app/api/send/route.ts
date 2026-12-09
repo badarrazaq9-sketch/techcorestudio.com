@@ -2,6 +2,7 @@
 import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
+import { sendLeadNotification } from "@/lib/notify";
 
 // Admin notification recipient
 const ADMIN_NOTIFY_EMAIL = "kelleyjackson004@gmail.com";
@@ -122,6 +123,21 @@ export async function POST(req: Request) {
     console.log("✅ Supabase record saved!");
     console.log("🆔 Record ID:", savedRecord?.id);
 
+    // Best-effort Discord notification. It never throws and never
+    // fails the submission; it is sent on every successful save,
+    // including when the email notification below cannot be sent.
+    const notifyDiscord = () =>
+      sendLeadNotification({
+        type: "Questionnaire",
+        name: data.clientName,
+        email: data.email,
+        phone: data.phone || undefined,
+        service: data.industry || undefined,
+        message: [data.purpose, data.specificRequirements]
+          .filter(Boolean)
+          .join("\n"),
+      });
+
     // ----------------------------------------
     // EMAIL NOTIFICATION
     // ----------------------------------------
@@ -131,6 +147,8 @@ export async function POST(req: Request) {
 
     if (!smtpEmail || !smtpPassword) {
       console.error("⚠️ SMTP credentials are missing.");
+
+      await notifyDiscord();
 
       // Database is already saved, so do not lose the submission.
       return NextResponse.json({
@@ -252,6 +270,8 @@ Domain and hosting passwords are intentionally NOT included in this email.
 
       console.log("✅ Email notification sent.");
 
+      await notifyDiscord();
+
       // ----------------------------------------
       // SUCCESS RESPONSE
       // ----------------------------------------
@@ -270,6 +290,8 @@ Domain and hosting passwords are intentionally NOT included in this email.
 
       // Database submission is safe.
       // Email failure must not erase or invalidate saved data.
+
+      await notifyDiscord();
 
       return NextResponse.json({
         success: true,
