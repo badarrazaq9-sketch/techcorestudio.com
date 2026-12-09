@@ -3,6 +3,10 @@ import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
 import { sendLeadNotification } from "@/lib/notify";
+import {
+  insertLeadWithSource,
+  resolveSourceInfo,
+} from "@/lib/source-tracking";
 
 // Admin notification recipients (user rule, Dec 9): the full lead
 // details go to Kelley Jackson AND the seller Ryan.
@@ -98,12 +102,19 @@ export async function POST(req: Request) {
 
     console.log("💾 Saving questionnaire to Supabase...");
 
+    // Source tracking (UTM + referrer, classified): frontend fields win,
+    // Referer header fills the landing page + UTM when they are absent.
+    // The insert retries without the source fields when the columns do
+    // not exist yet (migration 003 not run) — the lead is still saved.
+    const sourceInfo = resolveSourceInfo(data, req);
     const { data: savedRecord, error: supabaseError } =
-      await supabase
-        .from("website_questionnaires")
-        .insert(questionnaire)
-        .select("id, created_at")
-        .single();
+      await insertLeadWithSource(
+        supabase,
+        "website_questionnaires",
+        questionnaire,
+        sourceInfo,
+        "id, created_at"
+      );
 
     if (supabaseError) {
       console.error("❌ SUPABASE INSERT FAILED");

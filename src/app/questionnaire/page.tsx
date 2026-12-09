@@ -25,6 +25,7 @@ import {
 
 import Footer from '@/components/layout/Footer';
 import Navbar from '@/components/layout/Navbar';
+import { collectSourceInfo } from '@/lib/source-tracking';
 
 export default function WorkbookPage() {
   const [loading, setLoading] = useState(false);
@@ -91,7 +92,10 @@ export default function WorkbookPage() {
           logoChoice,
           hasWebsite,
           hasDomain,
-          hasHosting
+          hasHosting,
+          // Source tracking: UTM params + referrer + landing page, read
+          // at submit time (document.referrer is only available here).
+          ...collectSourceInfo()
         })
       });
 

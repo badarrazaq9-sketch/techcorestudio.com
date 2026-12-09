@@ -2,6 +2,10 @@ import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { supabase } from "@/lib/supabase";
 import { sendLeadNotification } from "@/lib/notify";
+import {
+  insertLeadWithSource,
+  resolveSourceInfo,
+} from "@/lib/source-tracking";
 
 export async function POST(request: NextRequest) {
   try {
@@ -68,9 +72,15 @@ export async function POST(request: NextRequest) {
 
     console.log("💾 Saving contact lead to Supabase...");
 
-    const { data: savedLead, error: databaseError } = await supabase
-      .from("contact_messages")
-      .insert([
+    // Source tracking (UTM + referrer, classified): frontend fields win,
+    // Referer header fills the landing page + UTM when they are absent.
+    // The insert retries without the source fields when the columns do
+    // not exist yet (migration 003 not run) — the lead is still saved.
+    const sourceInfo = resolveSourceInfo(body, request);
+    const { data: savedLead, error: databaseError } =
+      await insertLeadWithSource(
+        supabase,
+        "contact_messages",
         {
           name,
           email,
@@ -79,9 +89,9 @@ export async function POST(request: NextRequest) {
           service: service || "",
           message,
         },
-      ])
-      .select()
-      .single();
+        sourceInfo,
+        "id"
+      );
 
     if (databaseError) {
       console.error("❌ Supabase error:", databaseError);

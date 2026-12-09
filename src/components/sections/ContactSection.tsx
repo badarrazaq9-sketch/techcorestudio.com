@@ -13,6 +13,7 @@ import {
   MessageSquare,
 } from "lucide-react";
 import { getContactPageSchema } from "@/lib/schema";
+import { collectSourceInfo } from "@/lib/source-tracking";
 
 const contactInfo = [
   {
@@ -123,7 +124,9 @@ const handleSubmit = async (e: React.FormEvent) => {
       headers: {
         "Content-Type": "application/json",
       },
-      body: JSON.stringify(formData),
+      // Source tracking: UTM params + referrer + landing page, read at
+      // submit time (document.referrer is only available in the browser).
+      body: JSON.stringify({ ...formData, ...collectSourceInfo() }),
     });
 
     console.log("📡 Response status:", response.status);
