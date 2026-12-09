@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { supabase } from "@/lib/supabase";
+import { sendLeadNotification } from "@/lib/notify";
 
 export async function POST(request: NextRequest) {
   try {
@@ -103,6 +104,24 @@ export async function POST(request: NextRequest) {
     console.log("✅ Contact lead saved to Supabase!");
     console.log("🆔 Lead ID:", savedLead?.id);
 
+    // Best-effort Discord notification. It never throws and never
+    // fails the submission; it is sent on every successful save,
+    // including when the email notification below cannot be sent.
+    const notifyDiscord = () =>
+      sendLeadNotification({
+        type: "Contact",
+        name,
+        email,
+        service: service || undefined,
+        message: [
+          company ? `Company: ${company}` : "",
+          budget ? `Budget: ${budget}` : "",
+          message,
+        ]
+          .filter(Boolean)
+          .join("\n"),
+      });
+
     // =========================================================
     // 2. CREATE GMAIL TRANSPORTER
     // =========================================================
@@ -133,6 +152,8 @@ export async function POST(request: NextRequest) {
       // Lead is already saved in Supabase.
       // We don't fail the whole request if email fails.
 
+      await notifyDiscord();
+
       return NextResponse.json({
         success: true,
         databaseSaved: true,
@@ -159,6 +180,8 @@ export async function POST(request: NextRequest) {
 
     if (recipientEmails.length === 0) {
       console.error("❌ No recipient email addresses configured.");
+
+      await notifyDiscord();
 
       return NextResponse.json({
         success: true,
@@ -271,6 +294,8 @@ Lead ID: ${savedLead?.id || "N/A"}
 
       console.log("✅ Email notification sent.");
 
+      await notifyDiscord();
+
       return NextResponse.json({
         success: true,
         databaseSaved: true,
@@ -283,6 +308,8 @@ Lead ID: ${savedLead?.id || "N/A"}
       // IMPORTANT:
       // Database save already succeeded.
       // So we still return success.
+
+      await notifyDiscord();
 
       return NextResponse.json({
         success: true,
