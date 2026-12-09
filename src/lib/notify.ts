@@ -1,11 +1,16 @@
 // src/lib/notify.ts
-// Free Discord notifications for form submissions (contact + questionnaire).
+// Free ntfy.sh notifications for form submissions (contact + questionnaire).
 //
-// Setup: create a private Discord server + channel webhook on your phone
-// (Server Settings → Integrations → Webhooks → New Webhook) and set
-// DISCORD_WEBHOOK_URL in Vercel env vars. Discord works in Pakistan
-// (Telegram is blocked there). When the var is missing, notifications are
-// skipped silently.
+// Setup: the user installs the free ntfy app on their phone and subscribes
+// to one secret topic, then NTFY_TOPIC is set in Vercel env vars. No
+// account, no server, no webhook creation. When the var is missing,
+// notifications are skipped silently.
+//
+// PRIVACY RULE (user, Dec 9): the ntfy message carries ONLY the brand,
+// the lead type, and the time — e.g. "New lead — TechCore Studio —
+// Contact form — 21:05". NEVER put a name, email, phone, service, or
+// message text in an ntfy message. The full lead details go by EMAIL to
+// Kelley Jackson and the seller Ryan (see the form routes).
 //
 // This helper must NEVER break a form submission: it never throws.
 // Callers should still `await` it (best-effort) so the notification
@@ -14,6 +19,8 @@
 export interface LeadNotificationInput {
   /** "Contact" or "Questionnaire" */
   type: "Contact" | "Questionnaire";
+  // Accepted for call-site compatibility only. These personal fields are
+  // NEVER sent to ntfy (privacy rule above) — the helper ignores them.
   name?: string | null;
   email?: string | null;
   phone?: string | null;
@@ -23,79 +30,76 @@ export interface LeadNotificationInput {
 }
 
 const BRAND = "TechCore Studio";
-const DISCORD_TIMEOUT_MS = 8000;
-const MAX_MESSAGE_CHARS = 1800; // Discord message content limit is 2000.
+const NTFY_TIMEOUT_MS = 8000;
+
+// Lead-type label as the user wants it shown in the ping.
+const TYPE_LABELS: Record<string, string> = {
+  Contact: "Contact form",
+  Questionnaire: "Questionnaire",
+};
+
+// Time in the user's local clock (Pakistan) — the phone ping reads e.g. 21:05.
+function pkTime(): string {
+  return new Intl.DateTimeFormat("en-GB", {
+    timeZone: "Asia/Karachi",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).format(new Date());
+}
 
 export async function sendLeadNotification(
   input: LeadNotificationInput
 ): Promise<boolean> {
   try {
-    const webhookUrl = process.env.DISCORD_WEBHOOK_URL;
+    const topic = process.env.NTFY_TOPIC;
 
     // Not configured: skip silently, no error, no log spam.
-    if (!webhookUrl) {
+    if (!topic) {
       return false;
     }
-    if (
-      !webhookUrl.startsWith("https://discord.com/api/webhooks/") &&
-      !webhookUrl.startsWith("https://discordapp.com/api/webhooks/")
-    ) {
+    if (!/^[A-Za-z0-9_-]+$/.test(topic)) {
       return false;
     }
 
-    const lines: string[] = [
-      `New ${input.type} lead — ${BRAND}`,
-      "",
-      `Name: ${input.name || "Not provided"}`,
-      `Email: ${input.email || "Not provided"}`,
-      `Phone: ${input.phone || "Not provided"}`,
-    ];
-
-    if (input.service) {
-      lines.push(`Service: ${input.service}`);
-    }
-
-    if (input.message) {
-      const firstLines = input.message
-        .split(/\r?\n/)
-        .map((line) => line.trim())
-        .filter(Boolean)
-        .slice(0, 5)
-        .join("\n");
-      if (firstLines) {
-        lines.push("", firstLines);
-      }
-    }
-
-    const text = lines.join("\n").slice(0, MAX_MESSAGE_CHARS);
+    const typeLabel = TYPE_LABELS[input.type] ?? input.type;
+    const title = `New lead — ${BRAND}`;
+    const body = `${typeLabel} — ${pkTime()}`;
 
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), DISCORD_TIMEOUT_MS);
+    const timeout = setTimeout(() => controller.abort(), NTFY_TIMEOUT_MS);
     try {
-      const response = await fetch(webhookUrl, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ content: text }),
-        signal: controller.signal,
-      });
+      const response = await fetch(
+        `https://ntfy.sh/${encodeURIComponent(topic)}`,
+        {
+          method: "POST",
+          headers: {
+            Title: title,
+            Priority: "high",
+            Tags: "briefcase",
+          },
+          body,
+          signal: controller.signal,
+        }
+      );
 
       if (!response.ok) {
         console.error(
-          "Discord notification failed:",
+          "ntfy notification failed:",
           response.status,
           await response.text().catch(() => "")
         );
         return false;
       }
 
-      console.log("Discord notification sent.");
+      console.log("ntfy notification sent.");
       return true;
     } finally {
       clearTimeout(timeout);
     }
   } catch (error) {
     // Never let a notification failure break the form flow.
-    console.error("Discord notification error:", error);
+    console.error("ntfy notification error:", error);
     return false;
   }
 }
