@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-dating-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Dating App in 2026?",
+    excerpt:
+      "Published ranges by scope, the trust and safety costs most quotes leave out, and why niche beats a Tinder clone.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "app-development-trends-2027",
+    tag: "App Development",
+    market: "USA",
+    title: "App Development Trends 2027: What to Build, What to Skip",
+    excerpt:
+      "On-device AI, assistants calling your app, adaptive layouts, passkeys and store deadlines, with what to fund and what to skip.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-fitness-app-2026",
     tag: "App Development",
     market: "USA",
