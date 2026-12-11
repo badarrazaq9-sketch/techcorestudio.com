@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about", lastModified: "2026-06-02", changeFrequency: "monthly", priority: 0.7 },
     { path: "/services", lastModified: "2026-11-13", changeFrequency: "weekly", priority: 0.9 },
     { path: "/blog", lastModified: "2026-12-11", changeFrequency: "weekly", priority: 0.8 },
+    { path: "/blog/how-much-does-it-cost-to-build-a-dating-app-2026", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog/app-development-trends-2027", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-fitness-app-2026", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/mobile-app-security-best-practices-2026", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/grand-theft-auto-vi-lessons-for-app-development", lastModified: "2026-12-11", changeFrequency: "monthly", priority: 0.7 },
