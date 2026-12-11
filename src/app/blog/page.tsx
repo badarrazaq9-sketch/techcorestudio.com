@@ -125,6 +125,66 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-fitness-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Fitness App in 2026?",
+    excerpt:
+      "Published ranges by scope, how app type changes the price, and the running costs to budget for.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "mobile-app-security-best-practices-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "Mobile App Security Best Practices for 2026: A Plain-English Guide",
+    excerpt:
+      "What to ask your developers, where apps usually fail, and how to protect user data.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "grand-theft-auto-vi-lessons-for-app-development",
+    tag: "App Development",
+    market: "USA",
+    title: "Grand Theft Auto VI: What It Teaches About Building Apps Users Love",
+    excerpt:
+      "The year's biggest launch is a masterclass in polish, performance and patience. Here is how to apply those lessons to your own app.",
+    date: "11 December 2026",
+    readTime: "7 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-booking-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Booking App in 2026?",
+    excerpt:
+      "Real published ranges by scope, the features that move the price, and the running costs most quotes leave out.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-food-delivery-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Food Delivery App in 2026?",
+    excerpt:
+      "Real published ranges by app type and scope, what drives the price, and the running costs most quotes leave out.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "progressive-web-app-vs-native-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "Progressive Web App vs Native App: Which Should You Build in 2026?",
+    excerpt:
+      "How they compare on cost, performance, offline use, push notifications and iOS limits in 2026, and a simple way to decide which fits your product.",
+    date: "11 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-long-does-it-take-to-build-an-app-2026",
     tag: "App Development",
     market: "USA",
