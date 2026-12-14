@@ -125,6 +125,86 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-fintech-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Fintech App in 2026?",
+    excerpt:
+      "Published ranges by scope, why compliance and KYC drive the price, and what sponsor banks add.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-an-education-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build an Education App in 2026?",
+    excerpt:
+      "Published ranges by scope, why live classes and video drive the price, and the content costs quotes leave out.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-travel-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Travel App in 2026?",
+    excerpt:
+      "Published ranges by scope, why supplier data is the expensive part, and how to launch in one market first.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-social-media-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Social Media App in 2026?",
+    excerpt:
+      "Published ranges by scope, the moderation and video costs quotes leave out, and why niche beats a giant clone.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "dune-part-three-lessons-for-app-development",
+    tag: "App Development",
+    market: "USA",
+    title: "Dune: Part Three: What It Teaches About Building Apps That Last",
+    excerpt:
+      "A trilogy built patiently, one strong release at a time. Here is what that long-game thinking means for your app.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-real-estate-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Real Estate App in 2026?",
+    excerpt:
+      "Published ranges by scope, why listing data is the expensive part, and how to launch in one market first.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-an-ecommerce-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build an Ecommerce App in 2026?",
+    excerpt:
+      "Published ranges by scope, why your existing store changes the price, and the running costs to budget for.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-healthcare-app-2026",
+    tag: "App Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Healthcare App in 2026?",
+    excerpt:
+      "Published ranges by scope, the compliance work behind the price, and how to launch one service safely.",
+    date: "14 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-dating-app-2026",
     tag: "App Development",
     market: "USA",
