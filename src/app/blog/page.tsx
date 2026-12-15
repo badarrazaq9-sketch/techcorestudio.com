@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-hire-an-ai-developer-2026",
+    tag: "AI Development",
+    market: "USA",
+    title: "How Much Does It Cost to Hire an AI Developer in 2026?",
+    excerpt:
+      "Freelancer, agency and in house rates compared, plus project prices and a paid trial approach.",
+    date: "15 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-ai-automation-cost-2026",
+    tag: "AI Automation",
+    market: "USA",
+    title: "How Much Does AI Automation Cost in 2026? A Realistic Small Business Guide",
+    excerpt:
+      "2026 price ranges for build and running costs, and how to start with one workflow.",
+    date: "15 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-fintech-app-2026",
     tag: "App Development",
     market: "USA",
