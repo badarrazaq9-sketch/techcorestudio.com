@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "ai-chatbot-development-cost-2026",
+    tag: "AI Development",
+    market: "USA",
+    title: "AI Chatbot Development Cost in 2026: What Businesses Pay",
+    excerpt:
+      "Published chatbot prices range from a few hundred dollars to fifty thousand. Here is why that spread exists, and how to budget for the bot your business actually needs.",
+    date: "16 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-agent-development-cost-2026",
+    tag: "AI Development",
+    market: "USA",
+    title: "AI Agent Development Cost in 2026: Build and Running Costs",
+    excerpt:
+      "Published 2026 ranges for AI agents vary widely because scope varies widely. Here is how to read the numbers, budget for running costs, and start smaller without wasting money.",
+    date: "16 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-hire-an-ai-developer-2026",
     tag: "AI Development",
     market: "USA",
