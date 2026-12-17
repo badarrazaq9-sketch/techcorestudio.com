@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-saas-product-2026",
+    tag: "SaaS Development",
+    market: "USA",
+    title: "How Much Does It Cost to Build a SaaS Product in 2026?",
+    excerpt:
+      "SaaS quotes range from a few thousand dollars to six figures for what sounds like the same product. Here is what each level really buys, and how to budget.",
+    date: "17 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-voice-agent-development-cost-2026",
+    tag: "AI Development",
+    market: "USA",
+    title: "AI Voice Agent Development Cost in 2026: What Businesses Should Budget",
+    excerpt:
+      "AI voice agents are priced in two parts: the build and the running minute. Here is how those costs break down and how to start small without wasting budget.",
+    date: "17 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "ai-chatbot-development-cost-2026",
     tag: "AI Development",
     market: "USA",
