@@ -2,12 +2,15 @@ import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { supabase } from "@/lib/supabase";
 import { sendLeadNotification } from "@/lib/notify";
+import { guardPublicApi, honeypotResponse } from "@/lib/security";
 import {
   insertLeadWithSource,
   resolveSourceInfo,
 } from "@/lib/source-tracking";
 
 export async function POST(request: NextRequest) {
+  const guard = guardPublicApi(request, "contact", 5);
+  if (guard) return guard;
   try {
     console.log("📥 Reading contact form data...");
 
@@ -38,6 +41,9 @@ export async function POST(request: NextRequest) {
     }
 
     const body = await request.json();
+
+    const trap = honeypotResponse(body, "contact", request);
+    if (trap) return trap;
 
     const {
       name,

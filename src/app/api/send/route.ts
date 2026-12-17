@@ -3,6 +3,7 @@ import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 import { supabase } from "@/lib/supabase";
 import { sendLeadNotification } from "@/lib/notify";
+import { guardPublicApi, honeypotResponse } from "@/lib/security";
 import {
   insertLeadWithSource,
   resolveSourceInfo,
@@ -14,6 +15,8 @@ const ADMIN_NOTIFY_EMAIL = "kelleyjackson004@gmail.com";
 const SELLER_NOTIFY_EMAIL = "ryan@dezignloop.com";
 
 export async function POST(req: Request) {
+  const guard = guardPublicApi(req, "questionnaire", 5);
+  if (guard) return guard;
   console.log("");
   console.log("========================================");
   console.log("🚀 /api/send - New questionnaire request");
@@ -27,6 +30,9 @@ export async function POST(req: Request) {
     console.log("📥 Reading questionnaire data...");
 
     const data = await req.json();
+
+    const trap = honeypotResponse(data, "questionnaire", req);
+    if (trap) return trap;
 
     console.log("👤 Client:", data.clientName);
     console.log("📧 Email:", data.email);

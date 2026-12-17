@@ -17,8 +17,8 @@
 // actually goes out before the response is sent.
 
 export interface LeadNotificationInput {
-  /** "Contact" or "Questionnaire" */
-  type: "Contact" | "Questionnaire";
+  /** "Contact", "Questionnaire", or "Security" (bot-trap alert) */
+  type: "Contact" | "Questionnaire" | "Security";
   // Accepted for call-site compatibility only. These personal fields are
   // NEVER sent to ntfy (privacy rule above) — the helper ignores them.
   name?: string | null;
@@ -36,6 +36,7 @@ const NTFY_TIMEOUT_MS = 8000;
 const TYPE_LABELS: Record<string, string> = {
   Contact: "Contact form",
   Questionnaire: "Questionnaire",
+  Security: "Security alert",
 };
 
 // Time in the user's local clock (Pakistan) — the phone ping reads e.g. 21:05.
@@ -63,7 +64,10 @@ export async function sendLeadNotification(
     }
 
     const typeLabel = TYPE_LABELS[input.type] ?? input.type;
-    const title = `New lead — ${BRAND}`;
+    const title =
+      input.type === "Security"
+        ? `Security alert — ${BRAND}`
+        : `New lead — ${BRAND}`;
     const body = `${typeLabel} — ${pkTime()}`;
 
     const controller = new AbortController();
