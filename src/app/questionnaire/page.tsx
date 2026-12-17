@@ -28,6 +28,7 @@ import Navbar from '@/components/layout/Navbar';
 import { collectSourceInfo } from '@/lib/source-tracking';
 
 export default function WorkbookPage() {
+  const [honeypot, setHoneypot] = useState('');
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
 
@@ -93,6 +94,7 @@ export default function WorkbookPage() {
           hasWebsite,
           hasDomain,
           hasHosting,
+          company_website: honeypot,
           // Source tracking: UTM params + referrer + landing page, read
           // at submit time (document.referrer is only available here).
           ...collectSourceInfo()
@@ -207,6 +209,7 @@ export default function WorkbookPage() {
             onSubmit={submit}
             className="space-y-6"
           >
+            <input type="text" name="company_website" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }} />
 
             {/* CLIENT INFORMATION */}
 

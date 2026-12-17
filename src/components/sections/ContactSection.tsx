@@ -103,6 +103,7 @@ export default function ContactSection() {
     service: "",
     message: "",
   });
+  const [honeypot, setHoneypot] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
 
@@ -126,7 +127,7 @@ const handleSubmit = async (e: React.FormEvent) => {
       },
       // Source tracking: UTM params + referrer + landing page, read at
       // submit time (document.referrer is only available in the browser).
-      body: JSON.stringify({ ...formData, ...collectSourceInfo() }),
+      body: JSON.stringify({ ...formData, company_website: honeypot, ...collectSourceInfo() }),
     });
 
     console.log("📡 Response status:", response.status);
@@ -370,6 +371,7 @@ const handleSubmit = async (e: React.FormEvent) => {
                 </motion.div>
               ) : (
                 <form onSubmit={handleSubmit} className="relative z-10 space-y-6">
+                  <input type="text" name="company_website" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: "absolute", left: "-9999px", width: 1, height: 1, opacity: 0 }} />
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {/* Name */}
                     <div className="space-y-2">
