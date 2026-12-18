@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-an-on-demand-app-2026",
+    tag: "On-Demand Apps",
+    market: "USA",
+    title: "How Much Does It Cost to Build an On-Demand App in 2026?",
+    excerpt:
+      "How much does it cost to build an on-demand app in 2026, with MVP and full platform ranges, the three apps you are really funding, and ways to control the budget.",
+    date: "18 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-marketplace-app-2026",
+    tag: "Marketplace Apps",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Marketplace App in 2026?",
+    excerpt:
+      "Marketplace apps cost more than ordinary apps because you are building for two sides at once, plus payments and trust. Here are honest 2026 ranges and how to start lean.",
+    date: "18 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-saas-product-2026",
     tag: "SaaS Development",
     market: "USA",
