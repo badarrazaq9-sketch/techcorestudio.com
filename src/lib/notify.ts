@@ -3,8 +3,9 @@
 //
 // Setup: the user installs the free ntfy app on their phone and subscribes
 // to one secret topic, then NTFY_TOPIC is set in Vercel env vars. No
-// account, no server, no webhook creation. When the var is missing,
-// notifications are skipped silently.
+// account, no server, no webhook creation. When the var is missing or
+// invalid, notifications are skipped with a console.warn (never logging
+// the topic value) so a misconfigured deploy is visible in server logs.
 //
 // PRIVACY RULE (user, Dec 9): the ntfy message carries ONLY the brand,
 // the lead type, and the time — e.g. "New lead — TechCore Studio —
@@ -55,11 +56,20 @@ export async function sendLeadNotification(
   try {
     const topic = process.env.NTFY_TOPIC;
 
-    // Not configured: skip silently, no error, no log spam.
+    // Not configured / invalid: warn so the skip is visible in server
+    // logs instead of failing silently. Never log the topic value.
     if (!topic) {
+      console.warn(
+        "ntfy notification skipped: NTFY_TOPIC is not set. " +
+          "Set it in the deployment environment variables to enable lead notifications."
+      );
       return false;
     }
     if (!/^[A-Za-z0-9_-]+$/.test(topic)) {
+      console.warn(
+        "ntfy notification skipped: NTFY_TOPIC is set but invalid " +
+          "(allowed characters: letters, digits, underscore, hyphen)."
+      );
       return false;
     }
 
