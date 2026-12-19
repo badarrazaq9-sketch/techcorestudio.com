@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-logistics-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Logistics App in 2026?",
+    excerpt:
+      "Logistics apps span driver tools to full transport platforms. Here are honest 2026 ranges by scope and how to start with one workflow.",
+    date: "19 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-an-ai-app-2026",
+    tag: "AI Apps",
+    market: "USA",
+    title: "How Much Does It Cost to Build an AI App in 2026?",
+    excerpt:
+      "An AI app has two bills, the build and the monthly model usage that grows with every user. Here are honest 2026 ranges for both, and how to start lean.",
+    date: "19 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-an-on-demand-app-2026",
     tag: "On-Demand Apps",
     market: "USA",
