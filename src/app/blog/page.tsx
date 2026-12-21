@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-language-learning-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Language Learning App in 2026?",
+    excerpt:
+      "A language learning app is a lesson engine, a content factory and a habit machine. Here are honest 2026 ranges for each scope, and where founders overspend.",
+    date: "20 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-grocery-delivery-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Grocery Delivery App in 2026?",
+    excerpt:
+      "A grocery delivery app is really three products: the shopper experience, the picking operation and the delivery system. Here are honest 2026 ranges for each scope.",
+    date: "20 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-logistics-app-2026",
     tag: "App Costs",
     market: "USA",
