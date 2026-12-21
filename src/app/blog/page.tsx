@@ -125,6 +125,26 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-telehealth-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Telehealth App in 2026?",
+    excerpt:
+      "A telehealth app can be a simple video visit tool or a full clinical platform, and the budget follows that choice. Here are honest 2026 ranges for each route.",
+    date: "21 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "how-much-does-it-cost-to-build-a-mental-health-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Mental Health App in 2026?",
+    excerpt:
+      "A mental health app can be a simple mood tracker or a regulated therapy platform, and the budget follows that choice. Here are honest 2026 ranges for each route.",
+    date: "21 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-language-learning-app-2026",
     tag: "App Costs",
     market: "USA",

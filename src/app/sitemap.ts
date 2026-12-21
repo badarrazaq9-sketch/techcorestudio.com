@@ -13,6 +13,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/about", lastModified: "2026-06-02", changeFrequency: "monthly", priority: 0.7 },
     { path: "/services", lastModified: "2026-11-13", changeFrequency: "weekly", priority: 0.9 },
     { path: "/blog", lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.8 },
+    { path: "/blog/how-much-does-it-cost-to-build-a-mental-health-app-2026", lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog/how-much-does-it-cost-to-build-a-telehealth-app-2026", lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-grocery-delivery-app-2026", lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-language-learning-app-2026", lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-an-ai-app-2026", lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
