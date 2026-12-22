@@ -125,6 +125,16 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-pet-care-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Pet Care App in 2026?",
+    excerpt:
+      "Pet care app costs in 2026, from a focused booking MVP to a full marketplace with sitters, vets and payments, and how new pet owners change what version one should do.",
+    date: "22 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-telehealth-app-2026",
     tag: "App Costs",
     market: "USA",
