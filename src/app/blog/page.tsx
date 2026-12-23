@@ -125,6 +125,16 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-much-does-it-cost-to-build-a-restaurant-app-2026",
+    tag: "App Costs",
+    market: "USA",
+    title: "How Much Does It Cost to Build a Restaurant App in 2026?",
+    excerpt:
+      "January is when many restaurants plan the year ahead. Here is what a restaurant app costs in 2026, why published ranges differ, and when owning your ordering beats marketplace commission.",
+    date: "23 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-pet-care-app-2026",
     tag: "App Costs",
     market: "USA",
