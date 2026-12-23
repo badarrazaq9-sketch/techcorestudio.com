@@ -186,7 +186,7 @@ export default function Footer() {
           <div className="flex items-center gap-6">
             <p className="text-gray-600 text-sm">
               © 2026 TechCore Studio. All rights reserved.
-              <span className="block mt-1">TechCore Studio is operated by CORETECH SOLUTIONS LTD, company number 17242506. Payments may appear as CORETECH SOLUTIONS LTD on your statement.</span>
+              <span className="block mt-1">TechCore Studio is a brand of CORETECH SOLUTIONS LTD (company number 17242506), the company behind this website. Payments may appear as CORETECH SOLUTIONS LTD on your statement.</span>
             </p>
             <div className="flex items-center gap-4 text-xs text-gray-600">
               <span className="flex items-center gap-1">
