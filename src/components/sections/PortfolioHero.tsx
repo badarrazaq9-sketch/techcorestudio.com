@@ -32,7 +32,7 @@ const portfolioSchema = {
         { "@type": "PostalAddress", addressLocality: "South Carolina", addressCountry: "US" },
       ],
       contactPoint: [
-        { "@type": "ContactPoint", telephone: "+44-20-7946-0958", contactType: "sales", areaServed: "GB", availableLanguage: ["English"] },
+        { "@type": "ContactPoint", telephone: "+44-7828-704078", contactType: "sales", areaServed: "GB", availableLanguage: ["English"] },
       ],
       sameAs: [
         "https://linkedin.com/company/techcore-studio",

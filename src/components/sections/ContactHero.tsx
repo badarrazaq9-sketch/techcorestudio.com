@@ -2,12 +2,12 @@
 
 import React, { useState, useEffect } from "react";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
-import { MapPin, Sparkles, ArrowRight, Mail, Phone, Clock } from "lucide-react";
+import { MapPin, Sparkles, ArrowRight, Mail, Phone, Clock, MessageCircle } from "lucide-react";
 import Link from "next/link";
 
 const contactInfo = [
   { value: "info@techcorestudio.com", label: "Email Us", icon: <Mail size={16} /> },
-  { value: "+44 20 7946 0958", label: "UK Office", icon: <Phone size={16} /> },
+  { value: "+44 7828 704078", label: "UK Office", icon: <Phone size={16} /> },
   { value: "8434109324", label: "US Office", icon: <Phone size={16} /> },
   { value: "24/7 Support", label: "Always Online", icon: <Clock size={16} /> },
 ];
@@ -32,7 +32,7 @@ const contactSchema = {
         { "@type": "PostalAddress", addressLocality: "South Carolina", addressCountry: "US" },
       ],
       contactPoint: [
-        { "@type": "ContactPoint", telephone: "+44-20-7946-0958", contactType: "sales", areaServed: "GB", availableLanguage: ["English"] },
+        { "@type": "ContactPoint", telephone: "+44-7828-704078", contactType: "sales", areaServed: "GB", availableLanguage: ["English"] },
       ],
       sameAs: [
         "https://linkedin.com/company/techcore-studio",
@@ -243,7 +243,7 @@ export default function ContactHero() {
             </motion.button>
           </Link>
 
-          <Link href="tel:+442079460958">
+          <Link href="tel:+447828704078">
             <motion.button
               whileHover={{
                 scale: 1.03,
@@ -254,6 +254,20 @@ export default function ContactHero() {
             >
               <Phone size={18} />
               Call Us Now
+            </motion.button>
+          </Link>
+
+          <Link href="https://wa.me/447828704078" target="_blank" rel="noopener noreferrer">
+            <motion.button
+              whileHover={{
+                scale: 1.03,
+                backgroundColor: "rgba(255, 255, 255, 0.08)",
+              }}
+              whileTap={{ scale: 0.97 }}
+              className="group px-8 py-4 rounded-full border border-white/20 text-white font-semibold hover:border-[#5d67f2]/50 transition-all duration-500 flex items-center gap-3 backdrop-blur-sm"
+            >
+              <MessageCircle size={18} />
+              WhatsApp Us
             </motion.button>
           </Link>
         </motion.div>

@@ -34,8 +34,8 @@ const contactInfo = [
   },
   {
     icon: <Phone size={20} />,
-    label: "Call Us",
-    value: "+44 20 7946 0958",
+    label: "Call or WhatsApp Us",
+    value: "+44 7828 704078",
     color: "text-[#ec4899]",
     bg: "bg-[#ec4899]/10",
     border: "border-[#ec4899]/20",
@@ -77,7 +77,7 @@ const contactSchema = {
   mainEntity: {
     "@type": "Organization",
     name: "TechCore Studio",
-    telephone: "+44-20-7946-0958",
+    telephone: "+44-7828-704078",
     email: "davidanderson@techcorestudio.com",
     address: [
       {

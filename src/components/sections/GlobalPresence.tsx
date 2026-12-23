@@ -10,7 +10,7 @@ const offices = [
     city: "London",
     country: "United Kingdom",
     address: "Tech Hub, 123 Innovation Street, London EC2A 4BX",
-    phone: "+44 20 7946 0958",
+    phone: "+44 7828 704078 (WhatsApp)",
     flag: "🇬🇧",
     timezone: "GMT",
   },

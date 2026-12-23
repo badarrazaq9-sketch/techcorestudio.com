@@ -112,8 +112,8 @@ export default function GroceryDeliveryAppCost2026Page() {
                 davidanderson@techcorestudio.com
               </a>{" "}
               ·{" "}
-              <a href="tel:+442079460958" className="text-[#7b85ff] font-semibold">
-                +44 20 7946 0958
+              <a href="tel:+447828704078" className="text-[#7b85ff] font-semibold">
+                +44 7828 704078
               </a>
             </p>
           </div>

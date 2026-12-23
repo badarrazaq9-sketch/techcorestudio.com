@@ -50,7 +50,7 @@ const heroSchema = {
       contactPoint: [
         {
           "@type": "ContactPoint",
-          telephone: "+44-20-7946-0958",
+          telephone: "+44-7828-704078",
           contactType: "sales",
           areaServed: "GB",
         },
