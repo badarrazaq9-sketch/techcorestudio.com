@@ -50,7 +50,7 @@ export function getOrganizationSchema() {
           latitude: "51.5313",
           longitude: "-0.0961",
         },
-        telephone: "+44-20-7946-0958",
+        telephone: "+44-7828-704078",
       },
       // USA Office
       {
@@ -74,7 +74,7 @@ export function getOrganizationSchema() {
     contactPoint: [
       {
         "@type": "ContactPoint",
-        telephone: "+44-20-7946-0958",
+        telephone: "+44-7828-704078",
         contactType: "sales",
         areaServed: "GB",
         availableLanguage: ["English"],
@@ -121,7 +121,7 @@ export function getLocalBusinessSchema() {
     name: "TechCore Studio",
     image: "https://techcorestudio.com/techcore-studio-logo.png",
     url: "https://techcorestudio.com",
-    telephone: "+44-20-7946-0958",
+    telephone: "+44-7828-704078",
     priceRange: "£££",
     address: {
       "@type": "PostalAddress",
@@ -310,7 +310,7 @@ export function getContactPageSchema() {
     mainEntity: {
       "@type": "Organization",
       name: "TechCore Studio",
-      telephone: "+44-20-7946-0958",
+      telephone: "+44-7828-704078",
       email: "davidanderson@techcorestudio.com",
       address: [
         {
