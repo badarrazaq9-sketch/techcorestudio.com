@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/how-much-does-it-cost-to-build-a-grocery-delivery-app-2026", lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-language-learning-app-2026", lastModified: "2026-12-20", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-pet-care-app-2026", lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/blog/how-much-does-it-cost-to-build-a-restaurant-app-2026", lastModified: "2026-12-23", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-an-ai-app-2026", lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-logistics-app-2026", lastModified: "2026-12-19", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-marketplace-app-2026", lastModified: "2026-12-18", changeFrequency: "monthly", priority: 0.7 },
