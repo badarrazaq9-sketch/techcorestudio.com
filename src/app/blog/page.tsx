@@ -125,6 +125,116 @@ const blogSchema = {
 
 const POSTS = [
   {
+    slug: "how-to-get-cited-by-chatgpt",
+    tag: "AI Search",
+    market: "USA / UK",
+    title: "How to Get Cited by ChatGPT: A Practical Guide for Businesses",
+    excerpt:
+      "ChatGPT citations are earned, not guaranteed. Make pages reachable, relevant and referenced, then measure visibility honestly over 90 days.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-customer-service-agent-cost",
+    tag: "AI Chatbots",
+    market: "USA / UK",
+    title: "AI Customer Service Agent Cost in 2027: Per-Resolution Pricing Explained",
+    excerpt:
+      "AI customer service agents are usually priced per resolution, not per chat. Here is what vendors charge, how the monthly maths works, and where the expensive traps hide.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "answer-engine-optimization-cost",
+    tag: "AI Search",
+    market: "USA / UK",
+    title: "Answer Engine Optimization Cost in 2026: What Small Businesses Should Budget",
+    excerpt:
+      "Answer engine optimization cost depends on whether you buy a tracking tool, a one-off audit or a monthly retainer. Here is what 2026 market data shows, where hidden costs appear, and how a small business can budget sensibly without expecting guaranteed citations.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-agent-development-services",
+    tag: "AI Agents",
+    market: "USA / UK",
+    title: "AI Agent Development Services: What to Expect, What It Costs and How to Start",
+    excerpt:
+      "Good AI agent development services are not just a prompt and a chat box. Here is what a serious build should include, what the market charges, and how to start small without wasting budget.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-chatbot-development-company",
+    tag: "AI Chatbots",
+    market: "USA / UK",
+    title: "AI Chatbot Development Company: How to Choose One in 2027 Without Overpaying",
+    excerpt:
+      "Chatbot quotes can differ by tens of thousands of dollars for what sounds like the same project. Here is how USA and UK businesses can compare an AI chatbot development company on scope, data, testing and running costs — not just the headline price.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-workflow-automation-for-small-business",
+    tag: "AI Automation",
+    market: "USA / UK",
+    title: "AI Workflow Automation for Small Business: 7 Jobs to Automate First in 2027",
+    excerpt:
+      "Seven practical workflows small businesses can automate first in 2027, what published benchmarks say they cost, and how to measure whether the saving is real.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-agent-development-company-uk",
+    tag: "AI Agents",
+    market: "USA / UK",
+    title: "AI Agent Development Company UK: Costs, Timelines and How to Choose in 2027",
+    excerpt:
+      "What UK businesses should budget for an AI agent in 2027, which workflow to pilot first, and the data, VAT and support questions to ask before signing.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "generative-engine-optimization-service",
+    tag: "AI Search",
+    market: "USA / UK",
+    title: "Generative Engine Optimization Service (GEO): AEO by Another Name?",
+    excerpt:
+      "Providers use GEO, AEO and AI visibility as if they were different products. Here is what each term really means, where the work overlaps, and how to spend your first budget wisely.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "answer-engine-optimization-service",
+    tag: "AI Search",
+    market: "USA / UK",
+    title: "Answer Engine Optimization Service: What It Includes and What It Costs in 2027",
+    excerpt:
+      "AI answers are taking the first click. Here is what an AEO service should include, what it costs on the open market, and how to tell real work from a rebranded SEO retainer.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-chatbot-for-small-business-cost",
+    tag: "AI Chatbots",
+    market: "USA / UK",
+    title: "AI Chatbot for Small Business Cost in 2027: $19 a Month or a Custom Build?",
+    excerpt:
+      "Most small businesses can start with a chatbot for the price of a team lunch each month, but volume pricing and custom needs change the maths fast. Here is how to rent, build, or blend the two.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
+    slug: "ai-agent-development-company",
+    tag: "AI Agents",
+    market: "USA / UK",
+    title: "AI Agent Development Company: How to Choose One in 2027 (Costs Included)",
+    excerpt:
+      "AI agents can save hours every week, but only when the scope, data and guardrails are right. Here is how to choose a development partner, what the market charges, and which questions protect your budget.",
+    date: "26 December 2026",
+    readTime: "6 min read",
+  },
+  {
     slug: "how-much-does-it-cost-to-build-a-restaurant-app-2026",
     tag: "App Costs",
     market: "USA",
