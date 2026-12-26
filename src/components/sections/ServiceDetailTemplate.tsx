@@ -19,8 +19,11 @@ const RELATED: Record<string, { slug: string; label: string }[]> = {
   "logo-design": [{ slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "branding", label: "Branding" }],
   "mascot-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
   "mobile-app-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "ecommerce-development", label: "E-commerce Development" }],
-  "seo": [{ slug: "lead-generation", label: "Lead Generation" }, { slug: "social-media-marketing", label: "Social Media Marketing" }],
+  "seo": [{ slug: "answer-engine-optimization", label: "Answer Engine Optimization" }, { slug: "lead-generation", label: "Lead Generation" }],
   "social-media-marketing": [{ slug: "lead-generation", label: "Lead Generation" }, { slug: "video-editing", label: "Video Editing" }],
+  "ai-chatbot-development": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
+  "ai-agent-development": [{ slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
+  "answer-engine-optimization": [{ slug: "seo", label: "SEO" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }],
   "video-editing": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "3d-logo-design", label: "3D Logo Design" }],
 };
 
