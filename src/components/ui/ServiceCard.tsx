@@ -11,6 +11,7 @@ interface ServiceCardProps {
   description: string;
   features: string[];
   color: ColorKey;
+  href?: string;
   index: number;
   isHovered: boolean;
   onHover: () => void;

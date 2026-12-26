@@ -201,6 +201,13 @@ const SERVICE_ALIASES: Record<string, string> = {
   logo: 'logo-branding',
   branding: 'logo-branding',
   'logo-design': 'logo-branding',
+  '3d-logo-design': 'logo-branding',
+  'mascot-logo-design': 'logo-branding',
+  'ecommerce-development': 'website',
+  'ebook-services': 'something-else',
+  'lead-generation': 'something-else',
+  'social-media-marketing': 'something-else',
+  'video-editing': 'something-else',
   other: 'something-else',
 };
 

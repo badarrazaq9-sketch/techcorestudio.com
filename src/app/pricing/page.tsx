@@ -1444,6 +1444,7 @@ export default function PricingPage() {
           { href: "/blog/how-much-does-it-cost-to-build-an-app-2026", label: "App Cost in 2026" },
           { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
           { href: "/contact", label: "Contact Us" },
+          { href: "/questionnaire", label: "Project Questionnaire" },
         ]}
       />
       <ContactSection />

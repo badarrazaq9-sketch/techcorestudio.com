@@ -326,6 +326,7 @@ const serviceSchema = {
           { href: "/blog/how-much-does-ai-automation-cost-2026", label: "AI Automation Cost in 2026" },
           { href: "/blog", label: "All Guides" },
           { href: "/contact", label: "Contact Us" },
+          { href: "/questionnaire", label: "Project Questionnaire" },
         ]}
       />
        <ContactSection />
