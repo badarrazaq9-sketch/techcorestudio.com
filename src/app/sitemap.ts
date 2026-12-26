@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: { path: string; lastModified: string; changeFrequency: "daily" | "weekly" | "monthly"; priority: number }[] = [
     { path: "", lastModified: "2026-10-06", changeFrequency: "daily", priority: 1.0 },
     { path: "/about", lastModified: "2026-06-02", changeFrequency: "monthly", priority: 0.7 },
-    { path: "/services", lastModified: "2026-11-13", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/services", lastModified: "2026-12-26", changeFrequency: "weekly", priority: 0.9 },
     { path: "/blog", lastModified: "2026-12-17", changeFrequency: "weekly", priority: 0.8 },
     { path: "/blog/how-much-does-it-cost-to-build-a-mental-health-app-2026", lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
     { path: "/blog/how-much-does-it-cost-to-build-a-telehealth-app-2026", lastModified: "2026-12-21", changeFrequency: "monthly", priority: 0.7 },
@@ -72,6 +72,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/lead-generation", lastModified: "2026-11-13", changeFrequency: "monthly", priority: 0.8 },
     { path: "/services/seo", lastModified: "2026-11-13", changeFrequency: "monthly", priority: 0.8 },
     { path: "/services/video-editing", lastModified: "2026-11-13", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/ai-chatbot-development", lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/ai-agent-development", lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/services/answer-engine-optimization", lastModified: "2026-12-26", changeFrequency: "monthly", priority: 0.8 },
     { path: "/pricing", lastModified: "2026-11-13", changeFrequency: "weekly", priority: 0.9 },
     { path: "/portfolio", lastModified: "2026-06-02", changeFrequency: "monthly", priority: 0.7 },
     { path: "/contact", lastModified: "2026-07-18", changeFrequency: "monthly", priority: 0.7 },

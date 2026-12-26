@@ -36,6 +36,9 @@ import {
   Target,
   Search,
   Clapperboard,
+  Bot,
+  Workflow,
+  Sparkle,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -445,6 +448,36 @@ const ServicesGrid = () => {
       color: "emerald",
       price: "From $349",
       link: "/services/video-editing",
+    },
+    {
+      icon: <Bot size={24} />,
+      title: "AI Chatbot Development",
+      subtitle: "Answers And Lead Capture",
+      description: "A website chatbot trained on your services that answers questions, captures leads and hands serious enquiries to your team, day and night.",
+      features: ["Trained On Your Services", "Lead Capture", "Human Takeover", "CRM And Inbox Alerts", "Mobile Ready"],
+      color: "violet",
+      price: "Custom quote",
+      link: "/services/ai-chatbot-development",
+    },
+    {
+      icon: <Workflow size={24} />,
+      title: "AI Agent Development",
+      subtitle: "Automate Routine Tasks",
+      description: "AI agents that follow up leads, update your CRM, draft emails and prepare reports, with your team approving anything important.",
+      features: ["Lead Follow Up", "CRM Updates", "Email Drafts", "Human Approval", "Activity Logs"],
+      color: "indigo",
+      price: "Custom quote",
+      link: "/services/ai-agent-development",
+    },
+    {
+      icon: <Sparkle size={24} />,
+      title: "Answer Engine Optimization",
+      subtitle: "AEO And GEO Visibility",
+      description: "Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO that still brings calls.",
+      features: ["AI Visibility Audit", "Answer Ready Content", "Schema Setup", "Review Consistency", "Monthly Reporting"],
+      color: "emerald",
+      price: "Custom quote",
+      link: "/services/answer-engine-optimization",
     },
   ];
 
