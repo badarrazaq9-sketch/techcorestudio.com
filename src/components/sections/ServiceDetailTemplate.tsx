@@ -8,26 +8,28 @@ import AnimatedBackground from "@/components/background/AnimatedBackground";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
+import { SERVICE_GUIDE_LINKS } from "@/lib/internal-links";
 
 const RELATED: Record<string, { slug: string; label: string }[]> = {
-  "3d-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "video-editing", label: "Video Editing" }],
-  "branding": [{ slug: "logo-design", label: "Logo Design" }, { slug: "social-media-marketing", label: "Social Media Marketing" }],
+  "3d-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "mascot-logo-design", label: "Mascot Logo Design" }, { slug: "video-editing", label: "Video Editing" }],
+  "branding": [{ slug: "logo-design", label: "Logo Design" }, { slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "ebook-services", label: "eBook Services" }],
   "custom-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mvp-development", label: "MVP Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
   "ebook-services": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
-  "ecommerce-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "seo", label: "SEO" }],
-  "lead-generation": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "seo", label: "SEO" }],
-  "logo-design": [{ slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "branding", label: "Branding" }],
-  "mascot-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
+  "ecommerce-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "seo", label: "SEO Services" }],
+  "lead-generation": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "seo", label: "SEO Services" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
+  "logo-design": [{ slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "mascot-logo-design", label: "Mascot Logo Design" }, { slug: "branding", label: "Branding" }],
+  "mascot-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "branding", label: "Branding" }],
   "mobile-app-development": [{ slug: "mvp-development", label: "MVP Development" }, { slug: "custom-development", label: "Custom Development" }, { slug: "ecommerce-development", label: "E-commerce Development" }],
-  "seo": [{ slug: "answer-engine-optimization", label: "Answer Engine Optimization" }, { slug: "lead-generation", label: "Lead Generation" }],
-  "social-media-marketing": [{ slug: "lead-generation", label: "Lead Generation" }, { slug: "video-editing", label: "Video Editing" }],
-  "ai-chatbot-development": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
+  "seo": [{ slug: "answer-engine-optimization", label: "Answer Engine Optimization" }, { slug: "lead-generation", label: "Lead Generation" }, { slug: "social-media-marketing", label: "Social Media Marketing" }],
+  "social-media-marketing": [{ slug: "lead-generation", label: "Lead Generation" }, { slug: "seo", label: "SEO Services" }, { slug: "video-editing", label: "Video Editing" }],
+  "ai-chatbot-development": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "ai-automation", label: "AI Automation Services" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
   "ai-agent-development": [{ slug: "ai-automation", label: "AI Automation Services" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
-  "answer-engine-optimization": [{ slug: "seo", label: "SEO" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }],
+  "answer-engine-optimization": [{ slug: "seo", label: "SEO Services" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "lead-generation", label: "Lead Generation" }],
   "ai-automation": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
   "mvp-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "custom-development", label: "Custom Development" }],
   "saas-development": [{ slug: "mvp-development", label: "MVP Development" }, { slug: "custom-development", label: "Custom Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
-  "video-editing": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "3d-logo-design", label: "3D Logo Design" }],
+  "video-editing": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "branding", label: "Branding" }, { slug: "3d-logo-design", label: "3D Logo Design" }],
 };
 
 export type ServicePackage = {
@@ -245,10 +247,14 @@ export default function ServiceDetailTemplate({ data }: { data: ServiceDetailDat
             <Link href="/pricing" className="px-5 py-2.5 rounded-full border border-white/20 text-sm font-semibold hover:bg-white/5 transition-colors">
               Pricing
             </Link>
+            <Link href="/contact" className="px-5 py-2.5 rounded-full border border-white/20 text-sm font-semibold hover:bg-white/5 transition-colors">
+              Contact Us
+            </Link>
           </div>
         </div>
       </section>
 
+      <RelatedLinks title="Related Guides" links={SERVICE_GUIDE_LINKS[data.slug] || []} />
       <ContactSection />
       <Footer />
     </div>

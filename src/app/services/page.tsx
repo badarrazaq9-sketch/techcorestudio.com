@@ -5,6 +5,7 @@ import Navbar from "@/components/layout/Navbar";
 import ServicesPage from "./service";  // ← import from same folder
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import ProcessSection from "@/components/sections/ProcessSection";
 import WhyDifferentSection from "@/components/sections/WhyDifferentSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
@@ -316,6 +317,17 @@ const serviceSchema = {
       <WhyDifferentSection />
       <TestimonialsSection />
       <AboutSection />
+      <RelatedLinks
+        title="Pricing and Cost Guides"
+        links={[
+          { href: "/pricing", label: "Pricing" },
+          { href: "/blog/how-much-does-it-cost-to-build-an-app-2026", label: "App Cost in 2026" },
+          { href: "/blog/ai-chatbot-development-cost-2026", label: "AI Chatbot Development Cost in 2026" },
+          { href: "/blog/how-much-does-ai-automation-cost-2026", label: "AI Automation Cost in 2026" },
+          { href: "/blog", label: "All Guides" },
+          { href: "/contact", label: "Contact Us" },
+        ]}
+      />
        <ContactSection />
        <FAQSection />
        <Footer />

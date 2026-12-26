@@ -7,6 +7,7 @@ import AnimatedBackground from "@/components/background/AnimatedBackground";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 type Plan = {
   name: string;
@@ -1432,6 +1433,19 @@ export default function PricingPage() {
         </section>
       ))}
 
+      <RelatedLinks
+        title="Explore Services and Cost Guides"
+        links={[
+          { href: "/services/mobile-app-development", label: "Mobile App Development" },
+          { href: "/services/custom-development", label: "Custom Development" },
+          { href: "/services/ai-chatbot-development", label: "AI Chatbot Development" },
+          { href: "/services/mvp-development", label: "MVP Development" },
+          { href: "/services/saas-development", label: "SaaS Development" },
+          { href: "/blog/how-much-does-it-cost-to-build-an-app-2026", label: "App Cost in 2026" },
+          { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
+          { href: "/contact", label: "Contact Us" },
+        ]}
+      />
       <ContactSection />
       <Footer />
     </div>

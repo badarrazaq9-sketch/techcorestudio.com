@@ -4,6 +4,8 @@ import AnimatedBackground from "@/components/background/AnimatedBackground";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
+import { BLOG_RELATED_LINKS } from "@/lib/internal-links";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -164,6 +166,7 @@ export default function HowMuchDoesItCostToBuildAnMvp2026Page() {
           </div>
         </div>
       </section>
+      <RelatedLinks title="Related Service and Guides" links={BLOG_RELATED_LINKS["how-much-does-it-cost-to-build-an-mvp-2026"]} />
       <ContactSection />
       <Footer />
     </div>
