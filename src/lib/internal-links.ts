@@ -10,6 +10,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-to-build-an-ai-chatbot-for-your-business", label: "How to Build an AI Chatbot for Your Business" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-agent-development", label: "Project Questionnaire" },
   ],
   "ai-agent-development-cost-2026": [
     { href: "/services/ai-agent-development", label: "AI Agent Development" },
@@ -17,6 +18,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-voice-agent-development-cost-2026", label: "AI Voice Agent Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-agent-development", label: "Project Questionnaire" },
   ],
   "ai-automation-for-small-business": [
     { href: "/services/ai-automation", label: "AI Automation Services" },
@@ -24,6 +26,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-agent-development", label: "AI Agent Development Guide" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-automation", label: "Project Questionnaire" },
   ],
   "ai-chatbot-development-cost-2026": [
     { href: "/services/ai-chatbot-development", label: "AI Chatbot Development" },
@@ -31,6 +34,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-agent-development-cost-2026", label: "AI Agent Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-chatbot-development", label: "Project Questionnaire" },
   ],
   "ai-voice-agent-development-cost-2026": [
     { href: "/services/ai-agent-development", label: "AI Agent Development" },
@@ -38,6 +42,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-chatbot-development-cost-2026", label: "AI Chatbot Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-agent-development", label: "Project Questionnaire" },
   ],
   "app-developers-uk": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -45,6 +50,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-hire-an-app-developer-2026", label: "Cost to Hire an App Developer in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "app-development-trends-2027": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -52,6 +58,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-ai-app-2026", label: "AI App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "bespoke-software-development-uk": [
     { href: "/services/custom-development", label: "Custom Development" },
@@ -59,6 +66,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/app-developers-uk", label: "App Developers in the UK" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
   ],
   "custom-crm-development-cost-2026": [
     { href: "/services/custom-development", label: "Custom Development" },
@@ -66,6 +74,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/custom-saas-development", label: "Custom SaaS Development Guide" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
   ],
   "custom-saas-development": [
     { href: "/services/saas-development", label: "SaaS Development" },
@@ -73,6 +82,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=saas-development", label: "Project Questionnaire" },
   ],
   "custom-software-development-cost-2026": [
     { href: "/services/custom-development", label: "Custom Development" },
@@ -80,6 +90,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/custom-crm-development-cost-2026", label: "Custom CRM Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
   ],
   "dune-part-three-lessons-for-app-development": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -87,6 +98,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-mvp-2026", label: "MVP Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "grand-theft-auto-vi-lessons-for-app-development": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -94,6 +106,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-long-does-it-take-to-build-an-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -101,6 +114,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-mvp-2026", label: "MVP Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-ai-automation-cost-2026": [
     { href: "/services/ai-automation", label: "AI Automation Services" },
@@ -108,6 +122,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-agent-development-cost-2026", label: "AI Agent Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-automation", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-booking-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -115,6 +130,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-on-demand-app-2026", label: "On-Demand App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-dating-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -122,6 +138,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/mobile-app-security-best-practices-2026", label: "Mobile App Security Best Practices in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-fintech-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -129,6 +146,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-marketplace-app-2026", label: "Marketplace App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-fitness-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -136,6 +154,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-mental-health-app-2026", label: "Mental Health App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-food-delivery-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -143,6 +162,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-grocery-delivery-app-2026", label: "Grocery Delivery App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-grocery-delivery-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -150,6 +170,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-logistics-app-2026", label: "Logistics App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-healthcare-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -157,6 +178,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/mobile-app-security-best-practices-2026", label: "Mobile App Security Best Practices in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-language-learning-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -164,6 +186,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-ai-app-2026", label: "AI App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-logistics-app-2026": [
     { href: "/services/custom-development", label: "Custom Development" },
@@ -171,6 +194,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-on-demand-app-2026", label: "On-Demand App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-marketplace-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -178,6 +202,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-fintech-app-2026", label: "Fintech App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-mental-health-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -185,6 +210,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-fitness-app-2026", label: "Fitness App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-pet-care-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -192,6 +218,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-marketplace-app-2026", label: "Marketplace App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-real-estate-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -199,6 +226,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-mvp-2026", label: "MVP Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-restaurant-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -206,6 +234,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-booking-app-2026", label: "Booking App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-saas-product-2026": [
     { href: "/services/saas-development", label: "SaaS Development" },
@@ -213,6 +242,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-mvp-2026", label: "MVP Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=saas-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-social-media-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -220,6 +250,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-ai-app-2026", label: "AI App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-telehealth-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -227,6 +258,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-mental-health-app-2026", label: "Mental Health App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-a-travel-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -234,6 +266,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-real-estate-app-2026", label: "Real Estate App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-ai-app-2026": [
     { href: "/services/ai-agent-development", label: "AI Agent Development" },
@@ -241,6 +274,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-chatbot-development-cost-2026", label: "AI Chatbot Development Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-agent-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -248,6 +282,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-maintain-an-app-2026", label: "App Maintenance Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-ecommerce-app-2026": [
     { href: "/services/ecommerce-development", label: "E-commerce Development" },
@@ -255,6 +290,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-grocery-delivery-app-2026", label: "Grocery Delivery App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ecommerce-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-education-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -262,6 +298,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-mvp-2026", label: "MVP Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-mvp-2026": [
     { href: "/services/mvp-development", label: "MVP Development" },
@@ -269,6 +306,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-saas-product-2026", label: "SaaS Product Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mvp-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-build-an-on-demand-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -276,6 +314,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-pet-care-app-2026", label: "Pet Care App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-hire-an-ai-developer-2026": [
     { href: "/services/ai-agent-development", label: "AI Agent Development" },
@@ -283,6 +322,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-ai-automation-cost-2026", label: "AI Automation Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-agent-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-hire-an-app-developer-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -290,6 +330,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-app-2026", label: "App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-much-does-it-cost-to-maintain-an-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -297,6 +338,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/mobile-app-security-best-practices-2026", label: "Mobile App Security Best Practices in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "how-to-build-an-ai-chatbot-for-your-business": [
     { href: "/services/ai-chatbot-development", label: "AI Chatbot Development" },
@@ -304,6 +346,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/ai-automation-for-small-business", label: "AI Automation for Small Business" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=ai-chatbot-development", label: "Project Questionnaire" },
   ],
   "mobile-app-development-trends-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -311,6 +354,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/react-native-vs-flutter-2026", label: "React Native vs Flutter in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "mobile-app-security-best-practices-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -318,6 +362,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-a-healthcare-app-2026", label: "Healthcare App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "progressive-web-app-vs-native-app-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -325,6 +370,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/how-much-does-it-cost-to-build-an-app-2026", label: "App Cost in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
   "react-native-vs-flutter-2026": [
     { href: "/services/mobile-app-development", label: "Mobile App Development" },
@@ -332,6 +378,7 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
+    { href: "/questionnaire?service=mobile-app-development", label: "Project Questionnaire" },
   ],
 };
 
@@ -378,5 +425,37 @@ export const SERVICE_GUIDE_LINKS: Record<string, InternalLink[]> = {
   "seo": [
     { href: "/blog/ai-automation-for-small-business", label: "AI Automation for Small Business" },
     { href: "/blog/how-to-build-an-ai-chatbot-for-your-business", label: "How to Build an AI Chatbot for Your Business" },
+  ],
+  "3d-logo-design": [
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+    { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
+  ],
+  "branding": [
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+    { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
+  ],
+  "ebook-services": [
+    { href: "/blog/custom-saas-development", label: "Custom SaaS Development Guide" },
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+  ],
+  "lead-generation": [
+    { href: "/blog/ai-automation-for-small-business", label: "AI Automation for Small Business" },
+    { href: "/blog/how-to-build-an-ai-chatbot-for-your-business", label: "How to Build an AI Chatbot for Your Business" },
+  ],
+  "logo-design": [
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+    { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
+  ],
+  "mascot-logo-design": [
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+    { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
+  ],
+  "social-media-marketing": [
+    { href: "/blog/ai-automation-for-small-business", label: "AI Automation for Small Business" },
+    { href: "/blog/how-to-build-an-ai-chatbot-for-your-business", label: "How to Build an AI Chatbot for Your Business" },
+  ],
+  "video-editing": [
+    { href: "/blog/app-development-trends-2027", label: "App Development Trends in 2027" },
+    { href: "/blog/mobile-app-development-trends-2026", label: "Mobile App Development Trends in 2026" },
   ],
 };
