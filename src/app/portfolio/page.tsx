@@ -8,6 +8,7 @@ import Footer from "@/components/layout/Footer";
 import PortfolioHero from "@/components/sections/PortfolioHero";
 import PortfolioGrid from "@/components/sections/PortfolioGrid";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function PortfolioPage() {
   const portfolioSchema = {
@@ -50,6 +51,16 @@ export default function PortfolioPage() {
       <Navbar />
       <PortfolioHero />
       <PortfolioGrid />
+      <RelatedLinks
+        title="Start Your Project"
+        links={[
+          { href: "/services", label: "All Services" },
+          { href: "/pricing", label: "Pricing" },
+          { href: "/questionnaire", label: "Project Questionnaire" },
+          { href: "/blog", label: "All Guides" },
+          { href: "/contact", label: "Contact Us" },
+        ]}
+      />
       <ContactSection />
       <Footer />
     </div>

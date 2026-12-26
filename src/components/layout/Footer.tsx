@@ -28,6 +28,7 @@ const footerLinks = {
     { name: "Portfolio", href: "/portfolio" },
     { name: "Pricing", href: "/pricing" },
     { name: "Contact Us", href: "/contact" },
+    { name: "Project Questionnaire", href: "/questionnaire" },
   ],
   Legal: [
     { name: "Privacy Policy", href: "/privacy-policy" },
@@ -41,20 +42,20 @@ const footerLinks = {
 const socialLinks = [
   {
     icon: <MessageCircle size={18} />,
-    href: "#",
-    label: "Chat",
+    href: "/contact",
+    label: "Contact",
     color: "hover:bg-[#5d67f2]/20 hover:text-[#5d67f2]",
   },
   {
     icon: <Share2 size={18} />,
-    href: "#",
-    label: "Share",
+    href: "/blog",
+    label: "Blog",
     color: "hover:bg-[#8b5cf6]/20 hover:text-[#8b5cf6]",
   },
   {
     icon: <Link2 size={18} />,
-    href: "#",
-    label: "Link",
+    href: "/services",
+    label: "Services",
     color: "hover:bg-[#ec4899]/20 hover:text-[#ec4899]",
   },
   {

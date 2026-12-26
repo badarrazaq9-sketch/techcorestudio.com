@@ -15,6 +15,7 @@ import ContactSection from "@/components/sections/ContactSection";
 import WhyDifferentSection from "@/components/sections/WhyDifferentSection";
 import ProcessSection from "@/components/sections/ProcessSection";
 import AboutSection from "@/components/sections/AboutSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 
 export default function AboutPage() {
   // Schema.org structured data for About page
@@ -152,6 +153,17 @@ export default function AboutPage() {
      
       <GlobalPresence />
     
+      <RelatedLinks
+        title="Explore TechCore Studio"
+        links={[
+          { href: "/services", label: "All Services" },
+          { href: "/portfolio", label: "Portfolio" },
+          { href: "/pricing", label: "Pricing" },
+          { href: "/blog", label: "All Guides" },
+          { href: "/questionnaire", label: "Project Questionnaire" },
+          { href: "/contact", label: "Contact Us" },
+        ]}
+      />
        <ContactSection />
       <Footer />
     </div>

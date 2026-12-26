@@ -123,6 +123,7 @@ export default function ContactPage() {
           { href: "/pricing", label: "Pricing" },
           { href: "/portfolio", label: "Portfolio" },
           { href: "/blog", label: "All Guides" },
+          { href: "/questionnaire", label: "Project Questionnaire" },
         ]}
       />
           <ContactSection />

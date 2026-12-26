@@ -15,7 +15,7 @@ const RELATED: Record<string, { slug: string; label: string }[]> = {
   "3d-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "mascot-logo-design", label: "Mascot Logo Design" }, { slug: "video-editing", label: "Video Editing" }],
   "branding": [{ slug: "logo-design", label: "Logo Design" }, { slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "ebook-services", label: "eBook Services" }],
   "custom-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mvp-development", label: "MVP Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
-  "ebook-services": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
+  "ebook-services": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }, { slug: "social-media-marketing", label: "Social Media Marketing" }],
   "ecommerce-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "seo", label: "SEO Services" }],
   "lead-generation": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "seo", label: "SEO Services" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
   "logo-design": [{ slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "mascot-logo-design", label: "Mascot Logo Design" }, { slug: "branding", label: "Branding" }],
@@ -249,6 +249,9 @@ export default function ServiceDetailTemplate({ data }: { data: ServiceDetailDat
             </Link>
             <Link href="/contact" className="px-5 py-2.5 rounded-full border border-white/20 text-sm font-semibold hover:bg-white/5 transition-colors">
               Contact Us
+            </Link>
+            <Link href={`/questionnaire?service=${data.slug}`} className="px-5 py-2.5 rounded-full border border-white/20 text-sm font-semibold hover:bg-white/5 transition-colors">
+              Project Questionnaire
             </Link>
           </div>
         </div>
