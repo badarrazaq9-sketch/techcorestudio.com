@@ -12,18 +12,21 @@ import ContactSection from "@/components/sections/ContactSection";
 const RELATED: Record<string, { slug: string; label: string }[]> = {
   "3d-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "video-editing", label: "Video Editing" }],
   "branding": [{ slug: "logo-design", label: "Logo Design" }, { slug: "social-media-marketing", label: "Social Media Marketing" }],
-  "custom-development": [{ slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "lead-generation", label: "Lead Generation" }],
+  "custom-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mvp-development", label: "MVP Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
   "ebook-services": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
   "ecommerce-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "seo", label: "SEO" }],
   "lead-generation": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "seo", label: "SEO" }],
   "logo-design": [{ slug: "3d-logo-design", label: "3D Logo Design" }, { slug: "branding", label: "Branding" }],
   "mascot-logo-design": [{ slug: "logo-design", label: "Logo Design" }, { slug: "branding", label: "Branding" }],
-  "mobile-app-development": [{ slug: "custom-development", label: "Custom Development" }, { slug: "ecommerce-development", label: "E-commerce Development" }],
+  "mobile-app-development": [{ slug: "mvp-development", label: "MVP Development" }, { slug: "custom-development", label: "Custom Development" }, { slug: "ecommerce-development", label: "E-commerce Development" }],
   "seo": [{ slug: "answer-engine-optimization", label: "Answer Engine Optimization" }, { slug: "lead-generation", label: "Lead Generation" }],
   "social-media-marketing": [{ slug: "lead-generation", label: "Lead Generation" }, { slug: "video-editing", label: "Video Editing" }],
   "ai-chatbot-development": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "answer-engine-optimization", label: "Answer Engine Optimization" }],
-  "ai-agent-development": [{ slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
+  "ai-agent-development": [{ slug: "ai-automation", label: "AI Automation Services" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
   "answer-engine-optimization": [{ slug: "seo", label: "SEO" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }],
+  "ai-automation": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
+  "mvp-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "custom-development", label: "Custom Development" }],
+  "saas-development": [{ slug: "mvp-development", label: "MVP Development" }, { slug: "custom-development", label: "Custom Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
   "video-editing": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "3d-logo-design", label: "3D Logo Design" }],
 };
 
@@ -94,7 +97,7 @@ export default function ServiceDetailTemplate({ data }: { data: ServiceDetailDat
                 </a>
               )}
               <Link href="/contact" className="px-8 py-4 rounded-full border border-white/20 font-semibold hover:bg-white/5 transition-colors">
-                Get Started
+                Get a Custom Quote
               </Link>
             </div>
           </motion.div>
@@ -141,7 +144,7 @@ export default function ServiceDetailTemplate({ data }: { data: ServiceDetailDat
                     ))}
                   </div>
                   <Link href="/contact" className={`w-full py-4 rounded-xl font-bold text-center transition-all ${pkg.popular ? "bg-white text-black hover:bg-gray-200" : "bg-white/10 hover:bg-white/15"}`}>
-                    Get Started
+                    Get a Custom Quote
                   </Link>
                 </motion.div>
               ))}
@@ -219,7 +222,7 @@ export default function ServiceDetailTemplate({ data }: { data: ServiceDetailDat
             </div>
             <div className="text-center mt-12">
               <Link href="/contact" className="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6] font-semibold hover:opacity-90 transition-opacity">
-                Get Started <ArrowRight size={18} />
+                Get a Custom Quote <ArrowRight size={18} />
               </Link>
             </div>
           </div>

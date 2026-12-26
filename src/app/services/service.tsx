@@ -39,6 +39,8 @@ import {
   Bot,
   Workflow,
   Sparkle,
+  Rocket,
+  Cloud,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -204,6 +206,7 @@ const ServicesHero = () => {
           </motion.button>
           </Link>
 
+          <Link href="#services">
           <motion.button
             whileHover={{ scale: 1.03, backgroundColor: "rgba(255, 255, 255, 0.08)" }}
             whileTap={{ scale: 0.97 }}
@@ -212,8 +215,9 @@ const ServicesHero = () => {
             <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#5d67f2]/20 transition-colors">
               <Play size={14} className="ml-0.5" />
             </div>
-            Watch Our Process
+            Explore Services
           </motion.button>
+          </Link>
         </motion.div>
 
         {/* Stats Row */}
@@ -478,6 +482,36 @@ const ServicesGrid = () => {
       color: "emerald",
       price: "Custom quote",
       link: "/services/answer-engine-optimization",
+    },
+    {
+      icon: <Zap size={24} />,
+      title: "AI Automation Services",
+      subtitle: "Workflow Automation",
+      description: "Connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
+      features: ["Lead Follow Up", "CRM And Inbox Workflows", "Invoice Reminders", "Scheduled Reports", "Activity Logs"],
+      color: "cyan",
+      price: "Custom quote",
+      link: "/services/ai-automation",
+    },
+    {
+      icon: <Rocket size={24} />,
+      title: "MVP Development",
+      subtitle: "First Product Version",
+      description: "Scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
+      features: ["MVP Scoping", "Clickable Prototype", "Core App Build", "Admin View", "Launch Support"],
+      color: "rose",
+      price: "Custom quote",
+      link: "/services/mvp-development",
+    },
+    {
+      icon: <Cloud size={24} />,
+      title: "SaaS Development",
+      subtitle: "Subscription Software",
+      description: "Subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
+      features: ["User Accounts", "Plans And Billing", "Customer Dashboard", "Roles And Permissions", "Admin Controls"],
+      color: "violet",
+      price: "Custom quote",
+      link: "/services/saas-development",
     },
   ];
 

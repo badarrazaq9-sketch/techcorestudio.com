@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import {
   ArrowRight,
@@ -262,6 +263,7 @@ export default function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.3 }}
         >
+          <Link href="/contact">
           <motion.button
             whileHover={{
               scale: 1.03,
@@ -276,7 +278,9 @@ export default function HeroSection() {
               className="group-hover:translate-x-1 transition-transform duration-300"
             />
           </motion.button>
+          </Link>
 
+          <Link href="/services">
           <motion.button
             whileHover={{
               scale: 1.03,
@@ -288,8 +292,9 @@ export default function HeroSection() {
             <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-[#5d67f2]/20 transition-colors">
               <Play size={14} className="ml-0.5" />
             </div>
-            View Showreel
+            View Our Services
           </motion.button>
+          </Link>
         </motion.div>
 
         {/* Stats Row */}
