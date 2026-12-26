@@ -14,27 +14,21 @@ import Link from "next/link"; // ← ADD THIS IMPORT
 
 const footerLinks = {
   Services: [
-    { name: "Web Development", href: "/services" },
-    { name: "Mobile Apps", href: "/services" },
-    { name: "UI/UX Design", href: "/services" },
-    { name: "Cloud Solutions", href: "/services" },
-    { name: "AI Integration", href: "/services" },
-    { name: "eBook Services", href: "/services/ebook-services" },
+    { name: "Mobile App Development", href: "/services/mobile-app-development" },
+    { name: "Custom Development", href: "/services/custom-development" },
+    { name: "AI Chatbot Development", href: "/services/ai-chatbot-development" },
+    { name: "AI Agent Development", href: "/services/ai-agent-development" },
+    { name: "AI Automation Services", href: "/services/ai-automation" },
+    { name: "Answer Engine Optimization", href: "/services/answer-engine-optimization" },
+    { name: "All Services", href: "/services" },
   ],
   Company: [
     { name: "About Us", href: "/about" },
-    { name: "Careers", href: "#" }, // Add /careers page if needed
-    { name: "Blog", href: "/blog" }, // Blog live 7 Dec 2026
-    { name: "Press Kit", href: "#" },
-    { name: "Partners", href: "#" },
+    { name: "Blog", href: "/blog" },
+    { name: "Portfolio", href: "/portfolio" },
+    { name: "Pricing", href: "/pricing" },
+    { name: "Contact Us", href: "/contact" },
   ],
-  // Resources: [
-  //   { name: "Documentation", href: "#" },
-  //   { name: "Help Center", href: "#" },
-  //   { name: "Community", href: "#" },
-  //   { name: "Status", href: "#" },
-  //   { name: "Changelog", href: "#" },
-  // ],
   Legal: [
     { name: "Privacy Policy", href: "/privacy-policy" },
     { name: "Terms of Service", href: "/terms-of-service" },

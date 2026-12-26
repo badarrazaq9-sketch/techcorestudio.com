@@ -10,6 +10,7 @@ import ContactInfo from "@/components/sections/ContactInfo";
 import ContactCTA from "@/components/sections/ContactCTA";
 import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
+import RelatedLinks from "@/components/sections/RelatedLinks";
 import AboutSection from "@/components/sections/AboutSection";
 const contactSchema = {
   "@context": "https://schema.org",
@@ -115,6 +116,15 @@ export default function ContactPage() {
       <ContactInfo />
        <ContactCTA />
        <AboutSection />
+      <RelatedLinks
+        title="Before You Write"
+        links={[
+          { href: "/services", label: "All Services" },
+          { href: "/pricing", label: "Pricing" },
+          { href: "/portfolio", label: "Portfolio" },
+          { href: "/blog", label: "All Guides" },
+        ]}
+      />
           <ContactSection />
       <Footer />
     </div>
