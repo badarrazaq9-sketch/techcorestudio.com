@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import AnimatedBackground from "@/components/background/AnimatedBackground";
+import ClickHook from "@/components/ClickHook";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -210,6 +211,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen text-white antialiased">
         <AnimatedBackground />
+        <ClickHook />
         <div className="relative z-10">{children}</div>
       </body>
     </html>
