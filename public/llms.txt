@@ -1,0 +1,10 @@
+# TechCore Studio
+
+> TechCore Studio provides software and technology services, including AI agent and chatbot development, AI workflow automation, answer engine optimization and generative engine optimization.
+
+## Key pages
+- [Home](https://techcorestudio.com/)
+- [About](https://techcorestudio.com/about)
+- [Services](https://techcorestudio.com/services)
+- [Blog](https://techcorestudio.com/blog)
+- [Sitemap](https://techcorestudio.com/sitemap.xml)
