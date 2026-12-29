@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-09T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build an app in 2026", "app development cost 2026", "mobile app development cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an App in 2026?",
     description:
       "How much does it cost to build an app in 2026? Real 2026 price ranges by app type, what moves the cost, the build paths compared, and the running costs most quotes leave out.",

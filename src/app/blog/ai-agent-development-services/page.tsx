@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-agent-development-services",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T14:13:00+00:00",
     section: "AI Development",
     tags: ["ai agent development services"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Agent Development Services: What to Expect, What It Costs and How to Start",
     description:
       "A practical guide to AI agent development services for USA and UK businesses: what should be included, realistic market costs, chatbot vs agent, and how to start with one workflow.",

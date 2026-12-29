@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/custom-software-development-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/software-dev.jpg"],
+    images: ["https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-09T12:00:00+00:00",
     section: "Custom Software",
     tags: ["custom software development cost 2026", "custom software development cost", "software development cost UK"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/software-dev.jpg"],
+    images: ["https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Custom Software Development Cost in 2026: What US and UK Buyers Pay",
     description:
       "Custom software development cost in 2026: real price ranges by project type, US and UK hourly rates, the six things that move the number, and how to budget without getting burned.",

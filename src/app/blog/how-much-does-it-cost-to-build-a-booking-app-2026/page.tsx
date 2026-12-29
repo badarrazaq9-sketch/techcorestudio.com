@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-booking-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/booking.jpg"],
+    images: ["https://images.pexels.com/photos/11773871/pexels-photo-11773871.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a booking app", "booking app development cost 2026", "appointment booking app cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/booking.jpg"],
+    images: ["https://images.pexels.com/photos/11773871/pexels-photo-11773871.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Booking App in 2026?",
     description:
       "How much does it cost to build a booking app in 2026? Real published ranges by scope, the features that move the price, and the running costs most quotes leave out.",

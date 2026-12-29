@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-on-demand-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/logistics.jpg"],
+    images: ["https://images.pexels.com/photos/6169668/pexels-photo-6169668.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-18T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build an on-demand app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/logistics.jpg"],
+    images: ["https://images.pexels.com/photos/6169668/pexels-photo-6169668.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an On-Demand App in 2026?",
     description:
       "How much does it cost to build an on-demand app in 2026, with MVP and full platform ranges, the three apps you are really funding, and ways to control the budget.",

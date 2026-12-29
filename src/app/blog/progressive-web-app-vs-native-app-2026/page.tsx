@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/progressive-web-app-vs-native-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["progressive web app vs native app", "PWA vs native app 2026", "progressive web app vs native app cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Progressive Web App vs Native App: Which Should You Build in 2026?",
     description:
       "Progressive web app vs native app: how they compare on cost, performance, offline use, push notifications and iOS limits in 2026, and a simple way to decide which fits your product.",

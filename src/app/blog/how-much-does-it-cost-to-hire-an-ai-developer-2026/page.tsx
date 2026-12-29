@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-hire-an-ai-developer-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-15T20:00:00+00:00",
     section: "AI Automation",
     tags: ["how much does it cost to hire an ai developer"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Hire an AI Developer in 2026?",
     description:
       "How much does it cost to hire an AI developer in 2026? Compare freelancer, agency and in house rates, project prices and the trial approach that reduces risk.",

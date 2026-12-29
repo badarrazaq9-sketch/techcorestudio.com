@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-agent-development-company",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T10:47:00+00:00",
     section: "AI Development",
     tags: ["ai agent development company"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Agent Development Company: How to Choose One in 2027 (Costs Included)",
     description:
       "Choosing an AI agent development company in 2027? Compare real market costs, pilot options, guardrails and ownership questions before you sign.",

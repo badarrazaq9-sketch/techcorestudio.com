@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-travel-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/travel.jpg"],
+    images: ["https://images.pexels.com/photos/12916439/pexels-photo-12916439.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T17:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a travel app", "travel app development cost", "travel booking app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/travel.jpg"],
+    images: ["https://images.pexels.com/photos/12916439/pexels-photo-12916439.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Travel App in 2026?",
     description:
       "Published 2026 ranges for travel apps, why supplier APIs and booking drive the price, and how to launch one market first without overspending.",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-education-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/education.jpg"],
+    images: ["https://images.pexels.com/photos/5211446/pexels-photo-5211446.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T20:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build an education app", "education app development cost", "elearning app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/education.jpg"],
+    images: ["https://images.pexels.com/photos/5211446/pexels-photo-5211446.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an Education App in 2026?",
     description:
       "Published 2026 ranges for education apps, why live classes and video drive the price, and the content costs quotes leave out.",

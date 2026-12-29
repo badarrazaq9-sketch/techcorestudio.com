@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/generative-engine-optimization-service",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T10:47:00+00:00",
     section: "AI Development",
     tags: ["generative engine optimization service"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Generative Engine Optimization Service (GEO): AEO by Another Name?",
     description:
       "GEO, AEO and AI visibility explained without the jargon: what a generative engine optimization service covers, what it costs, and what to buy first in 2027.",

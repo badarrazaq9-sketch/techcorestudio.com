@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-ai-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-19T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build an ai app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an AI App in 2026?",
     description:
       "How much does it cost to build an AI app in 2026? Prototype, MVP and production ranges, model running costs, and how to start lean.",

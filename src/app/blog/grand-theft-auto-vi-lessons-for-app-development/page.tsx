@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/grand-theft-auto-vi-lessons-for-app-development",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["Grand Theft Auto VI", "GTA VI", "building apps users love"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Grand Theft Auto VI: What It Teaches About Building Apps Users Love",
     description:
       "Grand Theft Auto VI topped Google's Year in Search 2026. Here is what its polish, performance and patience teach anyone building a business app users will love.",

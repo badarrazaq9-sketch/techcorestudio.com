@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-maintain-an-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/cost.jpg"],
+    images: ["https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to maintain an app", "app maintenance cost 2026", "mobile app maintenance cost per year"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/cost.jpg"],
+    images: ["https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Maintain an App in 2026?",
     description:
       "How much does it cost to maintain an app in 2026? The 15 to 25 percent rule, a line-by-line breakdown of where the money goes, and how to keep maintenance costs down.",

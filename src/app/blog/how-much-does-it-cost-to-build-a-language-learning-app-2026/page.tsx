@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-language-learning-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/language.jpg"],
+    images: ["https://images.pexels.com/photos/5386425/pexels-photo-5386425.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-20T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build a language learning app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/language.jpg"],
+    images: ["https://images.pexels.com/photos/5386425/pexels-photo-5386425.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Language Learning App in 2026?",
     description:
       "How much does it cost to build a language learning app in 2026? MVP, standard and AI conversation ranges, content costs and how to start lean.",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-grocery-delivery-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/grocery.jpg"],
+    images: ["https://images.pexels.com/photos/7129126/pexels-photo-7129126.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-20T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build a grocery delivery app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/grocery.jpg"],
+    images: ["https://images.pexels.com/photos/7129126/pexels-photo-7129126.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Grocery Delivery App in 2026?",
     description:
       "How much does it cost to build a grocery delivery app in 2026? Single-store MVP, regional and marketplace ranges, running costs and how to start lean.",

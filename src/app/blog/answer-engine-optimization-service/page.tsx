@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/answer-engine-optimization-service",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T10:47:00+00:00",
     section: "AI Development",
     tags: ["answer engine optimization service"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Answer Engine Optimization Service: What It Includes and What It Costs in 2027",
     description:
       "What an answer engine optimization service actually does, how AEO differs from SEO, and what US and UK businesses typically pay in 2027, with market pricing and red flags to avoid.",

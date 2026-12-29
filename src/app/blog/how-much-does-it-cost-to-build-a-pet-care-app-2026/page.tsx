@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-pet-care-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/pet-care.jpg"],
+    images: ["https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-22T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build a pet care app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/pet-care.jpg"],
+    images: ["https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Pet Care App in 2026?",
     description:
       "How much does it cost to build a pet care app in 2026? Real published ranges for booking, sitter, vet and marketplace features, plus how to scope a sensible first version.",

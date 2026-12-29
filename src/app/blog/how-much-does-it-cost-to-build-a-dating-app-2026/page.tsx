@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-dating-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/dating.jpg"],
+    images: ["https://images.pexels.com/photos/6248901/pexels-photo-6248901.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T15:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a dating app", "dating app development cost 2026", "dating app MVP cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/dating.jpg"],
+    images: ["https://images.pexels.com/photos/6248901/pexels-photo-6248901.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Dating App in 2026?",
     description:
       "How much does it cost to build a dating app in 2026? Published ranges by scope, the trust and safety costs, and how to launch a niche app sensibly.",

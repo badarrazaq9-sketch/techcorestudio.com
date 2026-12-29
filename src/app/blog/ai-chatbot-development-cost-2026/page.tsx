@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-chatbot-development-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-16T09:06:00+00:00",
     section: "AI Development",
     tags: ["ai chatbot development cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Chatbot Development Cost in 2026: What Businesses Pay",
     description:
       "AI chatbot development cost in 2026 explained honestly, from basic small business bots to integrated builds, plus running costs and what drives the spread.",

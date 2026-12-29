@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-chatbot-development-company",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T14:13:00+00:00",
     section: "AI Development",
     tags: ["ai chatbot development company"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Chatbot Development Company: How to Choose One in 2027 Without Overpaying",
     description:
       "Choosing an AI chatbot development company in 2027? Compare real market cost ranges, the questions to ask, red flags to avoid, and what drives the price.",

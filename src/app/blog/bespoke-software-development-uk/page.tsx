@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/bespoke-software-development-uk",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/software-dev.jpg"],
+    images: ["https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-07T12:00:00+00:00",
     section: "Custom Software",
     tags: ["bespoke software development", "software development company UK", "custom software UK"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/software-dev.jpg"],
+    images: ["https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Bespoke Software Development in the UK: Costs Process and How to Choose a Partner",
     description:
       "When off the shelf software starts costing you hours every week, bespoke is the answer. UK costs, the process from discovery to launch, and how to pick the right partner.",

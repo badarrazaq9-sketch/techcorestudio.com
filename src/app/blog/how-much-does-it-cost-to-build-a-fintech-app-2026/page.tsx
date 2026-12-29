@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-fintech-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/fintech.jpg"],
+    images: ["https://images.pexels.com/photos/7821899/pexels-photo-7821899.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T20:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a fintech app", "fintech app development cost", "fintech MVP"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/fintech.jpg"],
+    images: ["https://images.pexels.com/photos/7821899/pexels-photo-7821899.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Fintech App in 2026?",
     description:
       "Published 2026 ranges for fintech apps, why compliance and KYC drive the price, and how sponsor banks and audits change the budget.",

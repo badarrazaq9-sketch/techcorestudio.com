@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-fitness-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/fitness.jpg"],
+    images: ["https://images.pexels.com/photos/32085423/pexels-photo-32085423.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a fitness app", "fitness app development cost 2026", "workout app cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/fitness.jpg"],
+    images: ["https://images.pexels.com/photos/32085423/pexels-photo-32085423.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Fitness App in 2026?",
     description:
       "How much does it cost to build a fitness app in 2026? Published ranges by scope, how app type changes the price, and the running costs to budget for.",

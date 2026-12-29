@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-customer-service-agent-cost",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T14:13:00+00:00",
     section: "AI Development",
     tags: ["ai customer service agent cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Customer Service Agent Cost in 2027: Per-Resolution Pricing Explained",
     description:
       "Compare ai customer service agent cost in 2027, including per-resolution vendor prices, worked examples at 1,000 and 3,000 resolutions, hidden platform fees and when a custom build makes sense.",

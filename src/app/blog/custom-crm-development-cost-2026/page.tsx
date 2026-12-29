@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/custom-crm-development-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/crm.jpg"],
+    images: ["https://images.pexels.com/photos/5685890/pexels-photo-5685890.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "Custom Software",
     tags: ["custom CRM development cost 2026", "how much does it cost to build a CRM system", "custom CRM cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/crm.jpg"],
+    images: ["https://images.pexels.com/photos/5685890/pexels-photo-5685890.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Custom CRM Development Cost in 2026: The Real Numbers",
     description:
       "Custom CRM development cost in 2026: real published ranges by build size, what drives the price, build vs buy, and the five-year total cost most quotes leave out.",

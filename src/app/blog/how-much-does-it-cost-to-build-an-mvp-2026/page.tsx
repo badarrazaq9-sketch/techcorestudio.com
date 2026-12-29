@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-mvp-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build an MVP in 2026", "MVP development cost 2026", "minimum viable product cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an MVP in 2026?",
     description:
       "How much does it cost to build an MVP in 2026? Real published ranges, what pushes the price up or down, and how to budget for a minimum viable product without wasting money.",

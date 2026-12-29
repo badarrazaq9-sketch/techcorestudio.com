@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-to-build-an-ai-chatbot-for-your-business",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "AI Development",
     tags: ["how to build an AI chatbot for your business", "AI chatbot for small business", "chatbot development cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/chatbot.jpg"],
+    images: ["https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How to Build an AI Chatbot for Your Business in 2026",
     description:
       "How to build an AI chatbot for your business: no-code vs custom, step by step, realistic costs and timelines, and the mistakes that kill most chatbots.",

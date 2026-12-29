@@ -2,7 +2,8 @@
 // Titles/excerpts/dates are the existing index card content, moved here so
 // the index, hero, takeaways and related cards all read one source.
 // Takeaways are each article's own section headings. Hero photos are
-// Pexels free-license downloads in public/blog-images (see CREDITS.md).
+// Pexels free-license photos served from the Pexels CDN
+// (images.pexels.com); sources in public/blog-images/CREDITS.md.
 
 export type BlogCard = {
   slug: string;
@@ -25,7 +26,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "ChatGPT citations are earned, not guaranteed. Make pages reachable, relevant and referenced, then measure visibility honestly over 90 days.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-search.jpg",
+    "image": "https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How to get cited by chatgpt: reachable, relevant and referenced",
       "Allow OAI-SearchBot, then check the basics",
@@ -41,7 +42,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "AI customer service agents are usually priced per resolution, not per chat. Here is what vendors charge, how the monthly maths works, and where the expensive traps hide.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/chatbot.jpg",
+    "image": "https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Breaking down ai customer service agent cost",
       "What vendors charge per resolution",
@@ -57,7 +58,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Answer engine optimization cost depends on whether you buy a tracking tool, a one-off audit or a monthly retainer. Here is what 2026 market data shows, where hidden costs appear, and how a small business can budget sensibly without expecting guaranteed citations.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-search.jpg",
+    "image": "https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Answer engine optimization cost: what the 2026 data shows",
       "Tool, audit or retainer: what you are actually buying",
@@ -73,7 +74,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Good AI agent development services are not just a prompt and a chat box. Here is what a serious build should include, what the market charges, and how to start small without wasting budget.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Chatbot vs agent: the distinction that changes the budget",
       "What ai agent development services should include",
@@ -89,7 +90,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Chatbot quotes can differ by tens of thousands of dollars for what sounds like the same project. Here is how USA and UK businesses can compare an AI chatbot development company on scope, data, testing and running costs — not just the headline price.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/chatbot.jpg",
+    "image": "https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What a good AI Chatbot Development Company should clarify first",
       "Why chatbot prices vary so widely",
@@ -105,7 +106,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Seven practical workflows small businesses can automate first in 2027, what published benchmarks say they cost, and how to measure whether the saving is real.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/automation.jpg",
+    "image": "https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Why AI workflow automation for small business should start small",
       "1. Lead follow-up",
@@ -121,7 +122,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "What UK businesses should budget for an AI agent in 2027, which workflow to pilot first, and the data, VAT and support questions to ask before signing.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What an AI agent development company UK buyers hire actually builds",
       "How much does an AI agent cost in 2027?",
@@ -137,7 +138,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Providers use GEO, AEO and AI visibility as if they were different products. Here is what each term really means, where the work overlaps, and how to spend your first budget wisely.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-search.jpg",
+    "image": "https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "GEO, AEO and AI visibility: the honest definitions",
       "What a generative engine optimization service should include",
@@ -153,7 +154,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "AI answers are taking the first click. Here is what an AEO service should include, what it costs on the open market, and how to tell real work from a rebranded SEO retainer.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-search.jpg",
+    "image": "https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What an answer engine optimization service actually does",
       "AEO vs SEO: what is actually different?",
@@ -169,7 +170,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Most small businesses can start with a chatbot for the price of a team lunch each month, but volume pricing and custom needs change the maths fast. Here is how to rent, build, or blend the two.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/chatbot.jpg",
+    "image": "https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The rent option: SaaS plans from $19 a month",
       "The hidden costs: per-seat and per-resolution pricing",
@@ -185,7 +186,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "AI agents can save hours every week, but only when the scope, data and guardrails are right. Here is how to choose a development partner, what the market charges, and which questions protect your budget.",
     "date": "26 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Start with the job, not the technology",
       "What the market charges in 2027",
@@ -201,7 +202,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "January is when many restaurants plan the year ahead. Here is what a restaurant app costs in 2026, why published ranges differ, and when owning your ordering beats marketplace commission.",
     "date": "23 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/restaurant.jpg",
+    "image": "https://images.pexels.com/photos/30322395/pexels-photo-30322395.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The short answer: two very different ranges",
       "How much does it cost to build a restaurant app: why ranges differ",
@@ -217,7 +218,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Pet care app costs in 2026, from a focused booking MVP to a full marketplace with sitters, vets and payments, and how new pet owners change what version one should do.",
     "date": "22 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/pet-care.jpg",
+    "image": "https://images.pexels.com/photos/7470633/pexels-photo-7470633.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How much does it cost to build a pet care app by scope?",
       "Single business booking versus a marketplace",
@@ -233,7 +234,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A telehealth app can be a simple video visit tool or a full clinical platform, and the budget follows that choice. Here are honest 2026 ranges for each route.",
     "date": "21 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/healthcare.jpg",
+    "image": "https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What a telehealth app costs by scope in 2026",
       "What actually drives the price",
@@ -249,7 +250,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A mental health app can be a simple mood tracker or a regulated therapy platform, and the budget follows that choice. Here are honest 2026 ranges for each route.",
     "date": "21 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/healthcare.jpg",
+    "image": "https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What a mental health app costs in 2026",
       "Why compliance moves the budget more than features",
@@ -265,7 +266,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A language learning app is a lesson engine, a content factory and a habit machine. Here are honest 2026 ranges for each scope, and where founders overspend.",
     "date": "20 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/language.jpg",
+    "image": "https://images.pexels.com/photos/5386425/pexels-photo-5386425.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What a language learning app costs in 2026",
       "Content is the budget founders underestimate",
@@ -281,7 +282,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A grocery delivery app is really three products: the shopper experience, the picking operation and the delivery system. Here are honest 2026 ranges for each scope.",
     "date": "20 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/grocery.jpg",
+    "image": "https://images.pexels.com/photos/7129126/pexels-photo-7129126.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The 2026 ranges, plainly",
       "Where the money actually goes",
@@ -297,7 +298,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Logistics apps span driver tools to full transport platforms. Here are honest 2026 ranges by scope and how to start with one workflow.",
     "date": "19 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/logistics.jpg",
+    "image": "https://images.pexels.com/photos/6169668/pexels-photo-6169668.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The short answer by scope",
       "Why logistics apps cost more than ordinary apps",
@@ -313,7 +314,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "An AI app has two bills, the build and the monthly model usage that grows with every user. Here are honest 2026 ranges for both, and how to start lean.",
     "date": "19 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The 2026 ranges, plainly",
       "What actually drives the cost",
@@ -329,7 +330,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "How much does it cost to build an on-demand app in 2026, with MVP and full platform ranges, the three apps you are really funding, and ways to control the budget.",
     "date": "18 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/logistics.jpg",
+    "image": "https://images.pexels.com/photos/6169668/pexels-photo-6169668.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "On-demand app cost ranges in 2026",
       "Why three apps cost what they cost",
@@ -345,7 +346,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Marketplace apps cost more than ordinary apps because you are building for two sides at once, plus payments and trust. Here are honest 2026 ranges and how to start lean.",
     "date": "18 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/marketplace.jpg",
+    "image": "https://images.pexels.com/photos/7679876/pexels-photo-7679876.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The 2026 ranges, plainly",
       "What actually drives the cost",
@@ -361,7 +362,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "SaaS quotes range from a few thousand dollars to six figures for what sounds like the same product. Here is what each level really buys, and how to budget.",
     "date": "17 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/saas.jpg",
+    "image": "https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How much does it cost to build a SaaS product at each level?",
       "What you are actually paying for",
@@ -377,7 +378,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "AI voice agents are priced in two parts: the build and the running minute. Here is how those costs break down and how to start small without wasting budget.",
     "date": "17 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/voice-agent.jpg",
+    "image": "https://images.pexels.com/photos/8867443/pexels-photo-8867443.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What ai voice agent development cost usually includes",
       "Why the per-minute meter matters",
@@ -393,7 +394,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published chatbot prices range from a few hundred dollars to fifty thousand. Here is why that spread exists, and how to budget for the bot your business actually needs.",
     "date": "16 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/chatbot.jpg",
+    "image": "https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What published ranges say about ai chatbot development cost",
       "Why the spread is so wide",
@@ -409,7 +410,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published 2026 ranges for AI agents vary widely because scope varies widely. Here is how to read the numbers, budget for running costs, and start smaller without wasting money.",
     "date": "16 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What published ranges say about ai agent development cost",
       "Build cost is only part of the budget",
@@ -425,7 +426,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Freelancer, agency and in house rates compared, plus project prices and a paid trial approach.",
     "date": "15 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How much does it cost to hire an AI developer by channel?",
       "What AI projects cost in practice",
@@ -441,7 +442,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "2026 price ranges for build and running costs, and how to start with one workflow.",
     "date": "15 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/automation.jpg",
+    "image": "https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does AI Automation Cost in the 2026 Market?",
       "The Four Costs Behind Every Quote",
@@ -457,7 +458,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, why compliance and KYC drive the price, and what sponsor banks add.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/fintech.jpg",
+    "image": "https://images.pexels.com/photos/7821899/pexels-photo-7821899.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Fintech App by Type?",
       "Compliance, KYC and the Ledger Are the Real Drivers",
@@ -472,7 +473,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, why live classes and video drive the price, and the content costs quotes leave out.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/education.jpg",
+    "image": "https://images.pexels.com/photos/5211446/pexels-photo-5211446.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build an Education App by Type?",
       "The Cost Drivers Quotes Tend to Hide",
@@ -487,7 +488,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, why supplier data is the expensive part, and how to launch in one market first.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/travel.jpg",
+    "image": "https://images.pexels.com/photos/12916439/pexels-photo-12916439.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Travel App by Type?",
       "The Supplier API Is the Real Cost Driver",
@@ -502,7 +503,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, the moderation and video costs quotes leave out, and why niche beats a giant clone.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/social.jpg",
+    "image": "https://images.pexels.com/photos/4350210/pexels-photo-4350210.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Social Media App by Scope?",
       "The Costs Founders Forget: Moderation, Safety and Running the Thing",
@@ -517,7 +518,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A trilogy built patiently, one strong release at a time. Here is what that long-game thinking means for your app.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mvp.jpg",
+    "image": "https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Dune: Part Three and the Case for a Strong First Release",
       "World Building Is Really Systems Thinking",
@@ -532,7 +533,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, why listing data is the expensive part, and how to launch in one market first.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/real-estate.jpg",
+    "image": "https://images.pexels.com/photos/8470805/pexels-photo-8470805.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Real Estate App by Scope?",
       "MLS Data Is the Line That Decides the Budget",
@@ -547,7 +548,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, why your existing store changes the price, and the running costs to budget for.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/ecommerce.jpg",
+    "image": "https://images.pexels.com/photos/6956903/pexels-photo-6956903.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build an Ecommerce App by Scope?",
       "The Decisions That Move the Price Most",
@@ -562,7 +563,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, the compliance work behind the price, and how to launch one service safely.",
     "date": "14 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/healthcare.jpg",
+    "image": "https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Healthcare App by Scope?",
       "The Compliance Work Behind the Price",
@@ -577,7 +578,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, the trust and safety costs most quotes leave out, and why niche beats a Tinder clone.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/dating.jpg",
+    "image": "https://images.pexels.com/photos/6248901/pexels-photo-6248901.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Dating App by Scope?",
       "The Features That Move the Price",
@@ -593,7 +594,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "On-device AI, assistants calling your app, adaptive layouts, passkeys and store deadlines, with what to fund and what to skip.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "App Development Trends 2027: On-Device AI Goes Mainstream",
       "Apps Become Tools for AI Assistants",
@@ -609,7 +610,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Published ranges by scope, how app type changes the price, and the running costs to budget for.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/fitness.jpg",
+    "image": "https://images.pexels.com/photos/32085423/pexels-photo-32085423.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Fitness App by Scope?",
       "The Type of Fitness App Changes Everything",
@@ -625,7 +626,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "What to ask your developers, where apps usually fail, and how to protect user data.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/security.jpg",
+    "image": "https://images.pexels.com/photos/41507244/pexels-photo-41507244.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Mobile App Security Best Practices Start With Threat Modelling",
       "Never Put Secrets Inside the App",
@@ -641,7 +642,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "The year's biggest launch is a masterclass in polish, performance and patience. Here is how to apply those lessons to your own app.",
     "date": "11 December 2026",
     "readTime": "7 min read",
-    "image": "/blog-images/mvp.jpg",
+    "image": "https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What Grand Theft Auto VI Teaches About Polish",
       "Performance Is a Feature, Not a Technical Detail",
@@ -657,7 +658,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real published ranges by scope, the features that move the price, and the running costs most quotes leave out.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/booking.jpg",
+    "image": "https://images.pexels.com/photos/11773871/pexels-photo-11773871.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Booking App by Scope?",
       "The Features That Actually Move the Price",
@@ -673,7 +674,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real published ranges by app type and scope, what drives the price, and the running costs most quotes leave out.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/food-delivery.jpg",
+    "image": "https://images.pexels.com/photos/4391641/pexels-photo-4391641.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build a Food Delivery App by Type?",
       "What Actually Drives the Price",
@@ -689,7 +690,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "How they compare on cost, performance, offline use, push notifications and iOS limits in 2026, and a simple way to decide which fits your product.",
     "date": "11 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Progressive Web App vs Native App: What Each One Actually Is",
       "The Comparison That Matters",
@@ -705,7 +706,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real published timelines by app type and stage, what actually moves the date, and how to get to launch faster.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Long Does It Take to Build an App in 2026: The Short Answer",
       "The Six Phases, and How Long Each One Takes",
@@ -721,7 +722,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real published ranges by build size, what drives the price, build vs buy, and the five-year total cost most quotes leave out.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/crm.jpg",
+    "image": "https://images.pexels.com/photos/5685890/pexels-photo-5685890.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Custom CRM Development Cost in 2026: The Numbers",
       "What Actually Drives the Price",
@@ -737,7 +738,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real published ranges, what pushes the price up or down, and how to budget for a minimum viable product without wasting money.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mvp.jpg",
+    "image": "https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build an MVP in 2026: The Numbers",
       "What Pushes the Price Up or Down",
@@ -753,7 +754,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "The 15 to 25 percent rule, a line-by-line breakdown of where the money goes, and how to keep maintenance costs down.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/cost.jpg",
+    "image": "https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Maintain an App in 2026? The Rule Explained",
       "Where the Money Actually Goes",
@@ -769,7 +770,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "How the two frameworks compare on performance, hiring, cost and UI, and which one fits your team, budget and app.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The Short Answer",
       "What Changed in 2026",
@@ -785,7 +786,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Developer rates by region and seniority, freelancer vs agency vs in-house, and what an MVP really costs.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/cost.jpg",
+    "image": "https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "The Short Answer",
       "Developer Rates by Region",
@@ -801,7 +802,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "The five jobs to automate first, what it really costs, and what to leave to humans, with a 30-day plan to start.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/automation.jpg",
+    "image": "https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What AI Automation Actually Means for a Small Business",
       "Start with These Five Jobs",
@@ -817,7 +818,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "No-code vs custom, step by step, realistic costs and timelines, and the mistakes that kill most chatbots.",
     "date": "10 December 2026",
     "readTime": "6 min read",
-    "image": "/blog-images/chatbot.jpg",
+    "image": "https://images.pexels.com/photos/7709172/pexels-photo-7709172.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "No-Code, Low-Code, or Custom: Which Build Path Fits You",
       "How to Build an AI Chatbot for Your Business, Step by Step",
@@ -833,7 +834,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real 2026 price ranges by app type, what moves the cost, the build paths compared, and the running costs most quotes leave out.",
     "date": "9 December 2026",
     "readTime": "7 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "How Much Does It Cost to Build an App in 2026? The Short Answer",
       "What Actually Moves the Price",
@@ -849,7 +850,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Real price ranges by project type, US and UK hourly rates, the six things that move the number, and how to budget without getting burned.",
     "date": "9 December 2026",
     "readTime": "7 min read",
-    "image": "/blog-images/software-dev.jpg",
+    "image": "https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Custom Software Development Cost in 2026 by Project Type",
       "Hourly Rates: US vs UK vs Offshore",
@@ -865,7 +866,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "Chatbots answer questions. Agents do the work. Here is how to tell which one your business actually needs, what each one costs, and what to skip for now.",
     "date": "7 December 2026",
     "readTime": "8 min read",
-    "image": "/blog-images/ai-agent.jpg",
+    "image": "https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Chatbots Answer and Agents Act",
       "What an AI Agent Actually Does",
@@ -881,7 +882,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "What a custom SaaS product really costs, how long it takes, and how to choose a development partner who will still be there after launch.",
     "date": "7 December 2026",
     "readTime": "9 min read",
-    "image": "/blog-images/saas.jpg",
+    "image": "https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Why Founders Build Custom SaaS",
       "Build or Buy: The Honest Answer",
@@ -897,7 +898,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "When off the shelf software starts costing you hours every week, bespoke is the answer. UK costs, the process from discovery to launch, and how to pick the right partner.",
     "date": "7 December 2026",
     "readTime": "8 min read",
-    "image": "/blog-images/software-dev.jpg",
+    "image": "https://images.pexels.com/photos/6804604/pexels-photo-6804604.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "What Bespoke Software Means",
       "When Off the Shelf Stops Working",
@@ -913,7 +914,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "A practical vetting guide for founders: what to check in a UK app team, what an app should cost, how long it takes, and the red flags that mean walk away.",
     "date": "7 December 2026",
     "readTime": "8 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Start With the App You Actually Need",
       "What to Look for in a UK App Team",
@@ -929,7 +930,7 @@ export const BLOG_CARDS: BlogCard[] = [
     "excerpt": "On-device AI, AI-assisted engineering, cross-platform by default and privacy by design, with what to build now and what to skip.",
     "date": "8 December 2026",
     "readTime": "8 min read",
-    "image": "/blog-images/mobile-app.jpg",
+    "image": "https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600",
     "takeaways": [
       "Mobile App Development Trends 2026 Worth Building Now",
       "Plan for These Next",

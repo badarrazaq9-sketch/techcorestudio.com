@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-voice-agent-development-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/voice-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8867443/pexels-photo-8867443.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-17T05:47:00+00:00",
     section: "AI Development",
     tags: ["ai voice agent development cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/voice-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8867443/pexels-photo-8867443.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Voice Agent Development Cost in 2026: What Businesses Should Budget",
     description:
       "Understand AI voice agent development cost in 2026, including build ranges, per-minute charges, integrations, testing and how to start with one call type.",

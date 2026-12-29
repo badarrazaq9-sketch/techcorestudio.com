@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-an-ecommerce-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ecommerce.jpg"],
+    images: ["https://images.pexels.com/photos/6956903/pexels-photo-6956903.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T10:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build an ecommerce app", "ecommerce app development cost 2026", "ecommerce app MVP cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ecommerce.jpg"],
+    images: ["https://images.pexels.com/photos/6956903/pexels-photo-6956903.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build an Ecommerce App in 2026?",
     description:
       "How much does it cost to build an ecommerce app in 2026? Published ranges by scope, what moves the price, and the running costs retailers forget.",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-to-get-cited-by-chatgpt",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T14:13:00+00:00",
     section: "AI Development",
     tags: ["how to get cited by chatgpt"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-search.jpg"],
+    images: ["https://images.pexels.com/photos/6248957/pexels-photo-6248957.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How to Get Cited by ChatGPT: A Practical Guide for Businesses",
     description:
       "Learn how to get cited by ChatGPT with reachable pages, answer-first content, consistent entities, third-party mentions and honest measurement. No guarantees, just a practical 90-day plan.",

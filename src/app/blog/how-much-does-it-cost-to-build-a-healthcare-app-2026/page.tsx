@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-healthcare-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/healthcare.jpg"],
+    images: ["https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T10:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a healthcare app", "healthcare app development cost 2026", "telehealth app development cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/healthcare.jpg"],
+    images: ["https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Healthcare App in 2026?",
     description:
       "How much does it cost to build a healthcare app in 2026? Published ranges by scope, the compliance costs, and how to launch safely.",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-telehealth-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/healthcare.jpg"],
+    images: ["https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-21T10:47:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build a telehealth app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/healthcare.jpg"],
+    images: ["https://images.pexels.com/photos/8376176/pexels-photo-8376176.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Telehealth App in 2026?",
     description:
       "How much does it cost to build a telehealth app in 2026, with honest ranges for a first version, EHR integration, HIPAA work and running costs.",

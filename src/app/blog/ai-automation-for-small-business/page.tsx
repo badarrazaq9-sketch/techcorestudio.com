@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-automation-for-small-business",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "AI Development",
     tags: ["AI automation for small business", "small business AI automation", "business process automation"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Automation for Small Business: What to Automate First in 2026",
     description:
       "AI automation for small business: the five jobs to automate first, what it really costs, and what to leave to humans, with a 30-day plan to start.",

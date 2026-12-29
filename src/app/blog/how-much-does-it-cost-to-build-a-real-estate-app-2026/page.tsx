@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-real-estate-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/real-estate.jpg"],
+    images: ["https://images.pexels.com/photos/8470805/pexels-photo-8470805.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T13:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a real estate app", "real estate app development cost 2026", "cost to build a real estate app"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/real-estate.jpg"],
+    images: ["https://images.pexels.com/photos/8470805/pexels-photo-8470805.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Real Estate App in 2026?",
     description:
       "How much does it cost to build a real estate app in 2026? Published ranges by scope, why MLS data moves the price, and the running costs to budget.",

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-agent-development-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-16T05:47:00+00:00",
     section: "AI Development",
     tags: ["ai agent development cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Agent Development Cost in 2026: Build and Running Costs",
     description:
       "What does an AI agent really cost to build and run in 2026? Compare published ranges, running costs, cost drivers and how to start with one workflow.",

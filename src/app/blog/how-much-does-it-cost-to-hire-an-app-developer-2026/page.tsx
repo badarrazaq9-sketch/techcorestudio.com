@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-hire-an-app-developer-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/cost.jpg"],
+    images: ["https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to hire an app developer", "app developer rates 2026", "hire app developer cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/cost.jpg"],
+    images: ["https://images.pexels.com/photos/5942583/pexels-photo-5942583.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Hire an App Developer in 2026?",
     description:
       "How much does it cost to hire an app developer in 2026? Developer rates by region and seniority, freelancer vs agency vs in-house, and what an MVP really costs.",

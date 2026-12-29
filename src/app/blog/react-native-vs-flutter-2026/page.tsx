@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/react-native-vs-flutter-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "App Development",
     tags: ["React Native vs Flutter 2026", "React Native vs Flutter", "cross platform app development 2026"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "React Native vs Flutter in 2026: Which Should You Choose for Your App?",
     description:
       "React Native vs Flutter in 2026: how the two frameworks compare on performance, hiring, cost and UI, and which one fits your team, budget and app.",

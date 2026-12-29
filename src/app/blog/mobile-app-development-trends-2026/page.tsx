@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/mobile-app-development-trends-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-08T12:00:00+00:00",
     section: "App Development",
     tags: ["mobile app development trends 2026", "AI app development", "on-device AI"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Mobile App Development Trends 2026: What to Build",
     description:
       "Mobile app development trends 2026: on-device AI, AI-assisted engineering, cross-platform by default and privacy by design, with what to build now and what to skip.",

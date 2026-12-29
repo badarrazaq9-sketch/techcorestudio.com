@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/dune-part-three-lessons-for-app-development",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-14T13:00:00+00:00",
     section: "App Development",
     tags: ["dune part three", "app development lessons", "building an app that lasts"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mvp.jpg"],
+    images: ["https://images.pexels.com/photos/6592357/pexels-photo-6592357.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Dune: Part Three: What It Teaches About Building Apps That Last",
     description:
       "Dune: Part Three opens on 18 December 2026. What its long-game approach teaches founders about app development, patience, scope and sequels done properly.",

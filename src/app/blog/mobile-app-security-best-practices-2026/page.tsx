@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/mobile-app-security-best-practices-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/security.jpg"],
+    images: ["https://images.pexels.com/photos/41507244/pexels-photo-41507244.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["mobile app security best practices", "mobile app security 2026", "app security checklist"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/security.jpg"],
+    images: ["https://images.pexels.com/photos/41507244/pexels-photo-41507244.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Mobile App Security Best Practices for 2026: A Plain-English Guide",
     description:
       "Mobile app security best practices for 2026 in plain English: what to ask your developers, where apps usually fail, and how to protect user data.",

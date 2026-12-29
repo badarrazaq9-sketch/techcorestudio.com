@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/app-developers-uk",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-07T12:00:00+00:00",
     section: "App Development",
     tags: ["app developers UK", "mobile app development", "app development company"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "App Developers UK: How to Choose the Right Team for Your Mobile App",
     description:
       "A practical vetting guide for founders: what to check in a UK app team, what an app should cost, how long it takes, and the red flags that mean walk away.",

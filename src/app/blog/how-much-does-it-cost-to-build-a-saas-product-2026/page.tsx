@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-saas-product-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/saas.jpg"],
+    images: ["https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-17T09:06:00+00:00",
     section: "AI Development",
     tags: ["how much does it cost to build a saas product"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/saas.jpg"],
+    images: ["https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a SaaS Product in 2026?",
     description:
       "How much does it cost to build a SaaS product in 2026? Honest MVP ranges, what drives the price, running costs, and how to scope a first version that sells.",

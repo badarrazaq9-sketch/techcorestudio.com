@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/app-development-trends-2027",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T15:00:00+00:00",
     section: "App Development",
     tags: ["app development trends 2027", "mobile app development trends 2027", "app trends 2027"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/mobile-app.jpg"],
+    images: ["https://images.pexels.com/photos/33607948/pexels-photo-33607948.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "App Development Trends 2027: What to Build, What to Skip",
     description:
       "App development trends 2027 explained for founders: on-device AI, AI assistants, adaptive layouts, passkeys, store deadlines and what to skip.",

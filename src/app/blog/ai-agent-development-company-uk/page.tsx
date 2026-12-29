@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-agent-development-company-uk",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T10:47:00+00:00",
     section: "AI Development",
     tags: ["ai agent development company uk"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/ai-agent.jpg"],
+    images: ["https://images.pexels.com/photos/8294551/pexels-photo-8294551.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Agent Development Company UK: Costs, Timelines and How to Choose in 2027",
     description:
       "Choosing an AI agent development company in the UK? See 2027 market cost ranges, timelines, GBP and VAT checks, UK GDPR questions and a practical buyer checklist.",

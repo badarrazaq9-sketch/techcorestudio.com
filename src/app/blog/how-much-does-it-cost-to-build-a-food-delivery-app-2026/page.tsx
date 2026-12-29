@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-it-cost-to-build-a-food-delivery-app-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/food-delivery.jpg"],
+    images: ["https://images.pexels.com/photos/4391641/pexels-photo-4391641.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-11T12:00:00+00:00",
     section: "App Development",
     tags: ["how much does it cost to build a food delivery app", "food delivery app development cost 2026", "food delivery app cost"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/food-delivery.jpg"],
+    images: ["https://images.pexels.com/photos/4391641/pexels-photo-4391641.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does It Cost to Build a Food Delivery App in 2026?",
     description:
       "How much does it cost to build a food delivery app in 2026? Real published ranges by app type and scope, what drives the price, and the running costs most quotes leave out.",

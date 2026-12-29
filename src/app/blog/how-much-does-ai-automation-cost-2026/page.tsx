@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/how-much-does-ai-automation-cost-2026",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-15T20:00:00+00:00",
     section: "AI Automation",
     tags: ["how much does ai automation cost"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "How Much Does AI Automation Cost in 2026? A Realistic Small Business Guide",
     description:
       "Wondering how much does AI automation cost for a small business? See 2026 price ranges for build, platforms and running costs, and how to start small.",

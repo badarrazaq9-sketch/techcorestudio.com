@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/custom-saas-development",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/saas.jpg"],
+    images: ["https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-07T12:00:00+00:00",
     section: "SaaS Development",
     tags: ["custom SaaS development", "SaaS development company", "MVP development"],
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/saas.jpg"],
+    images: ["https://images.pexels.com/photos/7947999/pexels-photo-7947999.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "Custom SaaS Development Cost Timeline and How to Choose a Partner",
     description:
       "What a custom SaaS product really costs, how long it takes, and how to choose a development partner who will still be there after launch.",

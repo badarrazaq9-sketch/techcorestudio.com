@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-workflow-automation-for-small-business",
     siteName: "TechCore Studio",
     type: "article",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-26T10:47:00+00:00",
     section: "AI Development",
     tags: ["ai workflow automation for small business"],
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/blog-images/automation.jpg"],
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Workflow Automation for Small Business: 7 Jobs to Automate First in 2027",
     description:
       "AI workflow automation for small business, without the hype: seven jobs to automate first in 2027, published cost benchmarks, ROI maths and human-approval guardrails.",
