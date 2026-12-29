@@ -1,11 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AnimatedBackground from "@/components/background/AnimatedBackground";
-import Navbar from "@/components/layout/Navbar";
-import Footer from "@/components/layout/Footer";
 import ContactSection from "@/components/sections/ContactSection";
-import RelatedLinks from "@/components/sections/RelatedLinks";
-import { BLOG_RELATED_LINKS } from "@/lib/internal-links";
+import { BlogArticleTop, BlogArticleEnd } from "@/components/blog/BlogArticle";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -27,6 +23,7 @@ export const metadata: Metadata = {
     url: "https://techcorestudio.com/blog/ai-automation-for-small-business",
     siteName: "TechCore Studio",
     type: "article",
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     publishedTime: "2026-12-10T12:00:00+00:00",
     section: "AI Development",
     tags: ["AI automation for small business", "small business AI automation", "business process automation"],
@@ -34,6 +31,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    images: ["https://images.pexels.com/photos/8204355/pexels-photo-8204355.jpeg?auto=compress&cs=tinysrgb&w=1600"],
     title: "AI Automation for Small Business: What to Automate First in 2026",
     description:
       "AI automation for small business: the five jobs to automate first, what it really costs, and what to leave to humans, with a 30-day plan to start.",
@@ -107,11 +105,9 @@ export default function AiAutomationForSmallBusinessPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <AnimatedBackground />
-      <Navbar />
-      <section className="relative pt-40 pb-28 px-6">
+      <section className="relative pt-40 pb-16 px-6">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-12">
+          <div className="text-center mb-10">
             <span className="text-[#7b85ff] font-semibold uppercase tracking-[0.2em] text-xs mb-4 block">
               AI Development · USA
             </span>
@@ -124,12 +120,14 @@ export default function AiAutomationForSmallBusinessPage() {
             <p className="text-gray-500 text-sm mt-6">10 December 2026 · 6 min read</p>
           </div>
 
+          <BlogArticleTop slug="ai-automation-for-small-business" />
+
           <div
-            className="blog-article [&>h2]:text-3xl [&>h2]:font-bold [&>h2]:text-white [&>h2]:mt-12 [&>h2]:mb-4 [&>h3]:text-xl [&>h3]:font-bold [&>h3]:text-white [&>h3]:mt-8 [&>h3]:mb-3 [&>p]:text-gray-400 [&>p]:leading-relaxed [&>p]:mb-6 [&_a]:text-[#7b85ff] [&_a]:font-semibold [&_a]:hover:underline [&_strong]:text-white [&>ul]:list-disc [&>ul]:pl-6 [&>ul]:mb-6 [&>ul]:space-y-2 [&>ol]:list-decimal [&>ol]:pl-6 [&>ol]:mb-6 [&>ol]:space-y-2 [&_li]:text-gray-400 [&_li]:leading-relaxed [&>hr]:my-8 [&>hr]:border-white/10"
+            className="blog-article"
             dangerouslySetInnerHTML={{ __html: bodyHtml }}
           />
 
-          <div className="relative bg-white/[0.03] p-6 rounded-2xl border border-white/10 mt-12">
+          <div className="relative mt-14 overflow-hidden rounded-3xl border border-[#5d67f2]/40 bg-gradient-to-br from-[#5d67f2]/20 via-white/[0.03] to-[#06b6d4]/10 p-8 shadow-[0_20px_60px_rgba(93,103,242,0.25)]">
             <div className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1">
               Free Consultation
             </div>
@@ -156,21 +154,10 @@ export default function AiAutomationForSmallBusinessPage() {
               </a>
             </p>
           </div>
-
-          <div className="text-center mt-12">
-            <Link href="/blog" className="text-[#7b85ff] font-semibold hover:underline">
-              Back to all guides
-            </Link>
-            <span className="text-gray-600 mx-3">·</span>
-            <Link href="/blog/ai-agent-development" className="text-[#7b85ff] font-semibold hover:underline">
-              AI Agent Development
-            </Link>
-          </div>
         </div>
       </section>
-      <RelatedLinks title="Related Service and Guides" links={BLOG_RELATED_LINKS["ai-automation-for-small-business"]} />
+      <BlogArticleEnd slug="ai-automation-for-small-business" />
       <ContactSection />
-      <Footer />
     </div>
   );
 }

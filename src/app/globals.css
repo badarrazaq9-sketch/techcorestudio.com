@@ -93,3 +93,108 @@
     animation-delay: 300ms;
   }
 }
+/* ── Blog article typography ─────────────────────────────────────────────
+   One readable measure for every guide: generous line-height, clear
+   heading rhythm, styled lists/tables/quotes. Presentation only — the
+   article text, claims and prices are untouched. */
+.blog-article {
+  font-size: 1.075rem;
+  line-height: 1.85;
+  color: #c9cbd6;
+}
+.blog-article > p {
+  margin-bottom: 1.6rem;
+}
+.blog-article > h2 {
+  font-size: clamp(1.55rem, 3.5vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #ffffff;
+  margin: 3rem 0 1.1rem;
+  letter-spacing: -0.01em;
+}
+.blog-article > h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #ffffff;
+  margin: 2.2rem 0 0.8rem;
+}
+.blog-article > h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 1.8rem 0 0.6rem;
+}
+.blog-article a {
+  color: #7b85ff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(123, 133, 255, 0.4);
+}
+.blog-article a:hover {
+  text-decoration-color: #7b85ff;
+}
+.blog-article strong {
+  color: #ffffff;
+}
+.blog-article > ul,
+.blog-article > ol {
+  margin: 0 0 1.6rem;
+  padding-left: 1.5rem;
+}
+.blog-article > ul {
+  list-style: disc;
+}
+.blog-article > ol {
+  list-style: decimal;
+}
+.blog-article li {
+  margin-bottom: 0.65rem;
+  line-height: 1.75;
+}
+.blog-article li::marker {
+  color: #5d67f2;
+}
+.blog-article > blockquote {
+  border-left: 3px solid #5d67f2;
+  background: rgba(93, 103, 242, 0.08);
+  border-radius: 0 1rem 1rem 0;
+  padding: 1.1rem 1.4rem;
+  margin: 0 0 1.6rem;
+  color: #e3e4ee;
+}
+.blog-article > table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.8rem;
+  font-size: 0.95rem;
+  display: block;
+  overflow-x: auto;
+}
+.blog-article th,
+.blog-article td {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 0.7rem 0.9rem;
+  text-align: left;
+  line-height: 1.55;
+}
+.blog-article th {
+  background: rgba(93, 103, 242, 0.14);
+  color: #ffffff;
+  font-weight: 700;
+}
+.blog-article tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.025);
+}
+.blog-article > hr {
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin: 2.4rem 0;
+}
+.blog-article img {
+  border-radius: 1rem;
+  max-width: 100%;
+  height: auto;
+}
