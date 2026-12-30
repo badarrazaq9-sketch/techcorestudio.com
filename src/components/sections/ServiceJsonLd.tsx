@@ -36,6 +36,7 @@ export default function ServiceJsonLd({ slug, metaTitle, metaDescription, servic
         areaServed: [
           { "@type": "Country", name: "United Kingdom" },
           { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Canada" },
         ],
         description: metaDescription,
       },

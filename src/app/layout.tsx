@@ -18,7 +18,7 @@ const schemas = [
     url: "https://techcorestudio.com",
     logo: "https://techcorestudio.com/techcore-studio-logo.png",
     description:
-      "Premium UK & USA-based software house delivering enterprise-grade digital solutions.",
+      "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions.",
     foundingDate: "2014",
     address: {
       "@type": "PostalAddress",
@@ -33,7 +33,7 @@ const schemas = [
         "@type": "ContactPoint",
         telephone: "+44-7828-704078",
         contactType: "sales",
-        areaServed: "GB",
+        areaServed: ["US", "GB", "CA"],
         availableLanguage: ["English"],
       },
     ],
@@ -55,7 +55,7 @@ const schemas = [
 export const metadata: Metadata = {
   metadataBase: new URL("https://techcorestudio.com"),
   title: {
-    default: "TechCore Studio | UK & USA Software House | Enterprise Development",
+    default: "TechCore Studio | Software House for USA, UK and Canada | Enterprise Development",
     template: "%s | TechCore Studio",
   },
   description:
@@ -74,6 +74,11 @@ export const metadata: Metadata = {
     "software company South Carolina",
     "digital agency USA",
     "enterprise software USA",
+    "software house Canada",
+    "web development Canada",
+    "app development Canada",
+    "enterprise software Canada",
+    "custom CRM development",
     "Next.js development",
     "React development",
     "AI integration",
@@ -91,10 +96,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_GB",
-    alternateLocale: ["en_US"],
+    alternateLocale: ["en_US", "en_CA"],
     url: "https://techcorestudio.com",
     siteName: "TechCore Studio",
-    title: "TechCore Studio | UK & USA Software House",
+    title: "TechCore Studio | Software House for USA, UK and Canada",
     description:
       "Premium software house delivering enterprise-grade digital solutions from London and South Carolina.",
     images: [
@@ -102,7 +107,7 @@ export const metadata: Metadata = {
         url: "/techcore-studio-logo.png",
         width: 5000,
         height: 3334,
-        alt: "TechCore Studio - UK & USA Software House",
+        alt: "TechCore Studio - Software House for USA, UK and Canada",
         type: "image/png",
       },
     ],
@@ -112,7 +117,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     site: "@techcorestudio",
     creator: "@techcorestudio",
-    title: "TechCore Studio | UK & USA Software House",
+    title: "TechCore Studio | Software House for USA, UK and Canada",
     description:
       "Premium software house delivering enterprise-grade digital solutions.",
     images: ["/techcore-studio-logo.png"],

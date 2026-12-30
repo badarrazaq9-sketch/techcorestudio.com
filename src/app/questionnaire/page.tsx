@@ -164,6 +164,28 @@ export const SERVICES: Service[] = [
     ],
   },
   {
+    slug: 'enterprise-software-development',
+    label: 'Enterprise Software Development',
+    questions: [
+      q('demands', 'What system do you need, and what problem should it solve?', 'The process, users and outcome you need'),
+      q('users', 'Who will use it, and how many users roughly?', 'Roles (admin, staff, clients, partners) and approximate numbers'),
+      q('current', 'What do you use today, and what is not working?', 'Current tools, spreadsheets or legacy system'),
+      q('integrations', 'Which existing tools must it integrate with?', 'e.g. CRM, accounting, email, payments, internal APIs...'),
+      q('security', 'Any security, access-control or compliance requirements?', 'Roles, approvals, audit needs, data sensitivity...'),
+    ],
+  },
+  {
+    slug: 'custom-crm-development',
+    label: 'Custom CRM Development',
+    questions: [
+      q('demands', 'What should the CRM manage for your team?', 'Sales pipeline, service process, bookings, follow-up...'),
+      q('users', 'Who will use it, and how many users roughly?', 'Roles (admin, sales, support) and approximate numbers'),
+      q('current', 'What do you use today, and where does it not fit?', 'Current CRM/spreadsheets and the gaps'),
+      q('pipeline', 'What are your pipeline stages and key fields?', 'Stages, custom fields, reports you need...'),
+      q('integrations', 'Which tools must it integrate with? Any data to migrate?', 'e.g. email, calendar, payments, website forms... Data source and volume'),
+    ],
+  },
+  {
     slug: 'something-else',
     label: 'Something Else',
     questions: [
@@ -208,6 +230,8 @@ const SERVICE_ALIASES: Record<string, string> = {
   'lead-generation': 'something-else',
   'social-media-marketing': 'something-else',
   'video-editing': 'something-else',
+  enterprise: 'enterprise-software-development',
+  crm: 'custom-crm-development',
   other: 'something-else',
 };
 

@@ -9,6 +9,7 @@ import HeroSection from "@/components/sections/HeroSection";
 import ProcessSection from "@/components/sections/ProcessSection";
 import ServicesSection from "@/components/sections/ServicesSection";
 import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import TwoLaneSection from "@/components/sections/TwoLaneSection";
 import WhyDifferentSection from "@/components/sections/WhyDifferentSection";
 
 
@@ -21,7 +22,7 @@ const homeSchema = {
       url: "https://techcorestudio.com",
       logo: "https://techcorestudio.com/techcore-studio-logo.png",
       description:
-        "Premium UK & USA-based software house delivering enterprise-grade digital solutions.",
+        "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions.",
       foundingDate: "2014",
       address: {
         "@type": "PostalAddress",
@@ -36,7 +37,7 @@ const homeSchema = {
           "@type": "ContactPoint",
           telephone: "+44-7828-704078",
           contactType: "sales",
-          areaServed: "GB",
+          areaServed: ["US", "GB", "CA"],
           availableLanguage: ["English"],
         },
       ],
@@ -54,7 +55,7 @@ const homeSchema = {
       "@type": "WebPage",
       "@id": "https://techcorestudio.com",
       url: "https://techcorestudio.com",
-      name: "TechCore Studio | Premium Software House UK & USA",
+      name: "TechCore Studio | Premium Software House for USA, UK and Canada",
       description:
         "Premium software house with offices in London, UK and South Carolina, USA. Crafting digital excellence through innovative design and cutting-edge technology.",
       isPartOf: {
@@ -82,6 +83,7 @@ export default function HomePage() {
       <main>
         {/* 1. HOOK: Immediate value proposition */}
         <HeroSection />
+        <TwoLaneSection />
         
         {/* 2. SOLUTION: What you offer */}
         <ServicesSection />

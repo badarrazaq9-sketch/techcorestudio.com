@@ -1,10 +1,12 @@
 # TechCore Studio
 
-> TechCore Studio provides software and technology services, including AI agent and chatbot development, AI workflow automation, answer engine optimization and generative engine optimization.
+> TechCore Studio provides software and technology services for small businesses, growing companies and enterprise teams, serving clients in the USA, UK and Canada. Services include websites, apps, enterprise software development, custom CRM development, AI agent and chatbot development, AI workflow automation, answer engine optimization and generative engine optimization.
 
 ## Key pages
 - [Home](https://techcorestudio.com/)
 - [About](https://techcorestudio.com/about)
 - [Services](https://techcorestudio.com/services)
+- [Enterprise Software Development](https://techcorestudio.com/services/enterprise-software-development)
+- [Custom CRM Development](https://techcorestudio.com/services/custom-crm-development)
 - [Blog](https://techcorestudio.com/blog)
 - [Sitemap](https://techcorestudio.com/sitemap.xml)

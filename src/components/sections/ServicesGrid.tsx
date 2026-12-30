@@ -49,7 +49,7 @@ const services = [
     title: "Digital Strategy",
     subtitle: "Growth & SEO",
     description:
-      "Data-driven strategies for UK & USA markets. SEO architecture, content strategy, and conversion rate optimization.",
+      "Data-driven strategies for USA, UK and Canada markets. SEO architecture, content strategy, and conversion rate optimization.",
     features: ["Technical SEO", "Content Architecture", "CRO", "Analytics", "A/B Testing"],
     color: "emerald",
     price: "From $6k",

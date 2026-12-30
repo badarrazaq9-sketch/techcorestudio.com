@@ -26,14 +26,14 @@ export default function AboutPage() {
       "@type": "AboutPage",
       "@id": "https://techcorestudio.com/about#webpage",
       "url": "https://techcorestudio.com/about",
-      "name": "About Us | TechCore Studio - UK & USA Software House",
+      "name": "About Us | TechCore Studio - Software House for USA, UK and Canada",
       "isPartOf": {
         "@id": "https://techcorestudio.com#website"
       },
       "about": {
         "@id": "https://techcorestudio.com#organization"
       },
-      "description": "Learn about TechCore Studio - Premium UK & USA-based software house with 12+ years of experience.",
+      "description": "Learn about TechCore Studio - Premium software house serving clients in the USA, UK and Canada with 12+ years of experience.",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://techcorestudio.com/og-about.jpg"
@@ -60,7 +60,7 @@ export default function AboutPage() {
       "@type": "Organization",
       "@id": "https://techcorestudio.com#organization",
       "name": "TechCore Studio",
-      "alternateName": "TechCore Studio - UK & USA Software House",
+      "alternateName": "TechCore Studio - Software House for USA, UK and Canada",
       "url": "https://techcorestudio.com",
       "logo": {
         "@type": "ImageObject",
@@ -68,7 +68,7 @@ export default function AboutPage() {
         "width": 512,
         "height": 512
       },
-      "description": "Premium UK & USA-based software house with 12+ years of experience delivering web development, UI/UX design, AI integration, and cybersecurity solutions.",
+      "description": "Premium software house serving clients in the USA, UK and Canada with 12+ years of experience delivering web development, UI/UX design, AI integration, and cybersecurity solutions.",
       "foundingDate": "2013",
       "numberOfEmployees": {
         "@type": "QuantitativeValue",
@@ -88,7 +88,7 @@ export default function AboutPage() {
           "telephone": "+44-7828-704078",
           "contactType": "customer service",
           "availableLanguage": ["English"],
-          "areaServed": ["GB", "US"]
+          "areaServed": ["US", "GB", "CA"]
         }
       ],
       "sameAs": [
@@ -104,6 +104,10 @@ export default function AboutPage() {
         {
           "@type": "Country",
           "name": "United States"
+        },
+        {
+          "@type": "Country",
+          "name": "Canada"
         }
       ],
       "knowsAbout": [
@@ -130,8 +134,8 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-[#08080e]">
       <Head>
-        <title>About Us | TechCore Studio - UK & USA Software House</title>
-        <meta name="description" content="Learn about TechCore Studio - Premium UK & USA-based software house with 12+ years of experience." />
+        <title>About Us | TechCore Studio - Software House for USA, UK and Canada</title>
+        <meta name="description" content="Learn about TechCore Studio - Premium software house serving clients in the USA, UK and Canada with 12+ years of experience." />
         {/* JSON-LD Structured Data */}
         <script
           type="application/ld+json"

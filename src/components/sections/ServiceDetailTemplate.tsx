@@ -29,6 +29,8 @@ const RELATED: Record<string, { slug: string; label: string }[]> = {
   "ai-automation": [{ slug: "ai-agent-development", label: "AI Agent Development" }, { slug: "ai-chatbot-development", label: "AI Chatbot Development" }, { slug: "custom-development", label: "Custom Development" }],
   "mvp-development": [{ slug: "saas-development", label: "SaaS Development" }, { slug: "mobile-app-development", label: "Mobile App Development" }, { slug: "custom-development", label: "Custom Development" }],
   "saas-development": [{ slug: "mvp-development", label: "MVP Development" }, { slug: "custom-development", label: "Custom Development" }, { slug: "ai-automation", label: "AI Automation Services" }],
+  "enterprise-software-development": [{ slug: "custom-crm-development", label: "Custom CRM Development" }, { slug: "saas-development", label: "SaaS Development" }, { slug: "ai-agent-development", label: "AI Agent Development" }],
+  "custom-crm-development": [{ slug: "enterprise-software-development", label: "Enterprise Software Development" }, { slug: "ai-automation", label: "AI Automation Services" }, { slug: "custom-development", label: "Custom Development" }],
   "video-editing": [{ slug: "social-media-marketing", label: "Social Media Marketing" }, { slug: "branding", label: "Branding" }, { slug: "3d-logo-design", label: "3D Logo Design" }],
 };
 

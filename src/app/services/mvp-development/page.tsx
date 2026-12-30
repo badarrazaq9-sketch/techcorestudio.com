@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "MVP Development Company UK | Build Your First Product Version",
-  description: "MVP development for UK and USA founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
+  description: "MVP development for USA, UK and Canada founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
   alternates: { canonical: "https://techcorestudio.com/services/mvp-development" },
   openGraph: {
     title: "MVP Development Company UK | Build Your First Product Version",
-    description: "MVP development for UK and USA founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
+    description: "MVP development for USA, UK and Canada founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
     url: "https://techcorestudio.com/services/mvp-development",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "MVP Development Company UK | Build Your First Product Version",
-    description: "MVP development for UK and USA founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
+    description: "MVP development for USA, UK and Canada founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
   },
 };
 
@@ -27,10 +27,10 @@ const data: ServiceDetailData = {
   heroTitle: "Launch The Smallest Version",
   heroHighlight: "Users Will Pay For",
   heroSub:
-    "You do not need every feature on day one. You need the core job done well, in front of real users, so you learn what they actually want before spending on the rest. We help UK and USA founders scope, design and build that first version, then grow it from real feedback.",
+    "You do not need every feature on day one. You need the core job done well, in front of real users, so you learn what they actually want before spending on the rest. We help USA, UK and Canada founders scope, design and build that first version, then grow it from real feedback.",
   metaTitle: "MVP Development Company UK | Build Your First Product Version",
   metaDescription:
-    "MVP development for UK and USA founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
+    "MVP development for USA, UK and Canada founders. We scope, design and build the smallest useful version of your app or platform so real users can test it before you invest further.",
   serviceType: "MVP Development",
   deliverablesTitle: "What Your MVP Includes",
   packages: [

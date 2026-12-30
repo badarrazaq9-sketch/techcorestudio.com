@@ -16,6 +16,8 @@ const footerLinks = {
   Services: [
     { name: "Mobile App Development", href: "/services/mobile-app-development" },
     { name: "Custom Development", href: "/services/custom-development" },
+    { name: "Enterprise Software Development", href: "/services/enterprise-software-development" },
+    { name: "Custom CRM Development", href: "/services/custom-crm-development" },
     { name: "AI Chatbot Development", href: "/services/ai-chatbot-development" },
     { name: "AI Agent Development", href: "/services/ai-agent-development" },
     { name: "AI Automation Services", href: "/services/ai-automation" },
@@ -112,6 +114,10 @@ export default function Footer() {
             <p className="text-gray-400 mb-1 leading-relaxed text-sm">
               Premium software house with offices in London, UK and South Carolina,
               USA.
+            </p>
+            <p className="text-gray-400 mb-1 leading-relaxed text-sm">
+              Serving clients in the USA, UK and Canada — small businesses,
+              growing companies and enterprise teams.
             </p>
             <p className="text-gray-500 mb-3 leading-relaxed text-sm">
               Crafting digital excellence through innovative design and

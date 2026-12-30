@@ -25,7 +25,7 @@ export default function CTASection() {
             </span>
           </h2>
           <p className="text-gray-400 text-lg mb-10 max-w-xl mx-auto">
-            Let&apos;s discuss your project. Free consultation with our UK & USA team.
+            Let&apos;s discuss your project. Free consultation with our team serving clients in the USA, UK and Canada.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <GradientButton icon>Book Free Consultation</GradientButton>

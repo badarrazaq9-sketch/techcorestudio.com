@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "AI Chatbot Development UK | Chatbots That Capture Leads",
-  description: "AI chatbot development for UK and USA businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
+  description: "AI chatbot development for USA, UK and Canada businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
   alternates: { canonical: "https://techcorestudio.com/services/ai-chatbot-development" },
   openGraph: {
     title: "AI Chatbot Development UK | Chatbots That Capture Leads",
-    description: "AI chatbot development for UK and USA businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
+    description: "AI chatbot development for USA, UK and Canada businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
     url: "https://techcorestudio.com/services/ai-chatbot-development",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Chatbot Development UK | Chatbots That Capture Leads",
-    description: "AI chatbot development for UK and USA businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
+    description: "AI chatbot development for USA, UK and Canada businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
   },
 };
 
@@ -30,7 +30,7 @@ const data: ServiceDetailData = {
     "Visitors ask questions at all hours, and the first business to answer usually wins the job. We build an AI chatbot for your website that knows your services, answers in your tone, captures contact details and hands serious enquiries to your team.",
   metaTitle: "AI Chatbot Development UK | Chatbots That Capture Leads",
   metaDescription:
-    "AI chatbot development for UK and USA businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
+    "AI chatbot development for USA, UK and Canada businesses. A website chatbot trained on your services that answers questions, captures leads and books calls day and night.",
   serviceType: "AI Chatbot Development",
   deliverablesTitle: "What Your AI Chatbot Includes",
   packages: [

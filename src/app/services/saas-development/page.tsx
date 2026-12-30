@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "SaaS Development Company UK | Subscription Software Built For You",
-  description: "SaaS development for UK and USA businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
+  description: "SaaS development for USA, UK and Canada businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
   alternates: { canonical: "https://techcorestudio.com/services/saas-development" },
   openGraph: {
     title: "SaaS Development Company UK | Subscription Software Built For You",
-    description: "SaaS development for UK and USA businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
+    description: "SaaS development for USA, UK and Canada businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
     url: "https://techcorestudio.com/services/saas-development",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "SaaS Development Company UK | Subscription Software Built For You",
-    description: "SaaS development for UK and USA businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
+    description: "SaaS development for USA, UK and Canada businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
   },
 };
 
@@ -27,10 +27,10 @@ const data: ServiceDetailData = {
   heroTitle: "Subscription Software",
   heroHighlight: "Ready To Sell",
   heroSub:
-    "A SaaS product needs more than screens. It needs accounts, plans, billing, permissions and an admin view you can actually run. We build SaaS platforms for UK and USA businesses, from the first sellable version to the system your growing customer base relies on.",
+    "A SaaS product needs more than screens. It needs accounts, plans, billing, permissions and an admin view you can actually run. We build SaaS platforms for USA, UK and Canada businesses, from the first sellable version to the system your growing customer base relies on.",
   metaTitle: "SaaS Development Company UK | Subscription Software Built For You",
   metaDescription:
-    "SaaS development for UK and USA businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
+    "SaaS development for USA, UK and Canada businesses. We build subscription software with user accounts, billing, dashboards and admin controls, ready for your first paying customers.",
   serviceType: "SaaS Development",
   deliverablesTitle: "What Your SaaS Platform Includes",
   packages: [

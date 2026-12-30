@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "AI Automation Services UK | Workflow Automation for Business",
-  description: "AI automation services for UK and USA businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
+  description: "AI automation services for USA, UK and Canada businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
   alternates: { canonical: "https://techcorestudio.com/services/ai-automation" },
   openGraph: {
     title: "AI Automation Services UK | Workflow Automation for Business",
-    description: "AI automation services for UK and USA businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
+    description: "AI automation services for USA, UK and Canada businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
     url: "https://techcorestudio.com/services/ai-automation",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Automation Services UK | Workflow Automation for Business",
-    description: "AI automation services for UK and USA businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
+    description: "AI automation services for USA, UK and Canada businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
   },
 };
 
@@ -30,7 +30,7 @@ const data: ServiceDetailData = {
     "Your team should not spend the week copying details between your CRM, inbox, invoices and spreadsheets. We build AI and workflow automations that move leads, documents, reminders and reports between the tools you already use, and ask a person only when a real decision is needed.",
   metaTitle: "AI Automation Services UK | Workflow Automation for Business",
   metaDescription:
-    "AI automation services for UK and USA businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
+    "AI automation services for USA, UK and Canada businesses. We connect your CRM, inbox, invoices and spreadsheets so routine work runs itself, with human approval where it matters.",
   serviceType: "AI Automation Services",
   deliverablesTitle: "What We Can Automate For You",
   packages: [

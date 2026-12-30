@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "AI Agent Development Company UK | Automate Business Tasks",
-  description: "AI agent development for UK and USA businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
+  description: "AI agent development for USA, UK and Canada businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
   alternates: { canonical: "https://techcorestudio.com/services/ai-agent-development" },
   openGraph: {
     title: "AI Agent Development Company UK | Automate Business Tasks",
-    description: "AI agent development for UK and USA businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
+    description: "AI agent development for USA, UK and Canada businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
     url: "https://techcorestudio.com/services/ai-agent-development",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "AI Agent Development Company UK | Automate Business Tasks",
-    description: "AI agent development for UK and USA businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
+    description: "AI agent development for USA, UK and Canada businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
   },
 };
 
@@ -30,7 +30,7 @@ const data: ServiceDetailData = {
     "An AI agent is software that completes a task for you, not just answers questions. We build AI agents that follow up new leads, update your CRM, draft emails, prepare reports and keep routine work moving, with your team approving anything important.",
   metaTitle: "AI Agent Development Company UK | Automate Business Tasks",
   metaDescription:
-    "AI agent development for UK and USA businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
+    "AI agent development for USA, UK and Canada businesses. AI agents that follow up leads, update your CRM, draft emails and complete routine tasks with human approval.",
   serviceType: "AI Agent Development",
   deliverablesTitle: "What Your AI Agent Can Do",
   packages: [
