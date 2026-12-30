@@ -69,12 +69,12 @@ export const BLOG_RELATED_LINKS: Record<string, InternalLink[]> = {
     { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
   ],
   "custom-crm-development-cost-2026": [
-    { href: "/services/custom-development", label: "Custom Development" },
+    { href: "/services/custom-crm-development", label: "Custom CRM Development" },
     { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
     { href: "/blog/custom-saas-development", label: "Custom SaaS Development Guide" },
     { href: "/pricing", label: "Pricing" },
     { href: "/contact", label: "Contact Us" },
-    { href: "/questionnaire?service=custom-development", label: "Project Questionnaire" },
+    { href: "/questionnaire?service=custom-crm-development", label: "Project Questionnaire" },
   ],
   "custom-saas-development": [
     { href: "/services/saas-development", label: "SaaS Development" },
@@ -493,6 +493,14 @@ export const SERVICE_GUIDE_LINKS: Record<string, InternalLink[]> = {
     { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
     { href: "/blog/bespoke-software-development-uk", label: "Bespoke Software Development in the UK" },
     { href: "/blog/custom-crm-development-cost-2026", label: "Custom CRM Development Cost in 2026" },
+  ],
+  "enterprise-software-development": [
+    { href: "/blog/bespoke-software-development-uk", label: "Bespoke Software Development in the UK" },
+    { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
+  ],
+  "custom-crm-development": [
+    { href: "/blog/custom-crm-development-cost-2026", label: "Custom CRM Development Cost in 2026" },
+    { href: "/blog/custom-software-development-cost-2026", label: "Custom Software Development Cost in 2026" },
   ],
   "ecommerce-development": [
     { href: "/blog/how-much-does-it-cost-to-build-an-ecommerce-app-2026", label: "E-commerce App Cost in 2026" },

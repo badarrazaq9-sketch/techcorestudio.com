@@ -1,5 +1,5 @@
 // src/lib/schema.ts
-// Centralized schema generation for UK & USA targeting
+// Centralized schema generation for USA, UK and Canada targeting
 
 import { Metadata } from "next";
 
@@ -24,7 +24,7 @@ export function getOrganizationSchema() {
       height: 630,
     },
     description:
-      "Premium UK & USA-based software house delivering enterprise-grade digital solutions, web development, and AI integration.",
+      "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions, web development, and AI integration.",
     foundingDate: "2014",
     founders: [
       {
@@ -76,7 +76,7 @@ export function getOrganizationSchema() {
         "@type": "ContactPoint",
         telephone: "+44-7828-704078",
         contactType: "sales",
-        areaServed: "GB",
+        areaServed: ["US", "GB", "CA"],
         availableLanguage: ["English"],
       },
       {
@@ -113,7 +113,7 @@ export function getOrganizationSchema() {
   };
 }
 
-// ─── LocalBusiness Schema (for local SEO in UK & USA) ───
+// ─── LocalBusiness Schema (for local SEO in USA, UK and Canada) ───
 export function getLocalBusinessSchema() {
   return {
     "@context": "https://schema.org",
@@ -154,6 +154,10 @@ export function getLocalBusinessSchema() {
         name: "United States",
       },
       {
+        "@type": "Country",
+        name: "Canada",
+      },
+      {
         "@type": "City",
         name: "London",
       },
@@ -180,7 +184,7 @@ export function getWebsiteSchema() {
     "@type": "WebSite",
     name: "TechCore Studio",
     url: "https://techcorestudio.com",
-    inLanguage: ["en-GB", "en-US"],
+    inLanguage: ["en-GB", "en-US", "en-CA"],
   };
 }
 
@@ -219,6 +223,7 @@ export function getServiceSchema(service: {
     areaServed: [
       { "@type": "Country", name: "United Kingdom" },
       { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Canada" },
     ],
     availableChannel: {
       "@type": "ServiceChannel",
@@ -305,7 +310,7 @@ export function getContactPageSchema() {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     name: "Contact TechCore Studio",
-    description: "Get in touch with our UK & USA software house team",
+    description: "Get in touch with our software house serving clients in the USA, UK and Canada team",
     url: "https://techcorestudio.com/contact",
     mainEntity: {
       "@type": "Organization",

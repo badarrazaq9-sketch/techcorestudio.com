@@ -74,7 +74,7 @@ const servicesSchemaData = [
     "@type": "Service",
     name: "Digital Strategy",
     description:
-      "Data-driven growth strategies for UK & USA markets. SEO, content architecture, and conversion optimization.",
+      "Data-driven growth strategies for USA, UK and Canada markets. SEO, content architecture, and conversion optimization.",
     url: "https://techcorestudio.com/services/seo",
     provider: {
       "@type": "Organization",
@@ -178,7 +178,7 @@ const services = [
     title: "Digital Strategy",
     href: "/services/seo",
     description:
-      "Data-driven growth strategies for UK & USA markets. SEO, content architecture, and conversion optimization.",
+      "Data-driven growth strategies for USA, UK and Canada markets. SEO, content architecture, and conversion optimization.",
     features: ["SEO Strategy", "Content Architecture", "CRO"],
     color: "emerald" as const,
   },
@@ -248,7 +248,7 @@ export default function ServicesSection() {
               </span>
             </>
           }
-          description="End-to-end digital solutions crafted with precision and powered by cutting-edge technology, delivered from our UK & USA offices to clients worldwide."
+          description="End-to-end digital solutions crafted with precision and powered by cutting-edge technology, delivered to clients in the USA, UK and Canada and worldwide."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">

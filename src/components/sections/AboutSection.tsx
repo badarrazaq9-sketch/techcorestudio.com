@@ -38,7 +38,7 @@ const aboutSchema = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   name: "About TechCore Studio",
-  description: "UK & USA software house with 12+ years experience.",
+  description: "software house serving clients in the USA, UK and Canada with 12+ years experience.",
   mainEntity: {
     "@type": "Organization",
     name: "TechCore Studio",
@@ -75,7 +75,7 @@ export default function AboutSection() {
               About Us
             </span>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-6 tracking-tight leading-tight">
-              UK & USA Based{" "}
+              Serving USA, UK and Canada{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#5d67f2] to-[#8b5cf6]">
                 Software House
               </span>

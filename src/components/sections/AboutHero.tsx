@@ -25,7 +25,7 @@ const aboutSchema = {
       name: "TechCore Studio",
       url: "https://techcorestudio.com",
       logo: "https://techcorestudio.com/techcore-studio-logo.png",
-      description: "Premium UK & USA-based software house delivering enterprise-grade digital solutions.",
+      description: "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions.",
       foundingDate: "2014",
       address: [
         {
@@ -44,7 +44,7 @@ const aboutSchema = {
           "@type": "ContactPoint",
           telephone: "+44-7828-704078",
           contactType: "sales",
-          areaServed: "GB",
+          areaServed: ["US", "GB", "CA"],
         },
       ],
       sameAs: [

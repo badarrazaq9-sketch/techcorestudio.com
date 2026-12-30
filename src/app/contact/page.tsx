@@ -19,7 +19,7 @@ const contactSchema = {
       "@type": "ContactPage",
       "@id": "https://techcorestudio.com/contact#webpage",
       url: "https://techcorestudio.com/contact",
-      name: "Contact Us | TechCore Studio - UK & USA Software House",
+      name: "Contact Us | TechCore Studio - Software House for USA, UK and Canada",
       isPartOf: {
         "@id": "https://techcorestudio.com#website"
       },
@@ -53,7 +53,7 @@ const contactSchema = {
       "@type": "Organization",
       "@id": "https://techcorestudio.com#organization",
       name: "TechCore Studio",
-      alternateName: "TechCore Studio - UK & USA Software House",
+      alternateName: "TechCore Studio - Software House for USA, UK and Canada",
       url: "https://techcorestudio.com",
       logo: {
         "@type": "ImageObject",
@@ -61,7 +61,7 @@ const contactSchema = {
         width: 512,
         height: 512
       },
-      description: "Premium UK & USA-based software house delivering enterprise-grade digital solutions.",
+      description: "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions.",
       foundingDate: "2014",
       address: {
         "@type": "PostalAddress",
@@ -102,7 +102,7 @@ export default function ContactPage() {
   return (
     <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-[#08080e]">
       <Head>
-        <title>Contact Us | TechCore Studio - UK & USA Software House</title>
+        <title>Contact Us | TechCore Studio - Software House for USA, UK and Canada</title>
         <meta name="description" content="Get in touch with TechCore Studio. Offices in London and South Carolina. Let's discuss your next project." />
         <script
           type="application/ld+json"

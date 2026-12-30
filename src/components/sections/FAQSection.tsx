@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: "What makes TechCore different from other agencies?",
-    answer: "Three things: (1) Senior-only teams — every engineer has 8+ years experience, no juniors or outsourcing. (2) UK & USA offices — timezone-friendly collaboration with local market expertise. (3) Security-first — SOC 2 compliance built-in from day one, not bolted on later. We're partners, not vendors.",
+    answer: "Three things: (1) Senior-only teams — every engineer has 8+ years experience, no juniors or outsourcing. (2) UK & USA offices, serving clients in the USA, UK and Canada — timezone-friendly collaboration with local market expertise. (3) Security-first — SOC 2 compliance built-in from day one, not bolted on later. We're partners, not vendors.",
     category: "Differentiation",
   },
   {
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     question: "How do you handle communication and updates?",
-    answer: "Daily standups via Slack, weekly video reviews, and a dedicated project dashboard you can access 24/7. Your account strategist is available during UK and USA business hours. We believe in over-communication — you'll never wonder what we're working on.",
+    answer: "Daily standups via Slack, weekly video reviews, and a dedicated project dashboard you can access 24/7. Your account strategist is available during USA, UK and Canada business hours. We believe in over-communication — you'll never wonder what we're working on.",
     category: "Process",
   },
   {

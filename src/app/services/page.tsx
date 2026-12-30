@@ -14,11 +14,11 @@ import FAQSection from "@/components/sections/FAQSection";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. UK and USA based TechCore Studio.",
+  description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. serving clients in the USA, UK and Canada TechCore Studio.",
   alternates: { canonical: "https://techcorestudio.com/services" },
   openGraph: {
-    title: "Services | TechCore Studio - UK & USA Software House",
-    description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. UK and USA based TechCore Studio.",
+    title: "Services | TechCore Studio - Software House for USA, UK and Canada",
+    description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. serving clients in the USA, UK and Canada TechCore Studio.",
     url: "https://techcorestudio.com/services",
     siteName: "TechCore Studio",
     type: "website",
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Services | TechCore Studio - UK & USA Software House",
-    description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. UK and USA based TechCore Studio.",
+    title: "Services | TechCore Studio - Software House for USA, UK and Canada",
+    description: "Logo design, branding, ecommerce, apps, custom software, SEO, lead generation, video editing and ebook services. serving clients in the USA, UK and Canada TechCore Studio.",
   },
 };
 
@@ -40,7 +40,7 @@ const serviceSchema = {
       "@type": "Service",
       "@id": "https://techcorestudio.com/services#service",
       "name": "Software Development & Digital Services",
-      "description": "Premium digital services from TechCore Studio: web development, UI/UX design, performance optimisation, digital strategy, AI and machine learning, cybersecurity, plus logo design, branding, ecommerce, apps, custom software, marketing, lead generation, SEO, video editing and ebook services. UK and USA based software house.",
+      "description": "Premium digital services from TechCore Studio: web development, UI/UX design, performance optimisation, digital strategy, AI and machine learning, cybersecurity, plus logo design, branding, ecommerce, apps, custom software, marketing, lead generation, SEO, video editing and ebook services. serving clients in the USA, UK and Canada software house.",
       "provider": {
         "@type": "Organization",
         "@id": "https://techcorestudio.com#organization",
@@ -134,7 +134,7 @@ const serviceSchema = {
             "itemOffered": {
               "@type": "Service",
               "name": "Digital Strategy",
-              "description": "Data-driven strategies for UK & USA markets. SEO architecture, content strategy, and conversion rate optimization."
+              "description": "Data-driven strategies for USA, UK and Canada markets. SEO architecture, content strategy, and conversion rate optimization."
             }
           },
           {
@@ -256,7 +256,7 @@ const serviceSchema = {
       "@type": "Organization",
       "@id": "https://techcorestudio.com#organization",
       "name": "TechCore Studio",
-      "alternateName": "TechCore Studio - UK & USA Software House",
+      "alternateName": "TechCore Studio - Software House for USA, UK and Canada",
       "url": "https://techcorestudio.com",
       "sameAs": [
         "https://www.linkedin.com/company/techcorestudio/",
@@ -270,14 +270,14 @@ const serviceSchema = {
           "longitude": "0.5089"
         },
         "geoRadius": "10000",
-        "description": "UK and USA"
+        "description": "USA, UK and Canada"
       }
     },
     {
       "@type": "WebPage",
       "@id": "https://techcorestudio.com/services#webpage",
       "url": "https://techcorestudio.com/services",
-      "name": "Services | TechCore Studio - UK & USA Software House",
+      "name": "Services | TechCore Studio - Software House for USA, UK and Canada",
       "isPartOf": {
         "@id": "https://techcorestudio.com#website"
       },

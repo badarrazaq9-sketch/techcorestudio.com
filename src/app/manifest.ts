@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "TechCore Studio",
     short_name: "TechCore",
-    description: "Premium UK & USA-based software house delivering enterprise-grade digital solutions.",
+    description: "Premium software house serving clients in the USA, UK and Canada delivering enterprise-grade digital solutions.",
     start_url: "/",
     display: "standalone",
     background_color: "#08080e",

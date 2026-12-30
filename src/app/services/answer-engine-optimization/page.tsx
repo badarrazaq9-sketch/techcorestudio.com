@@ -4,11 +4,11 @@ import ServiceJsonLd from "@/components/sections/ServiceJsonLd";
 
 export const metadata: Metadata = {
   title: "Answer Engine Optimization Service UK | AEO and GEO",
-  description: "Answer engine optimization service for UK and USA businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
+  description: "Answer engine optimization service for USA, UK and Canada businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
   alternates: { canonical: "https://techcorestudio.com/services/answer-engine-optimization" },
   openGraph: {
     title: "Answer Engine Optimization Service UK | AEO and GEO",
-    description: "Answer engine optimization service for UK and USA businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
+    description: "Answer engine optimization service for USA, UK and Canada businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
     url: "https://techcorestudio.com/services/answer-engine-optimization",
     siteName: "TechCore Studio",
     type: "website",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Answer Engine Optimization Service UK | AEO and GEO",
-    description: "Answer engine optimization service for UK and USA businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
+    description: "Answer engine optimization service for USA, UK and Canada businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
   },
 };
 
@@ -30,7 +30,7 @@ const data: ServiceDetailData = {
     "Customers now ask ChatGPT, Gemini and Google AI who to hire, and those answers name only a few businesses. Answer engine optimization, also called AEO or GEO, makes your business easy for AI tools to find, understand and recommend, alongside your normal SEO.",
   metaTitle: "Answer Engine Optimization Service UK | AEO and GEO",
   metaDescription:
-    "Answer engine optimization service for UK and USA businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
+    "Answer engine optimization service for USA, UK and Canada businesses. Get your business named in AI answers from ChatGPT, Gemini and Google AI, alongside classic SEO.",
   serviceType: "Answer Engine Optimization",
   deliverablesTitle: "What Your AEO Service Includes",
   packages: [

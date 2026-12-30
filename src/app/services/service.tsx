@@ -41,6 +41,8 @@ import {
   Sparkle,
   Rocket,
   Cloud,
+  Building2,
+  Database,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -310,7 +312,7 @@ const ServicesGrid = () => {
       icon: <Globe size={24} />,
       title: "Digital Strategy",
       subtitle: "Growth & SEO",
-      description: "Data-driven strategies for UK & USA markets. SEO architecture, content strategy, and conversion rate optimization.",
+      description: "Data-driven strategies for USA, UK and Canada markets. SEO architecture, content strategy, and conversion rate optimization.",
       features: ["Technical SEO", "Content Architecture", "CRO", "Analytics", "A/B Testing"],
       color: "emerald",
       price: "From $6k",
@@ -512,6 +514,26 @@ const ServicesGrid = () => {
       color: "violet",
       price: "Custom quote",
       link: "/services/saas-development",
+    },
+    {
+      icon: <Building2 size={24} />,
+      title: "Enterprise Software Development",
+      subtitle: "Custom Systems For Teams",
+      description: "Custom software, portals, dashboards and API integrations for growing and enterprise teams in the USA, UK and Canada, scoped through discovery.",
+      features: ["Discovery And Scope", "Architecture", "Security And Roles", "QA And Staging Review", "Documentation And Handover"],
+      color: "indigo",
+      price: "Custom quote",
+      link: "/services/enterprise-software-development",
+    },
+    {
+      icon: <Database size={24} />,
+      title: "Custom CRM Development",
+      subtitle: "CRM Around Your Process",
+      description: "A CRM built around your exact sales and service process for teams in the USA, UK and Canada: your pipeline, fields, roles and reports.",
+      features: ["Pipeline And Fields", "Roles And Permissions", "Dashboards And Reports", "Integrations", "Data Migration Support"],
+      color: "emerald",
+      price: "Custom quote",
+      link: "/services/custom-crm-development",
     },
   ];
 

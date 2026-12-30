@@ -73,7 +73,7 @@ const contactSchema = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
   name: "Contact TechCore Studio",
-  description: "Get in touch with our UK & USA software house team.",
+  description: "Get in touch with our software house serving clients in the USA, UK and Canada team.",
   mainEntity: {
     "@type": "Organization",
     name: "TechCore Studio",

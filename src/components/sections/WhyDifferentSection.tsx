@@ -18,7 +18,7 @@ import {
 const differentiators = [
   {
     icon: <Globe size={24} />,
-    title: "UK & USA Presence",
+    title: "USA, UK and Canada Presence",
     description:
       "Dual-headquartered in London and South Carolina, we offer timezone-friendly collaboration and local market expertise for both European and North American clients.",
     stat: "2 Offices",
