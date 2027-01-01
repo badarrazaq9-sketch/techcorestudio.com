@@ -58,13 +58,29 @@ const budgetOptions = [
   "Not sure yet",
 ];
 
+// Every service, labelled the same as the services pages, so the
+// Schedule/Get quote form dropdown covers the full offer on every page
+// (homepage, contact and every blog) from this one component.
 const serviceOptions = [
-  "Web Development",
-  "UI/UX Design",
-  "Mobile Apps",
-  "AI Integration",
-  "Cloud Solutions",
-  "Digital Strategy",
+  "Mobile App Development",
+  "Custom Development",
+  "Enterprise Software Development",
+  "Custom CRM Development",
+  "AI Chatbot Development",
+  "AI Agent Development",
+  "AI Automation Services",
+  "Answer Engine Optimization",
+  "MVP Development",
+  "SaaS Development",
+  "E-commerce Development",
+  "SEO Services",
+  "Lead Generation",
+  "Social Media Marketing",
+  "Branding",
+  "Logo Design",
+  "3D Logo Design",
+  "Mascot Logo Design",
+  "Video Editing",
   "eBook Services",
   "Other",
 ];
