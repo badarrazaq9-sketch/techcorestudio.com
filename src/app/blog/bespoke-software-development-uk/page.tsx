@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import ContactSection from "@/components/sections/ContactSection";
 import { BlogArticleTop, BlogArticleEnd } from "@/components/blog/BlogArticle";
-import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Bespoke Software Development in the UK: Costs Process and How to Choose a Partner",
@@ -119,20 +116,18 @@ const bodyHtml: string = articleHtml.replace(/^<h1>[\s\S]*?<\/h1>\s*/, "");
 
 export default function BespokeSoftwareDevelopmentUkPage() {
   return (
-    <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-[#08080e]">
+    <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-transparent">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema) }}
       />
-      <section className="relative pt-40 pb-16 px-6">
-        <div className="max-w-3xl mx-auto">
+      <section className="relative pt-44 pb-16 px-6">
+        <div className="max-w-5xl mx-auto">
           <div className="text-center mb-10">
             <span className="text-[#7b85ff] font-semibold uppercase tracking-[0.2em] text-xs mb-4 block">
               Custom Software · UK
             </span>
-            <h1 className="text-4xl md:text-5xl font-bold leading-tight mb-6">
-              Bespoke Software Development in the UK: Costs Process and How to Choose a Partner
-            </h1>
+            <h1 className="text-5xl md:text-6xl font-bold leading-[1.05] tracking-tight mb-6">Bespoke Software Development in the UK: <span className="gradient-text">Costs Process and How to Choose a Partner</span></h1>
             <p className="text-gray-400 text-lg">
               When off the shelf software starts costing you hours every week, bespoke is the answer. UK costs, the process from discovery to launch, and how to pick the right partner.
             </p>
@@ -146,37 +141,9 @@ export default function BespokeSoftwareDevelopmentUkPage() {
             dangerouslySetInnerHTML={{ __html: bodyHtml }}
           />
 
-          <div className="relative mt-14 overflow-hidden rounded-3xl border border-[#5d67f2]/40 bg-gradient-to-br from-[#5d67f2]/20 via-white/[0.03] to-[#06b6d4]/10 p-8 shadow-[0_20px_60px_rgba(93,103,242,0.25)]">
-            <div className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-1">
-              Free Consultation
-            </div>
-            <div className="text-2xl font-bold text-white mb-4">
-              Ready for software that fits the way you work?
-            </div>
-            <p className="text-gray-400 leading-relaxed mb-6">
-              Book a free consultation and we will map out what your business needs, what it should cost, and how fast it can pay for itself. No pressure, no jargon.
-            </p>
-            <Link
-              href="/contact"
-              className="inline-flex items-center gap-2 font-bold text-white hover:text-[#7b85ff] transition-colors w-fit"
-            >
-              Book Your Free Consultation <ArrowRight size={20} />
-            </Link>
-            <p className="mt-4 text-sm text-gray-500">
-              Prefer to talk?{" "}
-              <a href="mailto:davidanderson@techcorestudio.com" className="text-[#7b85ff] font-semibold">
-                davidanderson@techcorestudio.com
-              </a>{" "}
-              ·{" "}
-              <a href="tel:+447828704078" className="text-[#7b85ff] font-semibold">
-                +44 7828 704078
-              </a>
-            </p>
-          </div>
         </div>
       </section>
       <BlogArticleEnd slug="bespoke-software-development-uk" />
-      <ContactSection />
     </div>
   );
 }

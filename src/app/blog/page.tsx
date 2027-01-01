@@ -124,12 +124,12 @@ const blogSchema = {
 
 export default function BlogIndexPage() {
   return (
-    <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-[#08080e]">
+    <div className="min-h-screen text-white selection:bg-[#5d67f2]/30 bg-transparent">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
       />
-      <section className="relative pt-40 pb-16 px-6">
+      <section className="relative pt-44 pb-16 px-6">
         <div className="max-w-7xl mx-auto text-center">
           <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-violet-500/30 bg-violet-500/10 text-violet-300 text-xs font-semibold uppercase tracking-widest mb-8">
             Blog
