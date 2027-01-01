@@ -29,6 +29,7 @@ const footerLinks = {
     { name: "Pricing", href: "/pricing" },
     { name: "Contact Us", href: "/contact" },
     { name: "Project Questionnaire", href: "/questionnaire" },
+    { name: "Free Tools", href: "/tools" },
   ],
   Legal: [
     { name: "Privacy Policy", href: "/privacy-policy" },
